@@ -1,22 +1,22 @@
-# Macro State — Last updated: 2026-12-12
+# Macro State — Last updated: 2026-12-13
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **China property state-firm support** — Status: New; direct policy push to stabilize property may support onshore credit and CNH; next trigger implementation details or financing quotas.
-- **Geopolitical de-escalation — Middle East and Russia-Ukraine** — Status: Acceleration; Iran leadership change and US House resolution compressed oil risk premium, now Russia-Ukraine holiday ceasefire adds supply-risk reduction; next trigger ceasefire durability and Iran response.
-- **AI risk repricing and credit stress** — Status: Fading; US equities closed higher with tech selloff pause, but AI credit refinancing wall remains; next trigger AI credit spreads and tech earnings.
-- **Fed hawkish tightening / global central bank repricing** — Status: Confirmation; no new signals today, but next week BoE and BOJ decisions and Fed speakers are key.
+- **Global monetary tightening sweep** — Status: Acceleration; Fed hike with 2027 tightening signal and G-7 policy sweep repricing global rates and risk; next trigger BOE/BOJ decisions and US bank stabilization.
+- **Middle East Gulf oil supply escalation** — Status: Reversal; Iran expands attacks to throttle Gulf oil exports and Houthis claim Jeddah/pipeline strikes; next trigger confirmed Saudi supply damage or transit disruption.
+- **US-China G20 engagement and trade friction** — Status: New; Xi-Trump meeting and Vietnam deal sit alongside GM connected vehicle summons; next trigger meeting readout and tariff actions.
+- **China CEWC 2027 policy push** — Status: Confirmation; state media points to multiple measures to keep the economy improving; next trigger implementation details and credit/fiscal quotas.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- China state-firm property support details and any credit/fiscal quotas.
-- Russia-Ukraine ceasefire enforcement beyond holiday window; any violation would reverse de-escalation.
-- Iran response to US House resolution and final passage.
-- AI credit spreads and private credit refinancing headlines.
-- BoE and BOJ decisions next week plus Fed speakers.
+- BOE/BOJ rate decisions next week; any softening of Fed 2027 guidance.
+- Confirmation or denial of Saudi oil-output damage and Gulf transit disruption.
+- Xi-Trump G20 readout and Vietnam trade deal signing.
+- China CEWC implementation quotas or credit/fiscal details.
+- US bank equity stabilization and AI/private credit spread moves.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will China's state-firm property directive translate into actual credit expansion or remain moral suasion?
-- Will Russia-Ukraine holiday ceasefire extend into a durable truce and further lower energy risk premium?
-- Will the Fed acknowledge tightening financial conditions from AI credit stress before its next decision?
+- Will Fed 2027 tightening guidance deepen US bank-stock stress and spill into credit?
+- Will Gulf oil attacks translate into durable physical supply disruption?
+- Will Xi-Trump G20 produce trade de-escalation or will the GM security bill escalate tech friction?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- None cited in today's afternoon feed.
+- None cited in today's feed.
