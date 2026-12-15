@@ -1,24 +1,25 @@
 # Macro State — Last updated: 2026-12-15
 
-## Active Narratives (max 4)
-- **Middle East Gulf war/Hormuz disruption** - Status: Acceleration; tanker fires, Iranian blockade-break orders, and Trump offensive rhetoric elevate chokepoint risk; next trigger independent verification and US/coalition response.
-- **G20 trade fragmentation** - Status: Acceleration; Xi-Trump tariff split alongside Vietnam and India bilateral deals; next trigger Xi-Trump Tuesday meeting and G20 joint declaration.
-- **China macro easing pivot** - Status: New/Acceleration; tax overhaul, 2027 fiscal spending, foreign borrowing relief, and state equity support signal bolder pro-growth policy; next trigger concrete implementation details.
-- **Global monetary tightening repricing** - Status: Confirmation/Acceleration; Fed Musalem and BOJ signals extend tightening bias, though Canada disinflation and UK gilt rally argue for divergence; next trigger BOJ Tuesday and further Fed communication.
+## Active Narratives
+- **Middle East Gulf war/Hormuz disruption** — Status: Acceleration; Qatari LNG tanker damaged and Houthi missile downed near Riyadh, while Iraqi discounts keep crude flowing; next trigger further commercial vessel attacks or coalition convoy protection.
+- **China growth slowdown/easing** — Status: Confirmation; November industrial output cools, investment slumps, 10-year CGB yield at `1.5%`, HSI at three-week low; next trigger PBOC liquidity/OMO and fiscal implementation.
+- **Asia FX divergence / dovish MAS vs hawkish BOK** — Status: Acceleration; SGD at one-year low on dovish MAS views, BOK warns late inflation response costly; next trigger MAS policy statement and BOK rate guidance.
+- **G20 trade fragmentation** — Status: Confirmation; US-India `$500B` intention not pledge, Vietnam deal unresolved; next trigger Xi-Trump Tuesday meeting and detail announcements.
 
-## Watchpoints (max 5)
-- Independent verification of Hormuz tanker fires and any US/coalition or Iranian kinetic response or transit suspension.
-- Xi-Trump Tuesday bilateral readout and G20 joint declaration; Vietnam and India trade deal signing details.
-- BOJ rate decision and forward guidance.
-- China tax/fiscal package implementation details, especially 2027 fiscal deficit and consumption subsidies.
-- ASML/Nvidia/China chip export control talks at G20; any US-China AI dialogue resumption or export decision.
+## Watchpoints
+- Further Hormuz commercial vessel attacks or coalition convoy updates within 24h.
+- China November activity follow-up: PBOC OMO/MLF, CNY fixing, or CGB yield reaction.
+- Singapore MAS policy response or SGD fixing if one-year low extends.
+- BOK rate guidance and Korean inflation data.
+- G20 Xi-Trump meeting readout and US-India/Vietnam deal details.
 
-## Open Questions (max 3)
-- Will Hormuz disruption broaden into direct US-Iran war or remain contained but disruptive to shipping?
-- Will Xi-Trump produce tariff cooling, a fragmented G20, or formalized decoupling?
-- Will China's tax and fiscal package be large enough to offset weak domestic confidence and investment caution?
+## Open Questions
+- Will Hormuz escalation break the oil tape’s pattern of discounts and restored supply keeping crude anchored?
+- Will China’s November weakness force faster PBOC easing and further CNY weakness, or does the pro-growth package stabilize sentiment?
+- Will dovish MAS and hawkish BOK widen Asia FX divergence and alter regional capital flows?
 
-## Key Levels (max 5)
-- **UK 10-year gilt yield** below `5%` - oil drop and weak data lower BOE tightening bets ([FT](https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13)).
-- **Canada headline CPI** `2.4%` YoY - sharp deceleration cuts Loonie support ([BBG](https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall)).
-- **India CPI** `6.17%` YoY - above the `6%` threshold, keeping further RBI hike pressure in place ([CNBC](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html)).
+## Key Levels
+- **Hang Seng Index** `22,111.05` — three-week low on China slowdown/AI angst ([SCMP](https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy)).
+- **China 10-year government bond yield** `1.5%` — record low as investors bet on deflation ([FT](https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df)).
+- **Singapore dollar** one-year low — dovish MAS views ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/singapore-dollar-falls-to-one-year-low-on-dovish-mas-views)).
+- **Dollar** 21-month high — yuan falls on soft November data ([Investing](https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371)).
