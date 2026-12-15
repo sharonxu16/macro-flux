@@ -1,79 +1,83 @@
 ---
 tags:
+  - Macro/Fed_Hawkish
   - Macro/Hormuz_Blockade
-  - Macro/China_Slowdown
+  - Macro/Tariffs
   - Asset/Brent
-  - Asset/CNH
-  - Asset/SGD
+  - Trade/Long_USD
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 15 8AM to Dec 15 5PM HKT</small>
+<small>Dec 15 5PM to Dec 16 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The Strait of Hormuz risk has moved from tanker fires to a direct hit on a Qatari LNG carrier and a Houthi missile downed near Riyadh, but benchmark crude is treading water as Iraqi discounts keep barrels flowing, leaving risk premium narrower than the headlines suggest. China’s November activity data show factory output cooling and investment slumping, with 10-year Chinese government bond yields at a record `1.5%` and the Hang Seng Index down `1%` to a three-week low, pressing the yuan toward a 21-month dollar high. Singapore’s dollar hit a one-year low on dovish MAS views, and the BOK warned a late inflation response would raise economic costs, keeping Asia FX biased weaker. The common thread is supply-side geopolitical shocks colliding with Asia’s deflationary impulse and uneven central bank reactions, leaving commodity risk premium in tension with falling Asian yields and currencies.
+> Fed hawkish repricing drove the overnight tape: New York Fed President Williams pointed to more rate hikes, US stocks tumbled, and JPMorgan slashed its 2027 S&P 500 target to street-low `7,700` on AI risks. In physical energy, another LNG tanker was hit in the Strait of Hormuz and a drone struck near Iraq’s Basra oil terminal, yet oil still fell to a four-month low because global surplus prospects outweighed shipping threats. On trade, G20 leaders adopted a Doral Declaration without Brazil while Washington announced a Vietnam deal and Mexico left with none. The cross-market thread is a hawkish dollar policy shock colliding with trade fragmentation and a geopolitically hot but well-supplied oil market.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Hormuz chokepoint risk escalates as Qatari LNG tanker is damaged and Houthi missile downed near Riyadh
+### 📌 Fed Rate-Hike Repricing Meets AI Equity Anxiety
 
 **Fact**
-**Qatari LNG Tanker Damaged After Attack in Strait of Hormuz** ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz)). Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh ([Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks)). Oil Treads Water as Supply Expectations Vie With War Risk ([WSJ](https://news.google.com/rss/articles/CBMitAFBVV95cUxOMm5QNHlrNk1ENjV1ZWF1NkcxUzBpNjdObzJIWUZwZDFtbFJWazJ6MmFkZDdwc0tEZFpEelQtSnBiVFJMY3RPR1dGZExFSnlheEJjODI3NFFMT3NncmFnUWpTbkc0TVZCZVc0NWs1TzZSaFJaME1RMHNhdmp0OWJnNnBnblp6WnY4S3RSNm9qMFhqQjI2WHc2S0NRcjdPNExGZXZmVVZuOER3cEtUWnVVYXBuRGY)). Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz)). General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War ([WSJ](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzBhQ0w4b0NxNFdvQXU0V3JpZzlKbkdsWGZDem9vOHg0eWx2cEN5ZzVYb2xsUFJwWDFram1zR0xYbkJwTTF1bWJXWGFJQnBfQW9jVE1zbHRWM3RzaDB3a3ltQVYwa3BPMGJfeGZheF9Dcl9iemRJTlA2WUdTZHNhUzFtendHN0dFazJQcXBOWkQ2U2lTZjIxaDRBSkFvUUlSM2xsMjRxTDBjTFdQaENFTkJwdUtqaXRUbGZTSzJ6S0FsOXExQ09kTU1FVDR1Wk0)).
+New York Fed President Williams points to more rate hikes, cites AI's impact ([CNBC 1](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html)). Wholesale prices fell `0.1%` in November, but core excluding food and energy rose `0.4%` ([CNBC 2](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)). US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism)). Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids)). JPMorgan Slashes S&P 500 Target to Street-Low `7,700` for 2027 ([BBG 3](https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027)). Gold rises on bargain hunting; inflation fears keep Fed hike bets alive ([Reuters](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; morning had tanker fires and Iran blockade orders; now a specific commercial LNG tanker is damaged and Houthi missile downed near Riyadh.
-> * **Transmission / Market Read**: Risk-premium channel favors **long Brent** and **short KRW/TWD** on chokepoint rerouting risk, but Iraq discounts and restored supply blunt crude spike.
-> * **Watchpoint / Confidence**: Pivot to neutral if no further commercial vessel attacks and Brent closes below prior session; Confidence: Medium because oil is not confirming war headline.
+> * **Narrative change**: Acceleration versus prior state; a new Fed hawkish repricing shock hit as Williams pointed to more rate hikes.
+> * **Transmission / Market Read**: Policy channel; favours **short US equities** and **long USD/Asia FX** as hike bets climb.
+> * **Watchpoint / Confidence**: Next US inflation or Fed speaker confirming hikes; if soft headline PPI extends, fade the hawkish move. Confidence: Medium.
 
-### 📌 China slowdown deepens as factory output cools, borrowing costs hit record lows, and Hong Kong stocks slide
+### 📌 Hormuz Escalation Continues, But Oil Surplus Dominates
 
 **Fact**
-China’s Slowdown Spreads Across Economy as Factory Output Cools ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite)). China’s economic activity falters in November, with slowing industrial growth and worsening investment slump pointing to signs of strain in export-led model ([FT](https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d)). Chinese borrowing costs sink to record lows as investors bet on deflation, with ten-year yields hit `1.5%` as China defies global bond sell-off ([FT](https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df)). Hong Kong stocks retreated, with the benchmark gauge hovering around a three-week low, as concerns about the durability of artificial-intelligence infrastructure investment overwhelmed corporate earnings and the latest data showed China’s growth remained sluggish; the Hang Seng Index fell `1 per cent` to `22,111.05` as of `2.25pm` local time ([SCMP](https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy)). 1,000 Investors Flood Chinese State Firm Call as Debt Fears Grow ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears)). Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data ([Investing](https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371)).
+**LNG tanker hit in Strait of Hormuz**, Iran says two tankers struck naval mines ([Reuters 1](https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWl1N0M2VkUxQVdnNVY0cWt2bjZXUjRXTDhwM25FTmRaaWVWQmVaTHNTdWpzQjdMM0ZnRTdfYVg4SlgtZ3ZmdHMxRVltQm03dGlNdEtqLVRwdF83V0hpbklXZ2NGYnU0NGtWdDhUcmFPMVNSOFhuTkozbWtPR3Noc1k4c2hlclZxWkVsZFBYX1h5WmRrdTdnejB5RlN0QkNCVUl6ZFpKdFcxbm1KX1FvUjY0WFljcFU4ZVYxcEJqcXI)). **Drone hits tanker near Iraq's Basra oil port**, officials say ([Reuters 2](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53)). The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran ([WSJ 1](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt)). Oil prices fall to four-month low as demand worries outweigh shipping threats ([Reuters 3](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli)). Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks ([WSJ 2](https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation; morning's pro-growth package yet today's November activity and record-low yields confirm deflationary pressure, not just external weakness.
-> * **Transmission / Market Read**: Growth/inflation channel favors **lower CGB yields**, **higher USD/CNH**, and **short HSI/China credit** on AI capex doubts and softening data.
-> * **Watchpoint / Confidence**: Look for PBOC liquidity/OMO or CGB issuance response within 24-72h; if PBOC signals stronger easing and yuan fixing stabilizes, fade short CNH. Confidence: High.
+> * **Narrative change**: Reversal in oil risk premium despite physical escalation; attacks continued but Brent printed a four-month low.
+> * **Transmission / Market Read**: Risk-premium channel; favours **short Brent** until a supply outage materialises.
+> * **Watchpoint / Confidence**: A major Saudi or ADNOC loading disruption or Hormuz closure would reprice risk; watch Brent close. Confidence: Medium.
 
-### 📌 Singapore dollar hits one-year low on dovish MAS views; BOK warns late inflation response costly
+### 📌 G20 Doral Declaration, Vietnam Deal, Mexico Left Out
 
 **Fact**
-Singapore Dollar Falls to One-Year Low on Dovish MAS Views ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/singapore-dollar-falls-to-one-year-low-on-dovish-mas-views)). Economists expect Singapore's economy to grow `3.8%` in 2027, flag potential AI bubble burst as key risk: MAS survey ([CNA](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnF3bXJMR2R0VzBBem9qOVZOTkNCU0VhZU5LNkljWlFlOWFrZTdwek9KOEFvXzZnbUlTWFUxZGNCaS1qY0ttSjBjTGdaMDRKOF9PZEEtUENqNzNVbHFxSHpSWkNIZjgwelJLVUNZSG10N3ZRYzB6aGFIb1VXU1VETS1VNDFSS1BnOU9HXzczVGhGam5pTmtMbE9WSEVjVFNW)). BOK Warns Late Response to Inflation Could Raise Economic Costs ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate)). BOK Taps LS Unit For First Homegrown Gold Purchase in Decades ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/ls-corp-unit-supplies-gold-for-bok-s-reserve-diversification)). Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh ([WSJ](https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw)).
+G20 leaders adopted a “Doral Declaration” in Miami on Tuesday without Brazil, whose name was missing from the list of members endorsing the text after it fought US-drafted language on trade and energy alongside China ([SCMP 1](https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight)). A draft of the G20 leaders’ declaration circulated in Miami on Tuesday morning leaves out US-backed language loosening a core trade rule that China and Brazil had fought to remove ([SCMP 2](https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries)). US Pens Trade Deal With Vietnam at G20 ([BBG](https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video)). Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers ([Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ)). Trump-Xi bonhomie conceals deep US-China tensions ([FT](https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; SGD at one-year low and MAS survey embeds AI risk, while BOK keeps inflation-hawkish, revealing Asia policy divergence.
-> * **Transmission / Market Read**: Capital-flow channel favors **short SGD/CNH** and **long USD/Asia FX** on dovish MAS and yuan softness, while BOK's hawkish tilt limits KRW downside.
-> * **Watchpoint / Confidence**: Watch MAS policy statement or BOK minutes; if Singapore dollar retraces and BOK signals rate hold, Asia FX weakness may pause. Confidence: Medium.
+> * **Narrative change**: Confirmation of trade fragmentation; Doral Declaration excluded Brazil while Vietnam deal contrasted Mexico's failure.
+> * **Transmission / Market Read**: Trade policy channel; favours **long USD/Asia FX** and **short cycle-sensitive Asia exporters** on stalled liberalisation.
+> * **Watchpoint / Confidence**: Xi-Trump readout and Vietnam/Mexico implementation details; any broad tariff truce would reverse. Confidence: High.
 
 ---
 
 ## 🌍 Global Radar
 
+### 📊 Economic Indicators
+- UK wage growth fails to keep up with inflation for the first time since 2023 ([FT](https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530)).
+- Singapore economy: Economists raise 2026 growth forecast to `6%`, up from previous `5%` ([CNA](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenQ5SDh4NlZQNktyN2hsd0o3WE5DTHhWLThSRmRKWktqVnlDdVlCOHItRkRXMkhKU0dQb1pUY211ZVBGWWMtMWZSd0NXMlYxUDItVHRhOF8yNFM0cWkyd0lNcENrUU82Tl83SjFrZWNUWlhOLWJfVWtMRmNzY0dPeEJzdTE3NnYyRFpsdk9BUjNyRGxwXzFCbEJlODBkN3lFSDh3cDc1eE5TQl9hb05LUDUtLWluYXVG)).
+- US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns ([CNN](https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ)).
+
 ### 🏦 Central Banks
-- **RBA** — Australian central bank sells `36` tonnes, or nearly half, of its gold reserves, in its first sale in nearly 30 years, to boost holdings of foreign currency which are more liquid and less volatile than the precious metal ([FT 1](https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb), [2](https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997)).
-- **MNB** — Hungary Set to Hold Rates as Global Risks Temper Calls for Cuts ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/hungary-central-bank-interest-rates-global-risks-cuts)).
+- **Reserve Bank of Australia** — Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs ([CNBC](https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html)).
+- **Riksbank** — Riksbank Set to Keep February Rate Hike in Play: Decision Guide ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/riksbank-set-to-keep-february-rate-hike-in-play-decision-guide)).
+- **Chile Central Bank** — Chile Central Bank Raises Key Rate to `4.75%` in First Hike Since 2022 ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022)).
 
 ### 🌐 Geopolitics & Policy
-- What Vietnam’s US trade deal leaves unresolved after G20 signing ([SCMP](https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing)).
+- EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say ([Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr)).
+- Greer, Canada Meet in Florida to Resolve Auto, Steel, Aluminum Tariffs ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/greer-canada-meet-in-florida-to-resolve-auto-steel-aluminum-tariffs)).
 
 ### 🛢️ Commodities
-- Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes)).
-- COMMODITIES 2027: Weak spreads squeeze Europe's seasonal gas storage ([SP_Global_Commodities](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNISzk3YXVxZHlyWS1RZ0lUaEtFbHg4NWpJMkhiMGxQMHJzWVJHZDk0dWYzYWJmXzgwdWhXakJCQ2dQYjhTbGN0Zk1RUjFwOFh0OW9fY3JjaEhES3lYYWhqY0k1MUxrZk1kSVczUC0za0RfOG9pVm5IZFg1VDBlSjFpUDNEdWlFbW9wS3F6LTljYXAxaTN2X2tsSHRpeWFTOTBfdEk0Xzk3UzF5SmE1RWZaNlRJS041ZDIxNVI4WHh1dWdkRjZVNkdjTjkyaHc5YWFHSmlJN2tVYTFwc0hZ)).
-- India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks)).
-
-### 📈 Equities
-- Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura ([SCMP](https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura)).
+- US Natural Gas Futures Fall After Midday Forecasts Shift Warmer ([BBG](https://www.bloomberg.com/news/articles/2026-12-15/us-natural-gas-wavers-on-cold-outlook-expected-storage-overhang)).
+- Gas prices fall to the lowest since early March but are stubbornly high for mid-December ([CNBC](https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html)).
+- COMMODITIES 2027: Geopolitical tailwinds to buoy Atlantic thermal coal market; keeping buyers cautious ([SP Global](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWGlvTS1VVTQyaUY5UDJvSHotYU1vdTMzOFN1ZXNOb0xPalZzZkEzMGN1ajNxM2NiN3lFMVV3VDQ2ZmFnazNoWjgzM3BCYTlKQ1FWcVE0ZlN3M3JoU3BNM0Q0UWx4aWhBNnFqVDBub3hxd2JSckI4UnEyazA3TGpPZ283ejhfd2szVVZ4MU1oSE1uVkpRTHl6a19JWmxfZElscHJveHU2dFVmYWREelc0RE5VdzVEUDFwR2VnM1I3cDFEazUtZTZKNXN5eEoyZ1V3aHk1Nm5xaE55WGRGalJVZFlzTU1ZWVNYbVFkbVotam1KTnFfSVEwangtaTZZTV9UcUpB)).
 
 ---
 
@@ -85,58 +89,43 @@ No high-impact releases in the next 24 hours.
 
 ## 📚 Full Reading List
 - **BBG**
-  - [Qatari LNG Tanker Damaged After Attack in Strait of Hormuz](https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz)
-  - [Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz](https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz)
-  - [China’s Slowdown Spreads Across Economy as Factory Output Cools](https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite)
-  - [1,000 Investors Flood Chinese State Firm Call as Debt Fears Grow](https://www.bloomberg.com/news/articles/2026-12-15/investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears)
-  - [Singapore Dollar Falls to One-Year Low on Dovish MAS Views](https://www.bloomberg.com/news/articles/2026-12-15/singapore-dollar-falls-to-one-year-low-on-dovish-mas-views)
-  - [BOK Warns Late Response to Inflation Could Raise Economic Costs](https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate)
-  - [BOK Taps LS Unit For First Homegrown Gold Purchase in Decades](https://www.bloomberg.com/news/articles/2026-12-15/ls-corp-unit-supplies-gold-for-bok-s-reserve-diversification)
-  - [Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes)
-  - [Australia’s Consumer Confidence Regains Some Ground on RBA Pause](https://www.bloomberg.com/news/articles/2026-12-15/australia-s-consumer-confidence-regains-some-ground-on-rba-pause)
-  - [Hungary Set to Hold Rates as Global Risks Temper Calls for Cuts](https://www.bloomberg.com/news/articles/2026-12-15/hungary-central-bank-interest-rates-global-risks-cuts)
-  - [India Says $500 Billion US Purchases an Intention, Not a Pledge](https://www.bloomberg.com/news/articles/2026-12-15/india-commerce-minister-piyush-goyal-us-purchases-intention-not-pledge)
-  - [India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded](https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks)
-
+  - [US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings](https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism)
+  - [Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids](https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids)
+  - [JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027](https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027)
+  - [US Pens Trade Deal With Vietnam at G20](https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video)
+  - [Chile Central Bank Raises Key Rate to 4.75% in First Hike Since 2022](https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022)
+  - [Riksbank Set to Keep February Rate Hike in Play: Decision Guide](https://www.bloomberg.com/news/articles/2026-12-15/riksbank-set-to-keep-february-rate-hike-in-play-decision-guide)
+  - [De Cos Backed by European Parliament to Become ECB President](https://www.bloomberg.com/news/articles/2026-12-15/de-cos-backed-by-european-parliament-to-become-ecb-president)
+  - [Greer, Canada Meet in Florida to Resolve Auto, Steel, Aluminum Tariffs](https://www.bloomberg.com/news/articles/2026-12-15/greer-canada-meet-in-florida-to-resolve-auto-steel-aluminum-tariffs)
+  - [US Natural Gas Futures Fall After Midday Forecasts Shift Warmer](https://www.bloomberg.com/news/articles/2026-12-15/us-natural-gas-wavers-on-cold-outlook-expected-storage-overhang)
+  - [Oracle’s Cloud Boom Meets Nvidia’s AI Jitters](https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video)
+- **Reuters**
+  - [Gold rises on bargain hunting; inflation fears keep Fed hike bets alive](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh)
+  - [LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines](https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWl1N0M2VkUxQVdnNVY0cWt2bjZXUjRXTDhwM25FTmRaaWVWQmVaTHNTdWpzQjdMM0ZnRTdfYVg4SlgtZ3ZmdHMxRVltQm03dGlNdEtqLVRwdF83V0hpbklXZ2NGYnU0NGtWdDhUcmFPMVNSOFhuTkozbWtPR3Noc1k4c2hlclZxWkVsZFBYX1h5WmRrdTdnejB5RlN0QkNCVUl6ZFpKdFcxbm1KX1FvUjY0WFljcFU4ZVYxcEJqcXI)
+  - [Drone hits tanker near Iraq's Basra oil port, officials say](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53)
+  - [Oil prices fall to four-month low as demand worries outweigh shipping threats](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli)
+  - [Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers](https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ)
+  - [EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr)
 - **WSJ**
-  - [Oil Treads Water as Supply Expectations Vie With War Risk](https://news.google.com/rss/articles/CBMitAFBVV95cUxOMm5QNHlrNk1ENjV1ZWF1NkcxUzBpNjdObzJIWUZwZDFtbFJWazJ6MmFkZDdwc0tEZFpEelQtSnBiVFJMY3RPR1dGZExFSnlheEJjODI3NFFMT3NncmFnUWpTbkc0TVZCZVc0NWs1TzZSaFJaME1RMHNhdmp0OWJnNnBnblp6WnY4S3RSNm9qMFhqQjI2WHc2S0NRcjdPNExGZXZmVVZuOER3cEtUWnVVYXBuRGY)
-  - [General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War](https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzBhQ0w4b0NxNFdvQXU0V3JpZzlKbkdsWGZDem9vOHg0eWx2cEN5ZzVYb2xsUFJwWDFram1zR0xYbkJwTTF1bWJXWGFJQnBfQW9jVE1zbHRWM3RzaDB3a3ltQVYwa3BPMGJfeGZheF9Dcl9iemRJTlA2WUdTZHNhUzFtendHN0dFazJQcXBOWkQ2U2lTZjIxaDRBSkFvUUlSM2xsMjRxTDBjTFdQaENFTkJwdUtqaXRUbGZTSzJ6S0FsOXExQ09kTU1FVDR1Wk0)
-  - [Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh](https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2cyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw)
-
+  - [The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt)
+  - [Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks](https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm)
+  - [Stock Volatility Forces a Rethink on Retirement Portfolios](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0tLS25Tby1IYlV2ZGo0TF8xZTU0ZzVsck1kNjFST042Y0t3SWc2Z0toU3lvaGdmZTlnVk1MVVNZZ2R0Vk9JcGdROWQwR09CT2pXYk81RjJZY0tMN0VaRi1uRm1qdTg1R2RIS3V1OWkzTXFxX05XcFlQSGFSazR6V055Ui1ubDJyeEZyMEdDRmVZY3pkOG1JQWpoLW9lZEN4Q3pIbGU4RjA)
 - **FT**
-  - [China’s economic activity falters in November](https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d)
-  - [Chinese borrowing costs sink to record lows as investors bet on deflation](https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df)
-  - [Australian central bank sells almost half its gold reserves](https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb)
-  - [French business chief warns of worsening jobs market](https://www.ft.com/content/ed92223d-10d4-49c2-b15c-81d942bbe8e9)
-  - [The rise of the chip-dollar](https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235)
-
+  - [Trump-Xi bonhomie conceals deep US-China tensions](https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972)
+  - [UK wage growth fails to keep up with inflation for the first time since 2023](https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530)
 - **CNBC**
-  - [Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways](https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html)
-
+  - [New York Fed President Williams points to more rate hikes, cites AI's impact](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html)
+  - [Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)
+  - [Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs](https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html)
+  - [Gas prices fall to the lowest since early March but are stubbornly high for mid-December](https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html)
 - **SCMP**
-  - [Hong Kong stocks near 3-week low on AI investment angst and slow China economy](https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy)
-  - [What Vietnam’s US trade deal leaves unresolved after G20 signing](https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing)
-  - [Taiwan investigates 47 rooftop navigation units, flagging potential PLA use](https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use)
-  - [Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura](https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura)
-  - [Australia’s central bank sells nearly half its gold reserves in first sale since 1997](https://www.scmp.com/news/asia/australasia/article/3378079/australias-central-bank-sells-nearly-half-its-gold-reserves-first-sale-1997)
-
-- **BBC**
-  - [US signs trade deals with Vietnam and India at G20](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o)
-
-- **Al Jazeera**
-  - [Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh](https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks)
-  - [North Korea sets nuclear programme goals, defying calls to denuclearise](https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise)
-
-- **CNA**
-  - [Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey](https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnF3bXJMR2R0VzBBem9qOVZOTkNCU0VhZU5LNkljWlFlOWFrZTdwek9KOEFvXzZnbUlTWFUxZGNCaS1qY0ttSjBjTGdaMDRKOF9PZEEtUENqNzNVbHFxSHpSWkNIZjgwelJLVUNZSG10N3ZRYzB6aGFIb1VXU1VETS1VNDFSS1BnOU9HXzczVGhGam5pTmtMbE9WSEVjVFNW)
-
+  - [G20 adopts Doral Declaration without Brazil as China signs on after US trade fight](https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight)
+  - [Draft G20 declaration drops US trade push resisted by China, Brazil, developing countries](https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries)
+- **CNN**
+  - [US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns](https://news.google.com/rss/articles/CBMie0FVX3lxTE1PYlk1c0xuVjc0cFlVck5vbTgzRWw5WDBwbi1vaXBoS2N3MGVIcncwNWxOY2VpdnE0TmNCX2pDNVJGa05HY0pyQWFkaGlUYWc1bnBKc08yc19kWnk0MklQOU5LcVJtMk9PcFV2WFVjZXRDUVVUbjlpVW53RQ)
 - **Caixin**
-  - [美国新增量子及半导体领域四类物项出口管制 商务部称美方滥用出口管制措施](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnZXlob29BNVcxemc1VVVNek8tTVA0NUVoNnlkWkR6RnlEM2ZCby1lRXlfejdaVUttS0E5d0c4UDJhRkhGOG8xZ1NwUjhRelVjV1JUZUVMZWFMaEtkUlhFdnVHdGw)
-
-- **Investing_Forex**
-  - [Dollar at 21-mth high ahead of c.bank deluge; yuan falls on soft Nov data](https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371)
-
-- **SP_Global_Commodities**
-  - [COMMODITIES 2027: Weak spreads squeeze Europe's seasonal gas storage](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVjNISzk3YXVxZHlyWS1RZ0lUaEtFbHg4NWpJMkhiMGxQMHJzWVJHZDk0dWYzYWJmXzgwdWhXakJCQ2dQYjhTbGN0Zk1RUjFwOFh0OW9fY3JjaEhES3lYYWhqY0k1MUxrZk1kSVczUC0za0RfOG9pVm5IZFg1VDBlSjFpUDNEdWlFbW9wS3F6LTljYXAxaTN2X2tsSHRpeWFTOTBfdEk0Xzk3UzF5SmE1RWZaNlRJS041ZDIxNVI4WHh1dWdkRjZVNkdjTjkyaHc5YWFHSmlJN2tVYTFwc0hZ)
-
----
+  - [中国商务部解除一德企业出口管制 涉及荷兰光刻机巨头供应链](https://news.google.com/rss/articles/CBMiZEFVX3lxTE12TkRVMVQ0MTdkOTZoNnI0YW1mZzB0TE1yZ29TTkNVWlU0bGE3SmdjcDE0UEJ4OHVaLVltM2x4WE1SNVZKSTkzemYxZ2lRZkN0cXlQRUJkT3lhT25tRmJXbTFicnQ)
+- **CNA**
+  - [Singapore economy: Economists raise 2026 growth forecast to 6%, up from previous 5%](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenQ5SDh4NlZQNktyN2hsd0o3WE5DTHhWLThSRmRKWktqVnlDdVlCOHItRkRXMkhKU0dQb1pUY211ZVBGWWMtMWZSd0NXMlYxUDItVHRhOF8yNFM0cWkyd0lNcENrUU82Tl83SjFrZWNUWlhOLWJfVWtMRmNzY0dPeEJzdTE3NnYyRFpsdk9BUjNyRGxwXzFCbEJlODBkN3lFSDh3cDc1eE5TQl9hb05LUDUtLWluYXVG)
+- **SP Global**
+  - [COMMODITIES 2027: Geopolitical tailwinds to buoy Atlantic thermal coal market; keeping buyers cautious](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWGlvTS1VVTQyaUY5UDJvSHotYU1vdTMzOFN1ZXNOb0xPalZzZkEzMGN1ajNxM2NiN3lFMVV3VDQ2ZmFnazNoWjgzM3BCYTlKQ1FWcVE0ZlN3M3JoU3BNM0Q0UWx4aWhBNnFqVDBub3hxd2JSckI4UnEyazA3TGpPZ283ejhfd2szVVZ4MU1oSE1uVkpRTHl6a19JWmxfZElscHJveHU2dFVmYWREelc0RE5VdzVEUDFwR2VnM1I3cDFEazUtZTZKNXN5eEoyZ1V3aHk1Nm5xaE55WGRGalJVZFlzTU1ZWVNYbVFkbVotam1KTnFfSVEwangtaTZZTV9UcUpB)
