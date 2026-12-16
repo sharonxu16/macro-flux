@@ -81,9 +81,6 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
       - name: Determine briefing type
         id: type
         run: python briefing_schedule.py
@@ -97,21 +94,28 @@ jobs:
           DISPATCH_BRIEFING_TYPE: ${{ github.event.client_payload.briefing_type }}
           DISPATCH_RUN_DATE_HKT: ${{ github.event.client_payload.run_date_hkt }}
 
-      - name: Skip existing scheduled briefing
-        id: existing
+      - name: Check briefing eligibility
+        id: eligibility
         env:
           EVENT_NAME: ${{ github.event_name }}
+          WINDOW_READY: ${{ steps.type.outputs.window_ready }}
           REPORT_PATH: docs/past/${{ steps.type.outputs.target_date }}-${{ steps.type.outputs.label }}.md
         run: |
-          if { [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "repository_dispatch" ]; } && [ -s "$REPORT_PATH" ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
+          if [ "$WINDOW_READY" != "true" ]; then
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
+          elif { [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "repository_dispatch" ]; } && [ -s "$REPORT_PATH" ]; then
+            echo "eligible=false" >> "$GITHUB_OUTPUT"
             echo "Scheduled briefing already exists at $REPORT_PATH; skipping duplicate backup run."
           else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
+            echo "eligible=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Install dependencies
+        if: steps.eligibility.outputs.eligible == 'true'
+        run: pip install -r requirements.txt
+
       - name: Generate briefing
-        if: steps.existing.outputs.skip != 'true'
+        if: steps.eligibility.outputs.eligible == 'true'
         env:
           ANTHROPIC_AUTH_TOKEN: ${{ secrets.ANTHROPIC_AUTH_TOKEN }}
           ANTHROPIC_BASE_URL: https://api.deepseek.com/anthropic
@@ -130,7 +134,7 @@ jobs:
           python morning_briefing.py ${{ steps.type.outputs.flag }} --from "${{ steps.type.outputs.window_from }}" --to "${{ steps.type.outputs.window_to }}" 2>&1 | tee briefing-run.log
 
       - name: Upload briefing debug artifacts
-        if: always() && steps.existing.outputs.skip != 'true'
+        if: always() && steps.eligibility.outputs.eligible == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: briefing-debug-${{ github.run_id }}
@@ -142,7 +146,7 @@ jobs:
 
       - name: Remote idempotency guard before commit
         id: prepush
-        if: steps.existing.outputs.skip != 'true'
+        if: steps.eligibility.outputs.eligible == 'true'
         env:
           REPORT_PATH: docs/past/${{ steps.type.outputs.target_date }}-${{ steps.type.outputs.label }}.md
         run: |
@@ -156,7 +160,7 @@ jobs:
           fi
 
       - name: Commit and push
-        if: steps.existing.outputs.skip != 'true' && steps.prepush.outputs.skip != 'true'
+        if: steps.eligibility.outputs.eligible == 'true' && steps.prepush.outputs.skip == 'false'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -170,26 +174,26 @@ jobs:
           fi
 
       - name: Build site
-        if: github.ref_name == 'main' && steps.existing.outputs.skip != 'true' && steps.prepush.outputs.skip != 'true'
+        if: github.ref_name == 'main' && steps.eligibility.outputs.eligible == 'true' && steps.prepush.outputs.skip == 'false'
         run: |
           pip install mkdocs-material mkdocs-callouts
           mkdocs build
 
       - name: Upload GitHub Pages artifact
-        if: github.ref_name == 'main' && steps.existing.outputs.skip != 'true' && steps.prepush.outputs.skip != 'true'
+        if: github.ref_name == 'main' && steps.eligibility.outputs.eligible == 'true' && steps.prepush.outputs.skip == 'false'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - name: Deploy to GitHub Pages
-        if: github.ref_name == 'main' && steps.existing.outputs.skip != 'true' && steps.prepush.outputs.skip != 'true'
+        if: github.ref_name == 'main' && steps.eligibility.outputs.eligible == 'true' && steps.prepush.outputs.skip == 'false'
         id: deployment
         uses: actions/deploy-pages@v4
 
       - name: Send email notification
         # The report commit is pushed with GITHUB_TOKEN, which does not wake
         # push-triggered workflows. Send once here for scheduled/manual runs.
-        if: github.ref_name == 'main' && steps.existing.outputs.skip != 'true' && steps.prepush.outputs.skip != 'true' && (github.event_name != 'workflow_dispatch' || inputs.send_email)
+        if: github.ref_name == 'main' && steps.eligibility.outputs.eligible == 'true' && steps.prepush.outputs.skip == 'false' && (github.event_name != 'workflow_dispatch' || inputs.send_email)
         env:
           BRIEFING_EMAIL_RECIPIENTS: ${{ secrets.BRIEFING_EMAIL_RECIPIENTS }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
