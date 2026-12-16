@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import os
-from datetime import date, datetime, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 
 
 HKT = timezone(timedelta(hours=8))
@@ -28,6 +28,14 @@ AFTERNOON_SCHEDULES = {
     "20 10 * * *",
     "30 11 * * *",
 }
+
+
+def briefing_cutoff(target_date: date, briefing_type: str) -> datetime:
+    if briefing_type == "morning":
+        return datetime.combine(target_date, time(8), HKT)
+    if briefing_type == "afternoon":
+        return datetime.combine(target_date, time(17, 30), HKT)
+    raise ValueError(f"Unsupported briefing_type: {briefing_type}")
 
 
 def _target_date(label: str, now_hkt: datetime) -> date:
@@ -82,29 +90,26 @@ def select_briefing(
     else:
         raise ValueError(f"Unsupported GitHub event: {event_name!r}")
 
+    cutoff = briefing_cutoff(target_date, briefing_type)
     if briefing_type == "morning":
         start_date = target_date - timedelta(days=3 if target_date.weekday() == 0 else 1)
         start = f"{start_date} 17:30"
-        end = f"{target_date} 08:00"
-        flag = "--morning"
-    elif briefing_type == "afternoon":
-        start = f"{target_date} 08:00"
-        end = f"{target_date} 17:30"
-        flag = "--afternoon"
     else:
-        raise ValueError(f"Unsupported briefing_type: {briefing_type}")
+        start = f"{target_date} 08:00"
 
     return {
-        "flag": flag,
+        "flag": f"--{briefing_type}",
         "label": briefing_type,
         "window_from": start,
-        "window_to": end,
+        "window_to": cutoff.strftime("%Y-%m-%d %H:%M"),
         "target_date": target_date.isoformat(),
         "selection_reason": selection_reason,
+        "window_ready": "true" if now_hkt >= cutoff else "false",
     }
 
 
 def main() -> None:
+    now_hkt = datetime.now(HKT)
     result = select_briefing(
         event_name=os.environ.get("EVENT_NAME") or os.environ.get("GITHUB_EVENT_NAME", ""),
         schedule=os.environ.get("EVENT_SCHEDULE", ""),
@@ -112,10 +117,11 @@ def main() -> None:
         manual_date=os.environ.get("INPUT_RUN_DATE_HKT", ""),
         dispatch_type=os.environ.get("DISPATCH_BRIEFING_TYPE", ""),
         dispatch_date=os.environ.get("DISPATCH_RUN_DATE_HKT", ""),
+        now_hkt=now_hkt,
     )
 
     with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-        for key in ("flag", "label", "window_from", "window_to", "target_date"):
+        for key in ("flag", "label", "window_from", "window_to", "target_date", "window_ready"):
             print(f"{key}={result[key]}", file=output)
 
     print(
@@ -124,6 +130,11 @@ def main() -> None:
         f"(event={os.environ.get('EVENT_NAME') or os.environ.get('GITHUB_EVENT_NAME', '')!r}, "
         f"schedule={os.environ.get('EVENT_SCHEDULE', '')!r}, reason={result['selection_reason']})"
     )
+    if result["window_ready"] == "false":
+        print(
+            f"Skipping {result['target_date']}-{result['label']}: window_not_closed "
+            f"(now={now_hkt.isoformat(timespec='seconds')}, cutoff={result['window_to']} HKT)"
+        )
 
 
 if __name__ == "__main__":

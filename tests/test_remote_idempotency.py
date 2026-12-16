@@ -2,6 +2,7 @@ import importlib
 import sys
 import types
 import unittest
+from datetime import datetime
 from pathlib import Path
 from unittest.mock import patch
 
@@ -99,6 +100,34 @@ class RemoteIdempotencyTests(unittest.TestCase):
         }
 
         self.assertEqual("remote_target_exists", mb._remote_skip_reason(check, force_rerun=False))
+
+    def test_unfinished_window_never_reaches_fetch_or_email_even_if_forced(self):
+        mb = self.mb
+        cases = [
+            ("morning", "2026-12-15 17:30", "2026-12-16 08:00", datetime(2026, 12, 16, 6, 5)),
+            ("afternoon", "2026-12-15 08:00", "2026-12-15 17:30", datetime(2026, 12, 15, 14, 57)),
+            ("morning", "2026-12-15 17:30", "2026-12-16 06:00", datetime(2026, 12, 16, 6, 5)),
+            ("afternoon", "2026-12-15 08:00", "2026-12-15 19:00", datetime(2026, 12, 15, 17, 30)),
+        ]
+        for mode, start, end, now in cases:
+            with self.subTest(mode=mode, start=start, end=end), patch.object(
+                sys, "argv", ["morning_briefing.py", f"--{mode}", "--from", start, "--to", end, "--force-rerun"]
+            ), patch.object(mb, "datetime", wraps=datetime) as clock, patch.multiple(
+                mb,
+                _load_env_from_claude_config=unittest.mock.DEFAULT,
+                _arm_run_timeout=unittest.mock.DEFAULT,
+                _clear_run_timeout=unittest.mock.DEFAULT,
+                _write_run_audit=unittest.mock.DEFAULT,
+                check_remote_report_exists=unittest.mock.DEFAULT,
+                fetch_all_feeds=unittest.mock.DEFAULT,
+                send_briefing_email=unittest.mock.DEFAULT,
+            ) as mocks:
+                clock.now.return_value = now.replace(tzinfo=mb.LOCAL_TZ)
+                mb.main()
+
+                self.assertEqual(mocks["_write_run_audit"].call_args.kwargs["skip_reason"], "window_not_closed")
+                for name in ("check_remote_report_exists", "fetch_all_feeds", "send_briefing_email"):
+                    mocks[name].assert_not_called()
 
 
 if __name__ == "__main__":

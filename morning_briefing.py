@@ -39,6 +39,7 @@ import feedparser
 from anthropic import Anthropic
 
 from briefing_runtime import env_int, write_json_artifact, write_text_artifact
+from briefing_schedule import briefing_cutoff
 
 # launchd captures stdout/stderr to files; line buffering keeps progress visible while a run is active.
 try:
@@ -2959,6 +2960,18 @@ def main():
         "remote_target_exists": None,
         "force_rerun": force_rerun,
     }
+
+    # Even a custom window or forced rerun must wait for this report's cutoff.
+    report_date = _report_date_for(window_start, window_end, briefing_type)
+    not_before = max(window_end, briefing_cutoff(report_date, briefing_type))
+    if now < not_before:
+        print(
+            f"[macro-flux {briefing_type}] Skipping before fetch/LLM: window_not_closed "
+            f"(now={actual_start_hkt}, not_before={not_before.isoformat(timespec='seconds')})"
+        )
+        _write_run_audit(audit, run_started_monotonic, result="skipped", skip_reason="window_not_closed")
+        _clear_run_timeout()
+        return
 
     remote_check = check_remote_report_exists(report_id, repo=GITHUB_PAGES_REPO, fetch=True)
     skip_reason = _remote_skip_reason(remote_check, force_rerun)
