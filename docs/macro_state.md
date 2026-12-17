@@ -1,26 +1,26 @@
-# Macro State — Last updated: 2026-12-16
+# Macro State — Last updated: 2026-12-17
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Fed hawkish repricing / AI unwind** - Status: Acceleration; Nvidia halved and global stocks close to erasing 2026 gains; next trigger US retail sales, Fed speakers.
-- **Asia FX stress / EM defense** - Status: Acceleration; BI hiked and signaled more, Taiwan official buying supports equities; next trigger BI forward guidance, TWD flows.
-- **US-China chip diplomacy** - Status: New; Trump-Xi agree to cooperate on chips but no export-rule change; next trigger Commerce or White House export scope.
-- **China slowdown / Treasury diversification** - Status: Confirmation; BofA flags recession risk, China UST holdings hit 18-year low; next trigger November activity data follow-through.
+- **Fed hawkish repricing / dollar strength** — Acceleration; dollar at highest since 2025 tariff shock and yields steepening even as activity slows; next trigger US PCE and Fed speaker validation.
+- **Middle East / Hormuz oil risk** — Reversal; tanker attacks now pricing into crude after weeks of supply-risk complacency; next trigger rerouting pace and EIA inventory.
+- **US-China chip diplomacy / AI rebound** — Confirmation; chip truce holds without export-rule change while Micron-Apple and TSMC revive tech sentiment; next trigger Commerce export scope detail.
+- **China easing vs Fed tightening / Asia FX stress** — Acceleration; China 10y below `1.5%` while Indonesia hikes fifth time and Philippines set to hike; next trigger BI guidance and PHP rate decision.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- BI post-meeting guidance and IDR reaction.
-- Taiwan foreign selling and government fund support durability.
-- US retail sales and any Fed validation of January hike.
-- White House or Commerce detail on chip export scope after Xi dinner.
-- UK BoE decision path after inflation holds at `3.6%`.
+- Hormuz tanker flow disruptions and EIA crude draw follow-through.
+- Fed speaker comments and next US PCE print validating hawkish path.
+- BOE decision after UK inflation holds at `3.6%`.
+- White House or Commerce detail on chip export scope after Xi-Trump talks.
+- BI forward guidance and Philippine rate decision for Asia FX defense.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will Fed hike repricing push USD higher and force more Asia FX hikes?
-- Can chip diplomacy translate into export-rule changes, or remains symbolic?
-- Does China slowdown and UST diversification accelerate portfolio outflows from Treasuries?
+- Will Fed hawkish repricing push USD higher and force further Asia narrowing through EM hikes?
+- Does Hormuz escalation become a sustained inflation shock, or fade as prior attacks did?
+- Can chip diplomacy evolve from symbolic cooperation to concrete export-rule revisions for AI supply chains?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- Nvidia loss `$2.9tn` market value from October peak - AI unwind anchor ([FT](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867)).
-- UK inflation `3.6%` year to November - clouds BoE path ([FT](https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e)).
-- Japan exports `11.5%` YoY growth, slowest since February - trade momentum ([CNBC](https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html)).
-- China UST holdings `US$558.7bn`, 18-year low - diversification signal ([SCMP](https://www.scmp.com/economy/economic-indicators/article/3378234/chinas-holdings-us-treasuries-hit-18-year-low-amid-american-debt-concerns)).
-- Oil near four-month lows - supply risk not pricing ([Reuters](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V)).
+- China 10-year yield below `1.5%` for the first time — easing and bond-record anchor ([BBG](https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed)).
+- UK inflation `3.6%` year to November — clouds BOE rate path ([FT](https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e)).
+- Nvidia `$2.9tn` market-value loss from October peak — AI unwind anchor despite daily rebound ([FT](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867)).
+- CFOs expect `4.4%` price increases in 2027 — sticky inflation expectations ([WSJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTg4OXktemZGMGk1U0wwWm9SN2hWVjhGTzZTZHl4UGFYYTd5TlktUWlmbEtUVC1EV3FxUk04UDlJOTNtOUZwOW9sY0syeHljeEgyd1JvUlIxeFkxNWUtUzhULW5tZ01IWjFXN0hJMUJpckVNaEN3aHZnYVVrSGJmbF9WWWpqemJSRi1WNW9MVko5NkM4OG85YWpKYlJRVlp1dUE)).
+- Bloomberg Dollar Spot Index at eighth weekly gain, highest since 2025 tariffs — USD strength anchor ([BBG](https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs)).
