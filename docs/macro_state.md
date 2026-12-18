@@ -1,26 +1,26 @@
 # Macro State — Last updated: 2026-12-18
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Hormuz oil supply shock** — Acceleration; multiple tankers attacked in the Persian Gulf and Strait of Hormuz widen physical supply risk; next trigger UKMTO rerouting advisories and Basra port operations.
-- **Global hawkish tightening / strong dollar** — Confirmation; ECB hiked to 2.75% and BOE held at 4% with February hike possible, while Fed hawks still signal 2027 hikes; next trigger BOJ decision and US Treasury yield follow-through.
-- **US-China trade truce / chip policy** — Confirmation; China and US will work to extend the truce and the H200 cap defines near-term chip trade scope; next trigger Senate/Nvidia board testimony and formal Commerce scope.
-- **AI sentiment rebound versus chip-policy uncertainty** — Acceleration; Nasdaq rallied 4% with Nvidia up and Asian stocks poised to rise, but Micron guidance missed; next trigger further AI earnings and chip-control headlines.
+- **Hormuz oil supply shock** — Fading; tanker risk premium remains but Qatar mediation and intraday oil decline cap upside; next trigger new attacks or mediation outcome.
+- **Global hawkish tightening / strong dollar** — Confirmation; BOJ hiked to `1.5%` but yen weakened, reinforcing Fed-driven dollar strength; next trigger US yields and Fed speakers.
+- **US-China Taiwan friction** — New; Washington rejects Beijing’s account of Trump remarks despite one-China commitment; next trigger Chinese MFA response.
+- **China yuan internationalization** — New; Beijing pushing global yuan use amid geopolitical turmoil; next trigger official measure details and CNH liquidity demand.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- UKMTO or maritime agency reports on further tanker attacks, rerouting, or Basra port disruptions.
-- BOJ rate decision and Ueda press guidance on the yen and next Japanese hike path.
-- US Treasury yield and dollar reaction to further Fed speakers after the ECB and BOE outcome.
-- Senate action on compelling Nvidia board testimony and any clarification of H200 cap implementation.
-- Launch-week demand signals for the HKMA offshore yuan liquidity facility and CNH funding spreads.
+- US Treasury yields and Fed speaker follow-through after BOJ hike.
+- Any new tanker attacks or Basra port disruptions; Qatar mediation outcome.
+- Chinese MFA formal rebuttal or new US clarification on Taiwan.
+- Official China yuan internationalization measure details and HKMA CNH facility demand.
+- Micron guidance fallout and US tech futures open.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will the Hormuz tanker escalation become a sustained inflation shock or remain a tactical oil risk premium?
-- Do ECB and BOE signals keep global rates restrictive enough to resume broad dollar strength into 2027?
-- Can the AI equity revival broaden beyond Nvidia and US mega-cap tech without a China chip-policy reversal?
+- Can BOJ tightening produce sustained yen strength if the Fed stays hawkish?
+- Will Taiwan rhetoric spill over into the trade truce or chip-policy talks?
+- Will China’s yuan push gain traction against broad dollar strength?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- ECB policy rate `2.75%` — new restrictive euro-area policy anchor after third hike ([FT](https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a)).
-- BOE Bank Rate `4%` — surprise hold with February hike possible ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible)).
-- ECB 2026-2027 inflation forecast `3.1%` — no return to `2%` until 2029 ([CNBC](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)).
-- Banxico policy rate `6.25%` — held after last month’s surprise cut ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut)).
-- US initial jobless claims `181,000` — historically low but distorted by state cyberattacks ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout)).
+- BOJ policy rate `1.5%` — highest since 1995; new Japan policy anchor ([BBG](https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989), [FT](https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898)).
+- Japan headline CPI `2.5%` — highest in a year ([CNBC](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)).
+- Japan core-core inflation `2.2%` — held steady, supports BOJ hawkishness ([CNBC](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)).
+- Oil weekly gain `5%` — Middle East tanker attacks reboot risk premium ([Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx)).
+- ECB wage tracker `2.7%` in 2027 — euro-area wage pressure anchor ([ECB_Press](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html)).
