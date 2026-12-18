@@ -1,26 +1,26 @@
-# Macro State — Last updated: 2026-12-17
+# Macro State — Last updated: 2026-12-18
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Hormuz oil supply shock** — Acceleration; drone hits near Basra and broader cargo targeting widen the physical supply risk; next trigger UKMTO rerouting and Basra port operations.
-- **Global hawkish tightening / strong dollar** — Acceleration; ECB and BOE set for quarter-point hikes as Iran-war inflation keeps rates restrictive; next trigger tonight's decisions and guidance.
-- **Asia FX and growth stress** — Acceleration; BSP hiked a fifth time while Singapore NODX missed badly and Southeast Asian equities near a bear market; next trigger MAS reaction and ASEAN trade prints.
-- **AI sentiment rebound versus chip-policy uncertainty** — Confirmation; US and Asian tech rally on AI deals while Trump signals possible AI safeguards and Taiwan export policy stays unchanged; next trigger trade-truce detail and Commerce scope.
+- **Hormuz oil supply shock** — Acceleration; multiple tankers attacked in the Persian Gulf and Strait of Hormuz widen physical supply risk; next trigger UKMTO rerouting advisories and Basra port operations.
+- **Global hawkish tightening / strong dollar** — Confirmation; ECB hiked to 2.75% and BOE held at 4% with February hike possible, while Fed hawks still signal 2027 hikes; next trigger BOJ decision and US Treasury yield follow-through.
+- **US-China trade truce / chip policy** — Confirmation; China and US will work to extend the truce and the H200 cap defines near-term chip trade scope; next trigger Senate/Nvidia board testimony and formal Commerce scope.
+- **AI sentiment rebound versus chip-policy uncertainty** — Acceleration; Nasdaq rallied 4% with Nvidia up and Asian stocks poised to rise, but Micron guidance missed; next trigger further AI earnings and chip-control headlines.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Tonight's ECB and BOE decisions plus language on Iran-driven energy inflation.
-- UKMTO reports on Basra port disruptions or tanker rerouting advisories.
-- EIA and IEA follow-through on crude disruption versus `2.5 million b/d` 2027 surplus.
-- MAS reaction function after Singapore NODX miss and bank-led STI slide.
-- BSP forward guidance and regional central bank responses to currency and inflation stress.
+- UKMTO or maritime agency reports on further tanker attacks, rerouting, or Basra port disruptions.
+- BOJ rate decision and Ueda press guidance on the yen and next Japanese hike path.
+- US Treasury yield and dollar reaction to further Fed speakers after the ECB and BOE outcome.
+- Senate action on compelling Nvidia board testimony and any clarification of H200 cap implementation.
+- Launch-week demand signals for the HKMA offshore yuan liquidity facility and CNH funding spreads.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Do ECB and BOE signal further tightening, deepening USD strength and Asia FX pressure?
-- Will Hormuz escalation become a sustained inflation shock or remain a tactical oil risk premium?
-- Can AI-driven equity strength broaden, or does AI-debt financing risk keep the rally selective?
+- Will the Hormuz tanker escalation become a sustained inflation shock or remain a tactical oil risk premium?
+- Do ECB and BOE signals keep global rates restrictive enough to resume broad dollar strength into 2027?
+- Can the AI equity revival broaden beyond Nvidia and US mega-cap tech without a China chip-policy reversal?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- Dollar 21-month peak ahead of ECB and BOE decisions — USD strength anchor ([Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE)).
-- Expected BOE rate `4.25%` and ECB rate `2.75%` — policy thresholds for tonight's decisions ([CNBC](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html)).
-- Singapore NODX `28.3%` versus `51.1%` consensus and `79.8%` prior — Asia export momentum anchor ([CNBC](https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html), [CNA](https://news.google.com/rss/articles/CBMingFBVV95cUxOaXRheFJrYktYN0tGS25TTVVrN19pNzBkOC1nSEduTWxtXzlpOVlZLWUwSFdlYW5mZFF5emFUd19xTzBtTDZxOVhIY1FkMUMtbEUzUld4QjFHa0hzcl9UeUw4djJGdHk4cnAzWFVsSTdfVnA2SXRuY09NQThUTEN6MGpfWEVzeWQ2U3lYYVpzWFVtaVZSNkFzTkhmc0ZEdw)).
-- Australia December inflation expectations `4.8%`, lowest since July — RBA easing anchor ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/australia-dec-inflation-expectations-fall-to-lowest-since-july)).
-- IEA expected 2027 production surplus `2.5 million b/d` — oil supply cushion against Hormuz risk ([BBG](https://www.bloomberg.com/news/videos/2026-12-17/young-oil-oversupply-contingent-on-mideast-security-video)).
+- ECB policy rate `2.75%` — new restrictive euro-area policy anchor after third hike ([FT](https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a)).
+- BOE Bank Rate `4%` — surprise hold with February hike possible ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible)).
+- ECB 2026-2027 inflation forecast `3.1%` — no return to `2%` until 2029 ([CNBC](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)).
+- Banxico policy rate `6.25%` — held after last month’s surprise cut ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut)).
+- US initial jobless claims `181,000` — historically low but distorted by state cyberattacks ([BBG](https://www.bloomberg.com/news/articles/2026-12-17/us-jobless-claims-drop-to-181-000-amid-state-cyberattack-fallout)).
