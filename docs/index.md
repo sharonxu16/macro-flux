@@ -1,83 +1,74 @@
 ---
 tags:
-  - Macro/Hormuz_Blockade
+  - Macro/US_Korea_Alliance
+  - Asset/KRW
+  - Trade/Short_KRW
   - Macro/US_China_Tech
-  - Asset/Brent
-  - Asset/USD
-  - Trade/Long_Brent
+  - Macro/Hormuz_Blockade
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 18 5PM to Dec 19 8AM HKT</small>
+<small>Dec 19 8AM to Dec 19 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> Oil supply risk re-escalated after Iranian attacks spread beyond the Strait of Hormuz and Washington imposed new petroleum and petrochemical sanctions, lifting crude by more than 5% for the week and threatening commercial shipping. US equities added a third day of gains but futures softened after Micron’s disappointing outlook and data-center regulatory overhang dented AI momentum, while the dollar pressed its best run since 2023 and the yen gave back its post-BOJ bounce. Washington tightened China tech and Taiwan policy, fast-tracking arms sales and blacklisting 47 entities, keeping geopolitical risk on semiconductors and Asian FX. China’s “new three” exports surged 60% but fiscal revenue swung from growth to contraction, reinforcing the yuan internationalization push even as policy support remains limited. The common thread is a wider risk premium across oil and tech-policy that keeps the dollar bid and favors defensive positioning in Asia FX.
+> Oil held an elevated geopolitical premium while a fresh US-Korea security strain emerged as Washington tied troop presence to trade and troop costs, adding a new risk premium to the won. US equities closed higher for a third day but Micron kept a lid on chip sentiment; European equities gained as markets digested the ECB. Trump’s claim that the China chip export dispute has been “straightened out” offered a tentative de-escalation signal, though the entity-list and Taiwan policy backdrop remains restrictive. Chinese provincial support for Huafa pointed to official efforts to contain local credit stress. The common thread is geopolitical risk now migrating from energy to Asian security alliances, keeping Asian FX defensive even where trade frictions show tentative repair.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Oil supply risk re-escalates as attacks spread beyond Hormuz and Washington targets petroleum trade
+### 📌 US troop-cost linkage to Korea trade adds fresh KRW risk
 
 **Fact**
-Oil gains more than `5%` this week as Iranian tanker attacks spread beyond Strait of Hormuz ([CNBC](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)). Iran's Revolutionary Guards Navy on Wednesday declared a "new phase" of management of the strategically vital Strait of Hormuz ([CNBC](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)). Oil set for weekly gain on Middle East tanker attacks ([Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx)). US issues Iran-related sanctions targeting petroleum and petrochemical products trade ([Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA)). Eight nations call for end to attacks on commercial shipping after talks in Berlin ([Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR)). Chinese and Indian refiners seek to loosen terms in Gulf oil contracts ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR)). 2026 was the most dangerous year for global shipping in decades, with more than `500` ships struck amid conflicts from the Gulf to the Black Sea ([FT](https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9)). Washington’s 65-year streak of year-end NDAA passage is on the brink of breaking amid heated opposition to funding the Iran war, raising concerns about chip export controls ([SCMP](https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy)).
+Trump ties future of US troops in South Korea to trade deficit; Lee Jae Myung says Seoul is lifting defence spending as Trump demands more money to keep `28,500` troops there ([SCMP](https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit)). Trump presses South Korea on trade gap, troop costs at summit ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s)). Trump threatens to pull US troops from South Korea over trade deficit ([Al Jazeera](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal — prior Hormuz narrative was fading on mediation, but today’s spread beyond the strait and US petroleum sanctions re-escalate physical supply risk.
-> * **Transmission / Market Read**: Inflation and risk-premium channel; favors **long Brent**, **long USD**, and **short Asia oil-importing FX**.
-> * **Watchpoint / Confidence**: Confirmation if further tanker attacks or official routing advisories emerge; invalidation if no new attacks and mediation confidence returns. Confidence: High.
+> * **Narrative change**: New — security reassurance is now explicitly linked to trade and cost sharing, not in prior state.
+> * **Transmission / Market Read**: Risk-premium and capital-flow channel; favors **short KRW** and **long USD/KRW** if pressure escalates.
+> * **Watchpoint / Confidence**: Watch for Seoul or Washington clarification or formal cost-sharing deal within 24-72h; Confidence: Medium.
 
-### 📌 Washington tightens China chip and Taiwan policy
+### 📌 Trump signals China chip export dispute repaired
 
 **Fact**
-US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys)). Bipartisan legislation aims to strengthen Taiwan’s defence capabilities and limit foreign purchases of American farmland ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys)). An Indonesian unit of Singaporean cloud firm Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit)). The US Commerce Department, which oversees export controls, added `47` entities to the entity list ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit)). Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC ([CNBC](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html)).
+Trump says Bessent, Lutnick 'straightened out' China chip export dispute ([Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration — prior US-China Taiwan friction moves from rhetoric to binding legislation and operational entity-list enforcement.
-> * **Transmission / Market Read**: Risk-premium and supply-chain channel; favors **short semiconductor supply-chain exposure**, **long USD/Asia FX**, and higher TWD volatility.
-> * **Watchpoint / Confidence**: Chinese or Taiwanese official response and actual enforcement timelines; High confidence due multiple official actions from Washington.
+> * **Narrative change**: Deceleration — chip-export escalation is potentially cooling, shifting from this morning’s tightening bias.
+> * **Transmission / Market Read**: Trade-policy channel; lowers acute China chip tail risk and modestly supports **KRW/TWD semiconductor exporters**.
+> * **Watchpoint / Confidence**: Need follow-up export-license or Chinese confirmation detail; Confidence: Low.
 
-### 📌 AI capex momentum cools as Micron guidance disappoints
+### 📌 Guangdong authorities signal support for Huafa bond repayment
 
 **Fact**
-Micron slides as consumer market weakness, looming data-center regulations cloud outlook ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3)). US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally ([BBG](https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm)). Stocks close higher for third day but Micron weighs on chip rally ([Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ)). US Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower ([WSJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB)). The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market ([CNN](https://news.google.com/rss/articles/CBMie0FVX3lxTE01NnZsTnZpaGkzdF92WnJlRngwMEw3MG9tM3NvbUEyb3FvS3RqV3RmdzVPOVFZcHRYZ29pUVBBRG9USDBmOUZkb3VaVGpia3Z4dXhnMG15RzQzZHpNMmJGc2xoNldBa2NQTGhYX2FYcmQ4R1ZGTFNVcXlzMA)).
+China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid concerns over its liquidity ([BBG](https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation — Macro State already flagged Micron guidance risk; today’s soft outlook and futures weakness validate AI-trade vulnerability.
-> * **Transmission / Market Read**: Earnings and risk-premium channel; favors **short AI/data-center hardware** and **long UST** if risk-off persists.
-> * **Watchpoint / Confidence**: Next memory/foundry guidance and Nasdaq closing action; Confirmation downside if futures weakness extends. Confidence: Medium.
+> * **Narrative change**: Confirmation — official comments reinforce local SOE credit support.
+> * **Transmission / Market Read**: Credit/liquidity channel; lowers idiosyncratic default risk and supports **China property credit**.
+> * **Watchpoint / Confidence**: Actual bond payment completion; Confidence: Medium.
 
 ---
 
 ## 🌍 Global Radar
 
-### 🏦 Central Banks
-- **Fed** — New York Fed President Williams says AI-driven inflation likely will require higher interest rates ([CNBC](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)).
-- **Fed** — The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? ([CNBC](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html)).
-- **BOJ** — Policy rates at `1.5%` mark a 31-year high following Friday’s move ([FT](https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b)).
-- **BOJ** — Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 ([Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2)).
-
 ### 🌐 Geopolitics & Policy
-- Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year; he also threatened to withdraw American troops from South Korea unless it pays more for their presence ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year)).
-- Wary China warns Japan on nuclear weapons after Tokyo revises defence policy ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy)).
-- North Korea blasts Japan’s ‘conspiratorial way’ to build nuclear submarines ([SCMP](https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines)).
-- Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source ([SCMP](https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source)).
+- Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies ([CNN](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc)).
+- Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign ([BBG](https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign)).
+- EU report urges rare earth production boost to cut China dependence ([SP_Global_Commodities](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzB6alRwTVhGYWRUUXIwbHVpTXdkQXBKYXdsazZIb1ZXR1J5QU9KX0xiMmxURUlyZzNtemtfdnNJQVBjSkZsLS1wcGt2RmZWREdBRFJXeE5vWlBkTGNkTTZkcVQxdHdTR1V3MGxhd2lqc0tNSUJ1eV9lWkNXd21tY2tGM0dmM2hoYllnV0dNYmNNVElNUVNSTUNNYXpsXzZLcEFMUjBlMlFfOHBKOFE2cUhjRXQ5emtySzRZX0lKYnJrTE05QVhmMk9yeFFaYmV3NzZWLU1kQVJSQQ)).
 
 ### 🛢️ Commodities
-- Aluminium market squeeze hits manufacturers despite global surplus ([FT](https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc)).
-
-### 📈 Equities
-- Anthropic soars `12%` to close above `$2 trillion` market cap for the first time ([CNBC](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)).
-- U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment ([WSJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4)).
+- COMMODITIES 2027: European diesel market faces further supply risks ([SP_Global_Commodities](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkNpdTRHdzFxOG5la0Q4Z3o2dmx5Ny10TVVYT0NlTkVGcl9oa1dnZ3V0Q2hGRGJhLUxHejZBWDFaWGhveTRHNXhncU1ZbldES25ZQzhiYUU3el9mTzhmRHlIckZDellyS2M1LUVBc2lEUU92bGVybG9wQ3BVVV9xNlZTNkxjSzZuYVJ1MTJZQjVLRS1lWEMyUVdlUWw0czd0ZHVkRXZXcUZkV2s0MmxUOGhEdE5vU0N0XzhlWnMxLWRoSmpTMVFJYkQ5Nk1yRUJQYmpZQ0RPWEVsekRw)).
+- COMMODITIES 2027: Norway's Arctic oil push faces key test as output dip looms ([SP_Global_Commodities](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTkIxbkU0eTZFazR2WTN5VEtXdS1YYk93SGoyaUlzMVNtcDItMzBXZWhxbWxNVjl4X3ZKUDMtbXZoN2NmMFgyZGhnWFkwVGJYaEF5LVZGMXBMLWpCeVR1YWlBV3luTHlfZ2ZJM21Qckx6UnZQbmE4X1RwZ2txN0hZSUk5TS1tWjREa1RtdEQ0U0N3ZHl4NzdLOWpmOVNGQk9FaG5SSWZGQXVtLTUxRHN0Q0JYZ0tZQVhhNlhtYTNNeTRpTkxmVnpmc21SZVRlSzNHa3h2RVRFbERZSFJiVWxKeXgxMXdKSHgz)).
+- COMMODITIES 2027: Overcapacity looms for global container shipping in 2027 ([SP_Global_Commodities](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZU5QaTlEdTRsTXNMTWZUQWtPUjBsMkZqdVFGZmdSeVRTMjRuVUJoaDQwMTh1U0xCX1oxYXpUbnhVd3lKMXFTNjlueFpYWXAtUHV4c0VhWWJJWmF6bl9IX2Vib3drX1hFNEtIWGFiMVBtMEhnb1IxTVlxblU0dEU4WnQ5cFdRejR2N0k0a3N1NjNXblFJM1BYc2FEc19XVXdFNDA0ajdwdmRIZ29aX0Z1bi1Dczl1NkdJT0hoRzU1ekdrcC1GdDExSmotcGo3NC1jRERYcVhqWERQamhrZ2QteVdfcnQ)).
 
 ---
 
@@ -88,42 +79,24 @@ No high-impact releases in the next 24 hours.
 ---
 
 ## 📚 Full Reading List
-
 - **BBG**
-  - [US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally](https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm)
+  - [Guangdong Authorities Say Huafa Payment Plan Shows Commitment](https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment)
+  - [Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign](https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign)
 - **Reuters**
-  - [Oil set for weekly gain on Middle East tanker attacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx)
-  - [US issues Iran-related sanctions targeting petroleum and petrochemical products trade](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA)
-  - [Eight nations call for end to attacks on commercial shipping after talks in Berlin](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR)
-  - [EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR)
-  - [Micron slides as consumer market weakness, looming data-center regulations cloud outlook](https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3)
-  - [Stocks close higher for third day but Micron weighs on chip rally](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ)
-  - [Yen wavers after BOJ delivers expected hike, dollar on best run since 2023](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2)
-- **WSJ**
-  - [US Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower](https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB)
-  - [U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4)
-  - [U.S. Natural Gas Futures End Week With Losses](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdElwOXh1X0JUX3BsY3prdU1WelJMMGl2LTNqeVRCOUtiZFBVdEx2cjI1UDJNUWFQb2pNOXdERUhRYWNOUVNGcEk2Y1RJaGktSHlBYXhqeG5VV1FCU3ZJeVA1VVJfRVlhWVZDLVphRVdtMEtmdmJRMG9ja0FDdmFIU0lrRkxsN2lOSnZocGpITTlSNGJhLW9jdnJkdw)
-- **FT**
-  - [2026 was the most dangerous year for global shipping in decades](https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9)
-  - [Bank of Japan raises rates amid inflation pressure and yen weakness](https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b)
-  - [Aluminium market squeeze hits manufacturers despite global surplus](https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc)
-- **CNBC**
-  - [Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)
-  - [Nvidia is making AI cloud providers police their customers’ customers, documents show](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html)
-  - [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
-  - [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html)
-  - [Anthropic soars 12% to close above $2 trillion market cap for the first time](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)
+  - [Trump presses South Korea on trade gap, troop costs at summit](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s)
+  - [Trump says Bessent, Lutnick 'straightened out' China chip export dispute](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o)
 - **SCMP**
-  - [US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys](https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys)
-  - [Amid Nvidia scandal, Trump administration blacklists Megaspeed unit](https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit)
-  - [US defence bill stalls over Iran war, putting China chip curbs in jeopardy](https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy)
-  - [Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year](https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year)
-  - [Wary China warns Japan on nuclear weapons after Tokyo revises defence policy](https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy)
-  - [North Korea blasts Japan’s ‘conspiratorial way’ to build nuclear submarines](https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines)
+  - [Trump ties future of US troops in South Korea to trade deficit](https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit)
 - **CNN**
-  - [The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market](https://news.google.com/rss/articles/CBMie0FVX3lxTE01NnZsTnZpaGkzdF92WnJlRngwMEw3MG9tM3NvbUEyb3FvS3RqV3RmdzVPOVFZcHRYZ29pUVBBRG9USDBmOUZkb3VaVGpia3Z4dXhnMG15RzQzZHpNMmJGc2xoNldBa2NQTGhYX2FYcmQ4R1ZGTFNVcXlzMA)
-- **Caixin**
-  - [11月“新三样”出口增六成 劳动密集型商品出口增速放缓｜贸易月报 - 财新](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wekhoY2RIcjloYUU1bHZCdWF6bURVVDRHY19OWnFNT1VWcDFBeFlQdVA2am5mT2VxMW1IMko2X0lFeXY3U1pEc3BfQ1g5S3FneGEtdS1uYTlvaFpIclRGNkQxZVk)
-  - [11月财政收入同比由增转降 支出进度持续偏慢 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BeWUxalJJbXpITTBSOFVGX1IzeE9jSnQwZ1pjYjc3SFlBRl9ybEQyMnoycnFvYUlQZ1R6QVkxaUlnOVF0aEo3U05PNUw3dVdPREVoOHNxc0lKYUdjNzhkWm1B)
-- **CCTV**
-  - [工业经济平稳增长 高端制造支撑明显 - 央视网](https://news.google.com/rss/articles/CBMieEFVX3lxTFBkOXdTbE5kYXJiNmFybXpPNV9CQzhteUhtd1dfV0FWcFlCLU5WYU9Oc084Mjc4UWJTRVF0ZHJHd1o4Y0pIVkJWSGdoUnZEb3FWSE04cExwUWZWMG5zNFZlTy03cGVDM0dlMFZhWEtYZDJ5bUJuOHpCdQ)
+  - [Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc)
+- **Al Jazeera**
+  - [Trump threatens to pull US troops from South Korea over trade deficit](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit)
+- **BusinessTimes**
+  - [European shares gain as investors digest ECB rate decision](https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2NscGZ4M0FlWWhZY2hnOUZzaUJJVG83YWNNeUl0anVrMURIem13bXdhNjVibWZVbW03S09QazdwbTZoN1FKaFZXbmJJWmM4MTJMbVBIYzFTM2RMS3hKc3NFMDRuSm5WaUV4SEh3YkRYX25aLTMxSTdxRmhqT0dhWE1NbENIWTdhcHdQSVNfNU5EdWlpSVdOeWhKQ25DMUNsVWtRY25VZG9PWk8teVZGVTRkN192c1FIOEhPY2QwWFQyVEt6Y3d2YVlLakw1dw)
+- **SP_Global_Commodities**
+  - [EU report urges rare earth production boost to cut China dependence](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzB6alRwTVhGYWRUUXIwbHVpTXdkQXBKYXdsazZIb1ZXR1J5QU9KX0xiMmxURUlyZzNtemtfdnNJQVBjSkZsLS1wcGt2RmZWREdBRFJXeE5vWlBkTGNkTTZkcVQxdHdTR1V3MGxhd2lqc0tNSUJ1eV9lWkNXd21tY2tGM0dmM2hoYllnV0dNYmNNVElNUVNSTUNNYXpsXzZLcEFMUjBlMlFfOHBKOFE2cUhjRXQ5emtySzRZX0lKYnJrTE05QVhmMk9yeFFaYmV3NzZWLU1kQVJSQQ)
+  - [COMMODITIES 2027: European diesel market faces further supply risks](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkNpdTRHdzFxOG5la0Q4Z3o2dmx5Ny10TVVYT0NlTkVGcl9oa1dnZ3V0Q2hGRGJhLUxHejZBWDFaWGhveTRHNXhncU1ZbldES25ZQzhiYUU3el9mTzhmRHlIckZDellyS2M1LUVBc2lEUU92bGVybG9wQ3BVVV9xNlZTNkxjSzZuYVJ1MTJZQjVLRS1lWEMyUVdlUWw0czd0ZHVkRXZXcUZkV2s0MmxUOGhEdE5vU0N0XzhlWnMxLWRoSmpTMVFJYkQ5Nk1yRUJQYmpZQ0RPWEVsekRw)
+  - [COMMODITIES 2027: Norway's Arctic oil push faces key test as output dip looms](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTkIxbkU0eTZFazR2WTN5VEtXdS1YYk93SGoyaUlzMVNtcDItMzBXZWhxbWxNVjl4X3ZKUDMtbXZoN2NmMFgyZGhnWFkwVGJYaEF5LVZGMXBMLWpCeVR1YWlBV3luTHlfZ2ZJM21Qckx6UnZQbmE4X1RwZ2txN0hZSUk5TS1tWjREa1RtdEQ0U0N3ZHl4NzdLOWpmOVNGQk9FaG5SSWZGQXVtLTUxRHN0Q0JYZ0tZQVhhNlhtYTNNeTRpTkxmVnpmc21SZVRlSzNHa3h2RVRFbERZSFJiVWxKeXgxMXdKSHgz)
+  - [COMMODITIES 2027: Overcapacity looms for global container shipping in 2027](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZU5QaTlEdTRsTXNMTWZUQWtPUjBsMkZqdVFGZmdSeVRTMjRuVUJoaDQwMTh1U0xCX1oxYXpUbnhVd3lKMXFTNjlueFpYWXAtUHV4c0VhWWJJWmF6bl9IX2Vib3drX1hFNEtIWGFiMVBtMEhnb1IxTVlxblU0dEU4WnQ5cFdRejR2N0k0a3N1NjNXblFJM1BYc2FEc19XVXdFNDA0ajdwdmRIZ29aX0Z1bi1Dczl1NkdJT0hoRzU1ekdrcC1GdDExSmotcGo3NC1jRERYcVhqWERQamhrZ2QteVdfcnQ)
+
+---
