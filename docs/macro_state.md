@@ -1,23 +1,21 @@
 # Macro State — Last updated: 2026-12-20
 
-## Active Narratives
-- **Global synchronized DM tightening** - Status: New; ECB and BOJ year-end hikes reset global rate expectations and pressure duration and risk assets; next trigger post-meeting guidance and market pricing of further hikes.
-- **Energy supply risk broadening** - Status: Acceleration; Iraq bypass pipeline plans and Russian refinery strike widen oil supply risk beyond Hormuz; next trigger refinery outage scale or Gulf transit disruption.
-- **US-China tech de-escalation** - Status: Confirmation; Trump says chip export dispute straightened out but Taiwan blacklist probe adds restriction; next trigger license or blacklist findings.
-- **Industrial metals supply squeeze** - Status: New; 10-day suspension of Anglo American's Los Bronces copper mine adds near-term copper supply disruption; next trigger mine restart inspection.
+## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
+- **China proactive fiscal and orderly yuan appreciation** — Status: New; official 2027 policy guidance adds domestic growth and FX support; next trigger specific deficit/quota targets or PBoC guidance.
+- **Middle East energy/shipping risk escalation** — Status: Acceleration; physical rerouting and strikes widen oil supply risk premium; next trigger official routing advisories or further energy-infrastructure strikes.
+- **Global synchronized DM tightening** — Status: Confirmation; prior ECB/BOJ year-end hikes keep duration and risk assets pressured; next trigger post-meeting guidance and 2027 rate pricing.
+- **HK IPO pipeline cooling** — Status: New; 600 deals waiting signals equity capital-market fatigue; next trigger pipeline conversions and listing approvals.
 
-## Watchpoints
-- ECB and BOJ post-meeting communication and market pricing over next 24-72 hours.
-- Russian refinery damage assessment and any escalation around energy infrastructure.
-- Taiwan blacklist investigation findings and US export-license terms.
-- Chile mine closure enforcement and restart timeline.
-- Houthi or Saudi further strikes on energy infrastructure.
+## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
+- 2027 China fiscal deficit/quota targets or PBoC FX smoothing.
+- Further Iran/Houthi attacks or official shipping rerouting advisories.
+- Post-ECB/BOJ communication and market pricing of 2027 hikes.
+- Hong Kong IPO pipeline conversion and listing approvals.
 
-## Open Questions
-- Will synchronized ECB and BOJ tightening extend global financial conditions pressure into Q1 2027?
-- Can Iraq's pipeline bypass plans materially reduce the Hormuz risk premium?
-- Will Taiwan blacklist probe disrupt Asia semiconductor supply chains or capital flows?
+## Open Questions (max 3 — only unresolved questions that affect positioning)
+- Will China's orderly yuan appreciation objective override global DM tightening for CNH?
+- Can shipping rerouting via Indian ports cap the oil supply risk premium?
+- Will the HK IPO backlog clear or signal broader China risk-appetite fatigue?
 
-## Key Levels
-- `$4.5 trillion` AI market debate ([BBG](https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market)) - threshold for US equity risk repricing.
-- `10 days` Chile mine shutdown ([BBG](https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile)) - copper supply disruption window.
+## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
+- `600 deals` Hong Kong IPO waiting list ([BBG](https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting)) — measures equity capital-market supply overhang.
