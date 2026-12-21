@@ -1,94 +1,78 @@
 ---
 tags:
   - Macro/Hormuz_Blockade
-  - Asset/Brent
-  - Macro/China_Fiscal
   - Macro/Chip_Export_Controls
-  - Asset/JPY
+  - Asset/Brent
+  - Asset/Copper
+  - Trade/Long_Brent
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 18 5PM to Dec 21 8AM HKT</small>
+<small>Dec 21 8AM to Dec 21 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> Middle East shipping and energy risk escalated over the weekend as attacks spread beyond the Strait of Hormuz to oil terminals at Iraq’s Basra ports, with tankers struck by drones and Houthi operations hitting Saudi energy infrastructure. Oil is set for a weekly gain and shipowners are shifting transshipment demand toward Indian ports, tightening the physical supply channel. The Bank of Japan raised policy rates to `1.5%`, a 31-year high, reinforcing the global tightening shock already pressuring duration and risk assets. Separately, Washington accelerated AI chip export controls with new Senate legislation and an entity-list expansion across China, Japan, South Korea, Singapore, Thailand and Indonesia, clouding Asia’s tech supply chain. China’s 2027 policy guidance signals more proactive fiscal support even as November fiscal revenue shifted from growth to contraction and spending progress stayed slow. The cross-market thread is supply-side risk: energy chokepoints, chip restrictions and tighter DM policy all point to a higher risk premium in Asia FX and commodities.
+> Middle East shipping risk extended into the Asian afternoon as two more vessels were attacked near Hormuz and Secretary Rubio confirmed Washington is not close to resolving the Iran conflict, keeping a floor under crude despite quieter holiday trading. Broader commodity supply stress is also building: US rice futures surged to an 18-year high on tightening global supply, while copper rebounded on a weaker dollar and mine disruptions in Chile. Asia's equity and FX complex took the geopolitics in stride, with regional shares climbing, the won leading gains, and investors appearing to shrug off the latest US AI chip export restrictions even as Singapore moved to tighten enforcement against Megaspeed. China held its lending benchmarks unchanged for a nineteenth consecutive month, leaving no incremental domestic easing impulse. The cross-market thread is supply-side risk: energy, food, metals, and semiconductor chokepoints are all feeding an inflation and risk-premium impulse against a backdrop of resilient Asian asset prices.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Middle East Shipping and Energy Risk Escalation
+### 📌 Hormuz Escalation Continues Despite No US Resolution
 
 **Fact**
-**Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies** ([CNN](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc)). **Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify** ([BBG](https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify)). Two oil tankers struck by drone at Iraq's Basra ports, say sources ([Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw)). Oil set for weekly gain on Middle East tanker attacks ([Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx)). Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes ([FT](https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff)). More than 500 ships struck amid conflicts from the Gulf to the Black Sea ([FT](https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9)). Iranian Efforts to Lift the Naval Blockade Could Restart Major Fighting in the Persian Gulf ([ISW](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2sxX0I3cC1NMnBWVWl0UkRYY1h2dURuYUNYR2kwa1ZVRDNpUUxCUWtlSGkxUFFNUmZ2WDZIMjU2QWRtR09CcUZPdF9EaEpJSnk1d1g0aFE4cl9ZcFRvd3YybkNrTWhDNk9WWHVLck9UT09DT1M4SUJFQXQ3WC1SanByRUJpYjQyd0Y2MUxJQk9haWswOWZveXVudFhmUkw0d3dvWmo4RldQcjBjNk9ub0NaOFRQQ241bWpIR0x3eS1XckpqUEhGUVFQSUp2M0VLZ3dsbU84cGVHZw)). Eight nations call for end to attacks on commercial shipping after talks in Berlin ([Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR)). Yemen's Houthis hit Saudi gas company with drone ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz)). More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July ([Al Jazeera](https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea)).
+Two more ships attacked in Hormuz as Iran remains defiant. Foreign Minister Abbas Araghchi says Iran won't kneel before the enemy despite US pressure ([Al Jazeera](https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant)). Rubio confirmed U.S. is not close to resolving Iran war as attacks in Hormuz continue. Speaking in an interview to Fox News, Rubio said "no" when asked if the U.S. was any closer to a resolution of the conflict ([CNBC](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html)). Ship ablaze at Yemeni port after reported Saudi-led strike ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike)). Saudi-led coalition releases video of Houthi missile interceptions ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions)). Oil stable as caution remains over Middle East backdrop ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because strikes now target Iraq’s Basra oil terminals and Saudi gas infrastructure, beyond the prior Hormuz shipping disruption.
-> * **Transmission / Market Read**: Risk-premium and energy-supply channel; favors **long Brent** and **short Asia FX** until rerouting via Indian ports is confirmed.
-> * **Watchpoint / Confidence**: Pivot to neutral if Indian-port transshipment normalizes and no new tanker strikes occur; hard invalidation on further terminal attacks. Confidence: High.
+> * **Narrative change**: Acceleration versus the morning brief: new Hormuz attacks and Rubio confirming no resolution extend the escalation.
+> * **Transmission / Market Read**: Risk-premium channel favors **long Brent** and **short KRW**; stable crude signals partial absorption.
+> * **Watchpoint / Confidence**: New tanker strikes or Indian-port rerouting advisories within 24-72h would confirm; Confidence: High, multiple primary sources.
 
-### 📌 Bank of Japan Policy Rate Hits 1.5%, 31-Year High
+### 📌 Commodity Supply Shock Broadens Beyond Oil
 
 **Fact**
-Bank of Japan raises rates amid inflation pressure and yen weakness ([FT](https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b)). Policy rates at `1.5%` mark a 31-year high following Friday’s move ([FT](https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b)). Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions ([Investing](https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170)).
+US rice futures climbed to the highest in 18 years as supplies tighten across major producing nations, spurring fears the staple grain will fan food inflation ([BBG](https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk)). Copper Extends Rebound on Weaker Dollar and Supply Disruptions ([BBG](https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions)). Copper mine in Chile still spilling contaminated water into river. Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes ([Al Jazeera](https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation of synchronized DM tightening as BOJ hikes to a 31-year high, aligning with Fed and ECB moves.
-> * **Transmission / Market Read**: Policy channel; supports **long JPY** against low-yield Asia FX, though dollar dominance may limit upside.
-> * **Watchpoint / Confidence**: Post-BOJ guidance and 2027 rate pricing; reversal if yen gives back gains and dollar extends its weekly advance. Confidence: Medium.
+> * **Narrative change**: New commodity supply shock beyond energy: rice at 18-year high and Chile copper spill broaden inflation risk.
+> * **Transmission / Market Read**: Inflation channel supports **long rice futures** and **long copper**; adds food and input cost pressure favoring **higher USD/Asia FX**.
+> * **Watchpoint / Confidence**: Watch next FAO/EIA inventory or Chile remediation headlines; Confidence: Medium, single-source per commodity.
 
-### 📌 US AI Chip Export Controls and Entity-List Expansion
+### 📌 Chip Export Control Enforcement Reaches Singapore
 
 **Fact**
-The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points between the two powers ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal)). Senate approves AI chip export control bills amid Nvidia scandal, sends to House ([CNBC](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)). US Senate passes export-control legislation amid Nvidia concerns ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz)). 美国将中日韩、新马泰、印尼等国47家公司纳入出口管制“实体清单” ([Caixin](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTWmE2clZILWNqb2ZmcFA1eU40aTZ3U2l1QWZPcHpWWEt5bU9oUnJzclBVcEtpX2M5NTc5a0FIa1RlbDd6czF6dFJUUHJxMF9acmI2enVlczdmOXZTZWI2V3hNUjE)). Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing ([CNBC](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html)). Washington’s 65-year streak that has seen bipartisan passage of the National Defense Authorization Act by year-end is on the brink of breaking amid heated opposition to funding the Iran war, raising concerns about chip export controls ([SCMP](https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy)).
+Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks ([CNBC](https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html)). Singapore has legal basis for action against Megaspeed, minister says ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr)). Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam ([CNA](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0xKQ1QtYU9wTnNLVWsta0w4NFVXTVFNcmtfUkFDZjI3akN3UFlGMUR5LU1URUhZb2oxcGlkZEhObWwtenFEWTBOdFVpck1fOU8ya3ZQcU9nX1piU2labFd5ZzFyTG5iMEM3Y1k2ZllFdTN4SGJyUkptNlJUOXBQdk9VZkhIRmJ6UG5BNTFmazBuQkk)). Singapore does not want or need businesses misusing its trusted reputation: Josephine Teo ([BT](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcjdpTkN0ZUN4NXkzMmtmb1YzdDlwNFFKV3Jnc0NwMkc0ZHpBdXVxNmFLSVE2Zjg5dXJDNzZZMDNlYzhJQzhTN3JqUFJIRTJQOWNGcWM4UDRBSXR4Q3l1bzkzUzkzR3R5b3prdTZWeVZYbmgzamtTMVBibXROdWlwcmFJZWJLUC00ZGdjYXJUV3h3bXdSSlNocEpKbV9XN0VxNmtWcjVXaTRTM0JSbkRrY3BtQjNDTmdZa2xwcEJmVVl0NHF5R2wwdjV6MA)). Asian Investors Shrug Off New US AI Chip Restrictions on China ([BBG](https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration in US-China tech containment as Senate passes export-control bills and Commerce expands its entity list across Asia.
-> * **Transmission / Market Read**: Capital-flow and risk-premium channel; favors **long USD/Asia FX** and **short regional semiconductor suppliers** until scope clarifies.
-> * **Watchpoint / Confidence**: House action on chip bills or China rare-earth/export retaliation in the next 72 hours. Confidence: Medium.
-
-### 📌 China Signals More Proactive Fiscal Policy for 2027
-
-**Fact**
-China Plans More Proactive Fiscal Policy for 2027, CCTV Says ([BBG](https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says)). 推动经济持续向新向优向好发展——韩文秀解读中央经济工作会议精神 ([Xinhua](https://www.news.cn/fortune/20261220/6cf4ea9d692847039a3c6e56265ae6ae/c.html)). 11月财政收入同比由增转降 支出进度持续偏慢 ([Caixin](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BeWUxalJJbXpITTBSOFVGX1IzeE9jSnQwZ1pjYjc3SFlBRl9ybEQyMnoycnFvYUlQZ1R6QVkxaUlnOVF0aEo3U05PNUw3dVdPREVoOHNxc0lKYUdjNzhkWm1B)).
-
-> [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation of the prior proactive-fiscal stance; November revenue shifting negative adds urgency to easing.
-> * **Transmission / Market Read**: Growth and liquidity channel; supports **long CNH** and China duration, with fiscal supply overhang a partial offset.
-> * **Watchpoint / Confidence**: Concrete 2027 deficit/quota targets or PBoC FX smoothing signals. Confidence: Medium.
+> * **Narrative change**: Acceleration of US-China tech containment: enforcement extends to a Singapore intermediary while equity markets shrug.
+> * **Transmission / Market Read**: Supply-chain risk premium tilts toward **higher USD/Asia FX**; muted equity reaction tempers broad risk-off for now.
+> * **Watchpoint / Confidence**: Confirmation if Singapore details penalties or new entity-list actions emerge; Confidence: Medium, multiple official reports.
 
 ---
 
 ## 🌍 Global Radar
 
+### 📊 Economic Indicators
+- Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027 ([FT](https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291)).
+
 ### 🏦 Central Banks
-- **Federal Reserve** — New York Fed President Williams says AI-driven inflation likely will require higher interest rates ([CNBC](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)).
-- **Federal Reserve** — The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? ([CNBC](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html)).
-- **Federal Reserve** — Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street ([FT](https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9)).
+- **PBOC** — China holds lending benchmarks in December for 19th successive month ([Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF)).
 
 ### 🌐 Geopolitics & Policy
-- Trump ties future of US troops in South Korea to trade deficit ([SCMP](https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit)).
-- The US president also threatened to withdraw American troops from South Korea unless it pays more for their presence ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year)).
-- US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys)).
-- Beijing said on Friday that it would watch Tokyo’s next steps closely after Japan’s cabinet approved revisions to three key security documents ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy)).
-- China has issued its first rules governing joint military training with foreign forces, aiming to deepen the People’s Liberation Army’s international cooperation and boost its combat readiness ([SCMP](https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces)).
+- Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its `€1bn-a-day` deficit with China with other countries ([FT](https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0)).
+- South Korea says it held no talks with US on troop withdrawal or cuts ([Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUlReGdiVnhQU1dHZDJRdTM0SnJmR0Y2QXQwcW1sR1RENDFMRHhsM09YT21CNnVrazU0YXVSUm9sdzJWNUozbXZtS0VBbEZ3ZkR1TFZKeXY0M3ZKQVdTTTFiLWxPTDl5OW5RNEItSTJaWG1zWUxiVFJtMkdKamttdnNGXzc3RmJQYUNURnRuRTkwRGFFLUxscC1YN2I0aWhrZmpYc3ZfR3NMTGtT)).
+- Beijing sees stalled `US$14b` Taiwan arms sale as a test of US sincerity: former official ([SCMP](https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official)).
 
 ### 🛢️ Commodities
-- EU report urges rare earth production boost to cut China dependence ([S&P Global](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzB6alRwTVhGYWRUUXIwbHVpTXdkQXBKYXdsazZIb1ZXR1J5QU9KX0xiMmxURUlyZzNtemtfdnNJQVBjSkZsLS1wcGt2RmZWREdBRFJXeE5vWlBkTGNkTTZkcVQxdHdTR1V3MGxhd2lqc0tNSUJ1eV9lWkNXd21tY2tGM0dmM2hoYllnV0dNYmNNVElNUVNSTUNNYXpsXzZLcEFMUjBlMlFfOHBKOFE2cUhjRXQ5emtySzRZX0lKYnJrTE05QVhmMk9yeFFaYmV3NzZWLU1kQVJSQQ)).
-- Chile ordered Anglo American’s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill)).
-- COMMODITIES 2027: European diesel market faces further supply risks ([S&P Global](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkNpdTRHdzFxOG5la0Q4Z3o2dmx5Ny10TVVYT0NlTkVGcl9oa1dnZ3V0Q2hGRGJhLUxHejZBWDFaWGhveTRHNXhncU1ZbldES25ZQzhiYUU3el9mTzhmRHlIckZDellyS2M1LUVBc2lEUU92bGVybG9wQ3BVVV9xNlZTNkxjSzZuYVJ1MTJZQjVLRS1lWEMyUVdlUWw0czd0ZHVkRXZXcUZkV2s0MmxUOGhEdE5vU0N0XzhlWnMxLWRoSmpTMVFJYkQ5Nk1yRUJQYmpZQ0RPWEVsekRw)).
-
-### 📈 Equities
-- Anthropic soars `12%` to close above `$2 trillion` market cap for the first time ([CNBC](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)).
+- Gold holds steady as markets await inflation data for Fed rate clues ([Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE)).
 
 ---
 
@@ -101,63 +85,30 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify](https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify)
-  - [China Plans More Proactive Fiscal Policy for 2027, CCTV Says](https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says)
-
+  - [Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk](https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk)
+  - [Copper Extends Rebound on Weaker Dollar and Supply Disruptions](https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions)
+  - [Asian Investors Shrug Off New US AI Chip Restrictions on China](https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video)
 - **Reuters**
-  - [Two oil tankers struck by drone at Iraq's Basra ports, say sources](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw)
-  - [Oil set for weekly gain on Middle East tanker attacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx)
-  - [Eight nations call for end to attacks on commercial shipping after talks in Berlin](https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR)
-  - [Yemen's Houthis hit Saudi gas company with drone](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz)
-  - [US Senate passes export-control legislation amid Nvidia concerns](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz)
-  - [China records first shipment of gallium to the US since 2023](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWVJeHZ2MmZFc21UZmpoQXd3WlpYdFlfZ2ZyNWIxNlVrQmF2aVQzb2VOZmdPTTM3RURGb2RBUUd2UWdTSWYtV1F2RkcxbXA2TmR3VHJHVG1RbzRIZklnVloxLWlheXphWkpMQnhFLThweVlkT2lDRjJmejVabVR1cXNMX0p3d2diYnFkY0FsRWpTSnpRT1JoM05VZ2RlVzNwNTVwZWtUVTRQdw)
-
-- **FT**
-  - [Shipowners look to Indian ports for safety as Iran steps up attacks](https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff)
-  - [2026 was the most dangerous year for global shipping in decades](https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9)
-  - [Bank of Japan raises rates amid inflation pressure and yen weakness](https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b)
-  - [Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street](https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9)
-  - [US stocks extend gains after one-day surge](https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f)
-
+  - [China holds lending benchmarks in December for 19th successive month](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF)
+  - [South Korea says it held no talks with US on troop withdrawal or cuts](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUlReGdiVnhQU1dHZDJRdTM0SnJmR0Y2QXQwcW1sR1RENDFMRHhsM09YT21CNnVrazU0YXVSUm9sdzJWNUozbXZtS0VBbEZ3ZkR1TFZKeXY0M3ZKQVdTTTFiLWxPTDl5OW5RNEItSTJaWG1zWUxiVFJtMkdKamttdnNGXzc3RmJQYUNURnRuRTkwRGFFLUxscC1YN2I0aWhrZmpYc3ZfR3NMTGtT)
+  - [Gold holds steady as markets await inflation data for Fed rate clues](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE)
+  - [Shares climb in Asia, traders wary on Nvidia, inflation](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ)
+  - [Singapore has legal basis for action against Megaspeed, minister says](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXRmYllCNkxUMVZBZjBuSTQ5cGMzWU5sNHZpV3hmSzZ6RURDRmIyc1ctNFpkMFpkMXRYRVlLRjVxdWVQVExEbnZEY3NDY3l5UkxYLXE3TUF4ek5VTmFzRF9EQTB0ckNvNzFzNkI4LVljTHdzZGJoNWo4MmY3bDhoQWhtY240czVnTjhSLURLR0p3bzFJVkpXREE5QmdJbHRlTlBCLVBCLVpsME9KSTh5QVVzVDRNZ3dr)
+  - [Oil stable as caution remains over Middle East backdrop](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13)
 - **CNBC**
-  - [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)
-  - [Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html)
-  - [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)
-  - [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html)
-  - [Anthropic soars 12% to close above $2 trillion market cap for the first time](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)
-
+  - [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html)
+  - [Nvidia customer Megaspeed could face further action in Singapore](https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html)
+- **FT**
+  - [Has Australia’s economic luck finally run out?](https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291)
+  - [EU to review free trade agreements to root out hidden barriers](https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0)
 - **SCMP**
-  - [US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China](https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal)
-  - [US defence bill stalls over Iran war, putting China chip curbs in jeopardy](https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy)
-  - [Trump ties future of US troops in South Korea to trade deficit](https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit)
-  - [Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year](https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year)
-  - [US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys](https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys)
-  - [Wary China warns Japan on nuclear weapons after Tokyo revises defence policy](https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy)
-  - [China issues first rules for joint military training with foreign forces](https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces)
-
-- **CNN**
-  - [Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc)
-
+  - [Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official](https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official)
 - **Al Jazeera**
-  - [Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea](https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea)
-  - [Chile suspends Anglo American copper mine after toxic river spill](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill)
-
-- **Caixin**
-  - [11月财政收入同比由增转降 支出进度持续偏慢](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BeWUxalJJbXpITTBSOFVGX1IzeE9jSnQwZ1pjYjc3SFlBRl9ybEQyMnoycnFvYUlQZ1R6QVkxaUlnOVF0aEo3U05PNUw3dVdPREVoOHNxc0lKYUdjNzhkWm1B)
-  - [美国将中日韩、新马泰、印尼等国47家公司纳入出口管制“实体清单”](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTWmE2clZILWNqb2ZmcFA1eU40aTZ3U2l1QWZPcHpWWEt5bU9oUnJzclBVcEtpX2M5NTc5a0FIa1RlbDd6czF6dFJUUHJxMF9acmI2enVlczdmOXZTZWI2V3hNUjE)
-
-- **Xinhua**
-  - [推动经济持续向新向优向好发展——韩文秀解读中央经济工作会议精神](https://www.news.cn/fortune/20261220/6cf4ea9d692847039a3c6e56265ae6ae/c.html)
-
-- **ISW**
-  - [Iranian Efforts to Lift the Naval Blockade Could Restart Major Fighting in the Persian Gulf](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2sxX0I3cC1NMnBWVWl0UkRYY1h2dURuYUNYR2kwa1ZVRDNpUUxCUWtlSGkxUFFNUmZ2WDZIMjU2QWRtR09CcUZPdF9EaEpJSnk1d1g0aFE4cl9ZcFRvd3YybkNrTWhDNk9WWHVLck9UT09DT1M4SUJFQXQ3WC1SanByRUJpYjQyd0Y2MUxJQk9haWswOWZveXVudFhmUkw0d3dvWmo4RldQcjBjNk9ub0NaOFRQQ241bWpIR0x3eS1XckpqUEhGUVFQSUp2M0VLZ3dsbU84cGVHZw)
-
-- **S&P Global**
-  - [EU report urges rare earth production boost to cut China dependence](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzB6alRwTVhGYWRUUXIwbHVpTXdkQXBKYXdsazZIb1ZXR1J5QU9KX0xiMmxURUlyZzNtemtfdnNJQVBjSkZsLS1wcGt2RmZWREdBRFJXeE5vWlBkTGNkTTZkcVQxdHdTR1V3MGxhd2lqc0tNSUJ1eV9lWkNXd21tY2tGM0dmM2hoYllnV0dNYmNNVElNUVNSTUNNYXpsXzZLcEFMUjBlMlFfOHBKOFE2cUhjRXQ5emtySzRZX0lKYnJrTE05QVhmMk9yeFFaYmV3NzZWLU1kQVJSQQ)
-  - [COMMODITIES 2027: European diesel market faces further supply risks](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkNpdTRHdzFxOG5la0Q4Z3o2dmx5Ny10TVVYT0NlTkVGcl9oa1dnZ3V0Q2hGRGJhLUxHejZBWDFaWGhveTRHNXhncU1ZbldES25ZQzhiYUU3el9mTzhmRHlIckZDellyS2M1LUVBc2lEUU92bGVybG9wQ3BVVV9xNlZTNkxjSzZuYVJ1MTJZQjVLRS1lWEMyUVdlUWw0czd0ZHVkRXZXcUZkV2s0MmxUOGhEdE5vU0N0XzhlWnMxLWRoSmpTMVFJYkQ5Nk1yRUJQYmpZQ0RPWEVsekRw))
-
-- **BusinessTimes**
-  - [European shares gain as investors digest ECB rate decision](https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2NscGZ4M0FlWWhZY2hnOUZzaUJJVG83YWNNeUl0anVrMURIem13bXdhNjVibWZVbW03S09QazdwbTZoN1FKaFZXbmJJWmM4MTJMbVBIYzFTM2RMS3hKc3NFMDRuSm5WaUV4SEh3YkRYX25aLTMxSTdxRmhqT0dhWE1NbENIWTdhcHdQSVNfNU5EdWlpSVdOeWhKQ25DMUNsVWtRY25VZG9PWk8teVZGVTRkN192c1FIOEhPY2QwWFQyVEt6Y3d2YVlLakw1dw)
-
-- **Investing**
-  - [Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions](https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170)
+  - [Two more ships attacked in Hormuz as Iran remains defiant](https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant)
+  - [Ship ablaze at Yemeni port after reported Saudi-led strike](https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike)
+  - [Saudi-led coalition releases video of Houthi missile interceptions](https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions)
+  - [Copper mine in Chile still spilling contaminated water into river](https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river)
+- **CNA**
+  - [Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam](https://news.google.com/rss/articles/CBMikwFBVV95cUxNa0xKQ1QtYU9wTnNLVWsta0w4NFVXTVFNcmtfUkFDZjI3akN3UFlGMUR5LU1URUhZb2oxcGlkZEhObWwtenFEWTBOdFVpck1fOU8ya3ZQcU9nX1piU2labFd5ZzFyTG5iMEM3Y1k2ZllFdTN4SGJyUkptNlJUOXBQdk9VZkhIRmJ6UG5BNTFmazBuQkk)
+- **BT**
+  - [Singapore does not want or need businesses misusing its trusted reputation: Josephine Teo](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcjdpTkN0ZUN4NXkzMmtmb1YzdDlwNFFKV3Jnc0NwMkc0ZHpBdXVxNmFLSVE2Zjg5dXJDNzZZMDNlYzhJQzhTN3JqUFJIRTJQOWNGcWM4UDRBSXR4Q3l1bzkzUzkzR3R5b3prdTZWeVZYbmgzamtTMVBibXROdWlwcmFJZWJLUC00ZGdjYXJUV3h3bXdSSlNocEpKbV9XN0VxNmtWcjVXaTRTM0JSbkRrY3BtQjNDTmdZa2xwcEJmVVl0NHF5R2wwdjV6MA)
