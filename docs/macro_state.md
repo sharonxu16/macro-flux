@@ -1,25 +1,25 @@
 # Macro State — Last updated: 2026-12-22
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Middle East energy escalation** — Status: Acceleration; Iraq and Kuwait attacks plus Rubio no-resolution keep Hormuz risk premium alive; next trigger further drone/missile responses or tanker rerouting.
-- **US-China technology containment** — Status: Acceleration; Congress chip export bill moves to Trump and Senate backs tighter AI chip controls; next trigger Trump signature or China retaliation.
-- **Asia FX de-dollarization** — Status: New; HK-Indonesia yuan-rupiah settlement expands local-currency settlement; next trigger further ASEAN local-currency deals.
-- **US rates firming** — Status: Acceleration; Treasury yields retake 5% and Fed’s preferred inflation gauge is expected to cement tightening plans; next trigger PCE release.
+- **Middle East energy escalation** — Status: Acceleration; IRGC claims US Patriot hit in Kuwait, Eisenkot-Trump meeting later Tuesday; next trigger US/Israeli military response or further IRGC strikes.
+- **US-China technology containment** — Status: Acceleration; House chip bill sent to Trump, China summons chipmakers, Intel secures non-binding China AI chip commitments; next trigger Trump signature or China export retaliation.
+- **Asia FX pressure from firm US yields** — Status: Confirmation; dollar steady, 10Y yield above 5%, won pares rally, Chinese yields at record low; next trigger US PCE release.
+- **China domestic stagnation risk** — Status: New; record-low bond yields stoke Japan-style stagnation comparisons; next trigger PBOC liquidity/fiscal signals.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Iraq or Kuwait escalation response or Hormuz rerouting advisories.
-- Trump signature on chip export bill and any China retaliation.
-- EU-China WTO dairy challenge formal dispute steps.
-- EU gas storage and weather-driven demand normalization.
-- US PCE release confirming or challenging tightening bets.
+- Eisenkot-Trump meeting and any expansion of strikes or Kuwait air defense follow-up.
+- Trump signature on chip bill and China official retaliation or Intel order conversions.
+- US PCE release confirming or challenging firm yields.
+- North Korea nuclear measures or Japan arms export reaction from China.
+- PBOC/Chinese fiscal response to record-low yields.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will persistent Iraq and Kuwait attacks broaden into sustained energy and shipping risk premium?
-- Will Congressional chip controls trigger immediate China retaliation or deepen AI supply-chain disruption?
-- Will firm US yields and AI policy shock reverse Asia tech and FX resilience?
+- Will Gulf escalation broaden into sustained energy risk premium despite rising supply?
+- Will Intel's non-binding China commitments convert to firm orders and alter AI supply chain?
+- Will China's record-low yields trigger stronger macro stimulus or capital flow responses?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- US 10-year Treasury yield `5%` retake ([CNBC](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)) — global rate pressure threshold.
-- EU natural gas storage lowest since 2012 ([EIA](https://www.eia.gov/todayinenergy/detail.php)) — winter supply vulnerability.
-- European natural gas futures fallen by a third since late October ([FT](https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f)) — supply-demand disconnect.
-- EU dairy tariffs `11.7 per cent` ([SCMP](https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products)) — EU-China trade friction escalation marker.
+- US 10-year yield above `5%` ([CNBC](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)) — global rate pressure threshold.
+- ASML shares down `3%` ([CNBC](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html)) — chip policy shock transmission.
+- Oil above `$90` ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw)) — energy cost pressure for importers.
+- Intel China commitments over `US$20 billion` ([SCMP](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters)) — China AI demand shift.
