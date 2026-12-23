@@ -3,76 +3,77 @@ tags:
   - Macro/MiddleEast_Energy
   - Macro/Tech_Containment
   - Asset/Brent
-  - Asset/Nasdaq
-  - Trade/Long_Brent
+  - Asset/AsiaFX
+  - Trade/Long_USD
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 22 5PM to Dec 23 8AM HKT</small>
+<small>Dec 23 8AM to Dec 23 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> Escalating Middle East hostilities drove oil more than 3% higher, lifting prices above the 91 dollar level, while US AI chip export restrictions and an Nvidia credit downgrade knocked US and Asian equities lower. Softer US consumer confidence and a still-firm 10-year yield above 5% leave the dollar slipping into the PCE release. The common thread is a risk premium and inflation shock, war disruption and chip policy are lifting energy and technology costs while softening growth data complicates the Federal Reserve's path.
+> Crude pulled back and European gas whipsawed after President Trump said there is no immediate plan for new military action against Iran, cooling the overnight war premium even as Tehran maintained its revenge threat and the IEA warned of a long energy-supply shadow. The tentative de-escalation lifted European equities and trimmed the dollar’s edge, but tech containment re-emerged as the second market axis: Trump said the AI-chip bill would likely cause a trade war and China is reportedly weighing broader rare-earth curbs. Asian currencies stayed heavy with the dollar near a 21-month high, while Singapore core inflation quickened and Taiwan swap traders priced further rate hikes. The common thread is a two-sided risk premium: war and tech headlines are repricing energy and semiconductor supply chains, while firmer US inflation expectations keep Asia FX and rates defensive into PCE.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Middle East escalation and oil shock
+### 📌 Middle East de-escalation and energy supply shadow
 
 **Fact**
-Oil prices were up more than `3%` on escalating Middle East attacks, with oil rising above `$91` ([Reuters 1](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM), [2](https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw)). **Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'** ([AlJazeera](https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response)). Iran says the attack that killed Iranians in Iraq will not go unanswered ([Reuters 3](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE)). Oil prices rise as Middle East shipping risks escalate ([WSJ](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA)).
+Oil prices fall after Trump says no immediate plan on Iran ([Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw)). Trump says “no immediate plan” for new military action against Iran ([CNBC](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html)). Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran ([CNBC](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html)). European gas fluctuates as US rules out immediate strike on Iran ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran)). European stocks rise for a fifth day with boost from lower oil ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil)). Energy supply shock from Iran war will cast “dark and long shadow”, warns IEA ([FT](https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d)). Agency chief says a “new world” now exists where countries prioritise secure supplies even if they have to pay a premium ([FT](https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because Iranian casualties and an explicit retaliation vow raise the risk of a wider US-Iran military exchange beyond the prior Gulf escalation.
-> * **Transmission / Market Read**: Risk-premium and inflation channel favors **long Brent** and **short oil-importing Asia FX** until shipping risk normalizes.
-> * **Watchpoint / Confidence**: Eisenkot-Trump meeting and any US, Israeli, or Iranian military response in the next 24-72h; Confidence: Medium due to official messaging volatility.
+> * **Narrative change**: Reversal versus morning acceleration because Trump rules out an immediate strike after the Eisenkot meeting, though Iran’s threat and IEA supply warnings persist.
+> * **Transmission / Market Read**: Risk-premium channel; softens the near-term energy inflation impulse, supports **long European equities** while retaining a **long Brent** bias on physical supply risk.
+> * **Watchpoint / Confidence**: Any Iranian retaliation or renewed US/Israeli military action reverses the oil pullback; Confidence: Medium.
 
-### 📌 US AI chip export curbs and Nvidia downgrade
+### 📌 US chip-export bill and China rare-earth retaliation
 
 **Fact**
-Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing ([FT](https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215)). Trump said 'we'll see' when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China ([CNBC](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html)). China and the European Union have criticised the US move to restrict AI chip exports ([BBC](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o)). S&P Global downgraded Nvidia by one notch to `AA-`, citing governance failures revealed by CEO Jensen Huang's adultery scandal ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal)). The S&P 500 and Nasdaq ended lower on chip-export curbs and the Nvidia downgrade ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ)). Asian stocks were set to fall as US chip curbs weighed ([BBG](https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates)).
+Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War ([WSJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c)). China weighs broader rare earth export curbs in showdown over US chip bill, sources say ([Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc)). New US chip bill threatens to widen tech war pain to suppliers, allies ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA)). Asian stocks mixed as Trump expresses skepticism on chip restrictions ([WSJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because Congress passed export curbs and S&P added a credit downgrade, widening the shock from policy to corporate governance and trade retaliation risk.
-> * **Transmission / Market Read**: Risk-premium and capital-flow channel favors **short global semiconductor complex** and **long volatility** in US tech while China policy response remains open.
-> * **Watchpoint / Confidence**: Trump signature decision, China retaliation, or Nvidia governance follow-through within 24-72h; Confidence: High given multi-source confirmation.
+> * **Narrative change**: Acceleration because China’s rare-earth export-curb threat is new and Trump now explicitly warns of a trade war, moving beyond an undecided signature.
+> * **Transmission / Market Read**: Trade-policy risk premium channel; raises semiconductor and rare-earth supply-chain costs, tilts risks toward **higher USD/Asia FX** and **weaker Asia semiconductor equities**.
+> * **Watchpoint / Confidence**: Trump signature decision or a formal Chinese export-control announcement confirms the escalation; Confidence: Medium.
 
-### 📌 US consumer confidence softens before PCE
+### 📌 Dollar strength and Taiwan rate-hike pricing
 
 **Fact**
-US consumer confidence fell in December as Americans downgraded their view of the economy and the labor market, giving up almost all of the gains that followed last month's midterm elections ([BBG](https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains)). The 10-year yield remained above `5%` as investors looked ahead to a key inflation gauge ([CNBC](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)). Gold hit a more than three-week low as energy-driven inflation fears lifted yields ([Reuters 1](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ)). The dollar slipped ahead of PCE inflation data ([Reuters 2](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp)).
+Swap traders bet Taiwan isn’t done with interest rate hikes yet ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet)). Asian currencies retreat as dollar firms ahead of U.S. inflation data ([Investing_Forex](https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948)). Dollar holds just shy of `21-month` high as traders eye inflation ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE)). Dollar may wrong-foot bears again in 2027, investors say ([Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation because softer US consumer confidence arrives alongside firm yields and higher oil, reinforcing a stagflation-lite macro tension.
-> * **Transmission / Market Read**: Inflation and policy channel tilts risks toward **higher US yields** and **lower gold** until PCE clarifies the Fed path.
-> * **Watchpoint / Confidence**: PCE inflation data release as the next 24-72h confirmation or invalidation trigger; Confidence: Medium due to holiday-thinned liquidity.
+> * **Narrative change**: Confirmation of Asia FX pressure from firm dollar, with Taiwan rate-hike pricing adding local two-way risk.
+> * **Transmission / Market Read**: Capital-flow and rate-differential channel; supports **long USD/Asia FX**, but Taiwan rate expectations cap **TWD weakness**.
+> * **Watchpoint / Confidence**: PCE release; a hotter print extends dollar strength, a cooler print eases Asia FX pressure; Confidence: Medium.
 
 ---
 
 ## 🌍 Global Radar
 
-### 📊 Economic Indicators
-- Mexico aims to keep Taiwan servers from inflating its US trade surplus ([BBG](https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus)).
+### 🏦 Central Banks
+- **BOK** — Fight over Korean central bank’s home puts autonomy in focus ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus)).
+- **Vietnam** — Vietnam bank lending beats `15%` annual goal as central bank vows stable dong ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/vietnam-bank-lending-beats-15-annual-goal-as-central-bank-vows-stable-dong)).
 
 ### 🌐 Geopolitics & Policy
-- China and Central Asian nations vow to boost mineral supply chain links ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links)).
-- Top ICC official says states must act 'now' to protect against US sanctions ([AlJazeera](https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions)).
+- Singapore raises cyber threat alert level to “heightened state”, urges companies to take immediate action ([CNA](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXRsX01OOTRseGJMOTBpZzJxZFZqWmtSOU5kY0llZGhDbFYyZ2V0dzlyMFBFZUZBZ2Fjcldvb2VLSFdTMnBhbkFJdTFNSTlHVENmSVpRWkNyQmZzbGQwWHNOWTRRWEtqVXowajFNRGVTdmJBTzRUaC0zZzZpTDF0bHN6ZjBYVGFlSDBlTU1mTFNScUhMMkFZRGpDR1JnMWQtODQybw)).
+- Takaichi unveils record Japan budget, keeps borrowing in check ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan)).
 
 ### 🛢️ Commodities
-- U.S. natural gas futures gained as some colder weather was seen ([WSJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0xiVlZnQnZDSXhkWGhQSE91WXNQdzhGTzh1RW1taTBSeTkxS2JpeURLZWFNRTRhNm1zdmM5cy1HN21zVk8yZFN2R2RSYmJCeWdKMDhjV2tESEhtWGR0S085cXFPRlRfUGdHWGRiZDN6NWhfVW1lYWR4dnN6ckxyeWgtdkVTZl9NcDlPSUVvRmhibFRURmxfQk42em1UczVZS1E)).
-- Woodside shipped the first liquefied natural gas cargo from its `$12.5 billion` Scarborough project ([BBG](https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project)).
+- Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027 ([WSJ](https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c)).
 
 ### 📈 Equities
-- Financials lead losses as Indian shares dip to 1-month lows; oil rises above `$91` ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw)).
+- UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil ([BBG](https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil)).
+- JPMorgan’s Bilton sees good setup for risk assets in 2027 ([BBG](https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video)).
 
 ---
 
@@ -84,33 +85,41 @@ No high-impact releases in the next 24 hours.
 
 ## 📚 Full Reading List
 - **BBG**
-  - [Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates)
-  - [US Consumer Confidence Drops, Reversing Post-Election Gains](https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains)
-  - [Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus](https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus)
-  - [Woodside Ships First LNG From $12.5 Billion Scarborough Project](https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project)
+  - [European Gas Fluctuates as US Rules Out Immediate Strike on Iran](https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran)
+  - [European Stocks Rise for a Fifth Day With Boost From Lower Oil](https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil)
+  - [Trump Signals Reservation on China Chip Curbs](https://www.bloomberg.com/news/videos/2026-12-23/the-china-show-12-23-2026-video)
+  - [Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet](https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet)
+  - [Singapore Core Inflation Quickens as Cost Pressures Persist](https://www.bloomberg.com/news/articles/2026-12-23/singapore-core-inflation-beats-estimates-quickens-anew-to-1-9)
+  - [Fight Over Korean Central Bank’s Home Puts Autonomy in Focus](https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus)
+  - [Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion](https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion)
+  - [Takaichi Unveils Record Japan Budget, Keeps Borrowing in Check](https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan)
+  - [Thailand Holds Rate, Signals Possible Policy Shift in 2027](https://www.bloomberg.com/news/articles/2026-12-23/thailand-holds-key-rate-raises-growth-forecasts-through-2027)
+  - [Vietnam Bank Lending Beats 15% Annual Goal as Central Bank Vows Stable Dong](https://www.bloomberg.com/news/articles/2026-12-23/vietnam-bank-lending-beats-15-annual-goal-as-central-bank-vows-stable-dong)
+  - [Philippine First-Quarter Debt Sales to Rise as Growth Slumps](https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales)
+  - [UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil](https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil)
+  - [JPM's Bilton Sees Good Setup for Risk Assets in 2027](https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video)
 - **Reuters**
-  - [Oil prices up more than 3% on escalating Middle East attacks](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM)
-  - [Financials lead losses as Indian shares dip to 1-month lows; oil rises above $91](https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw)
-  - [Iran says attack that killed Iranians in Iraq will not go unanswered](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE)
-  - [S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ)
-  - [Gold hits more than three-week low as energy-driven inflation fears lift yields](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ)
-  - [Dollar slips ahead of PCE inflation data](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp)
+  - [Oil prices fall after Trump says no immediate plan on Iran](https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw)
+  - [Exclusive: China weighs broader rare earth export curbs in showdown over US chip bill, sources say](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc)
+  - [New US chip bill threatens to widen tech war pain to suppliers, allies](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA)
+  - [Dollar holds just shy of 21-month high as traders eye inflation](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE)
+  - [Dollar may wrong-foot bears again in 2027, investors say](https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ)
+  - [Gold muted as markets await US inflation data](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw)
 - **WSJ**
-  - [Oil Prices Rise as Middle East Shipping Risks Escalate](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA)
-  - [U.S. Natural Gas Futures Gain As Some Colder Weather Seen](https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0xiVlZnQnZDSXhkWGhQSE91WXNQdzhGTzh1RW1taTBSeTkxS2JpeURLZWFNRTRhNm1zdmM5cy1HN21zVk8yZFN2R2RSYmJCeWdKMDhjV2tESEhtWGR0S085cXFPRlRfUGdHWGRiZDN6NWhfVW1lYWR4dnN6ckxyeWgtdkVTZl9NcDlPSUVvRmhibFRURmxfQk42em1UczVZS1E)
+  - [Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c)
+  - [Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions](https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ)
+  - [Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027](https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c)
 - **FT**
-  - [Chip stocks fall on US export curbs](https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215)
-  - [Euro set for biggest yearly drop in more than a decade](https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602)
-  - [European bank stocks set for worst year since 2022](https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f)
+  - [Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA](https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d)
+  - [Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan](https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4)
+  - [Chinese investors pile back into US stocks](https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb)
 - **CNBC**
-  - [Trump leaves open whether he'll sign AI chip export control bill](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html)
-  - [10-year yield remains above 5% as investors look ahead to a key inflation gauge](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html)
+  - [Trump says 'no immediate plan' for new military action against Iran](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html)
 - **SCMP**
-  - [S&P downgrades Nvidia credit rating over Jensen Huang scandal](https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal)
-  - [China and Central Asian nations vow to boost mineral supply chain links](https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links)
-  - [Taiwan overhauls coastal defence to counter PLA grey-zone strategy](https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy)
-- **BBC**
-  - [China and EU criticise US move to restrict AI chip exports](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o)
-- **AlJazeera**
-  - [Iran war live: IRGC says four Iranians killed in Iraq attack, vows response](https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response)
-  - [Top ICC official says states must act 'now' to protect against US sanctions](https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions)
+  - [Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks](https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks)
+- **CNA**
+  - [Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXRsX01OOTRseGJMOTBpZzJxZFZqWmtSOU5kY0llZGhDbFYyZ2V0dzlyMFBFZUZBZ2Fjcldvb2VLSFdTMnBhbkFJdTFNSTlHVENmSVpRWkNyQmZzbGQwWHNOWTRRWEtqVXowajFNRGVTdmJBTzRUaC0zZzZpTDF0bHN6ZjBYVGFlSDBlTU1mTFNScUhMMkFZRGpDR1JnMWQtODQybw)
+- **Al Jazeera**
+  - [Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran](https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran)
+- **Investing**
+  - [Asian currencies retreat as dollar firms ahead of U.S. inflation data](https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948)
