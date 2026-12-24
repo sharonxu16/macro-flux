@@ -1,24 +1,24 @@
-# Macro State — Last updated: 2026-12-23
+# Macro State — Last updated: 2026-12-24
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Middle East energy escalation** — Status: Reversal; Trump rules out immediate strike after Eisenkot meeting and oil pulls back, but Iran revenge threat and IEA supply shadow remain; next trigger Iranian retaliation or renewed US/Israeli military action.
-- **US-China technology containment** — Status: Acceleration; Trump warns chip bill likely causes trade war and China weighs broader rare earth curbs; next trigger Trump signature or China export-control announcement.
-- **Asia FX pressure from firm US dollar** — Status: Confirmation; dollar near 21-month high, Asian currencies retreat while Taiwan swap traders price further rate hikes; next trigger PCE release.
-- **Singapore cost pressures** — Status: Confirmation; core inflation quickens as MAS keeps focus on cost pressures and cyber alert; next trigger MAS policy guidance or next inflation print.
+- **Middle East energy escalation** — Status: Reversal; renewed tanker attacks and Iraq export halt reverse de-escalation; next trigger whether Iraq resumes exports or further Hormuz strikes occur.
+- **US-China technology and rare earth containment** — Status: Acceleration; trade truce extended but chip bill and rare earth retaliation build; next trigger Trump signature and China formal curbs.
+- **Asia FX pressure from firm US dollar** — Status: Confirmation; PCE data keeps Fed hike bets and dollar near 21-month high; next trigger any Fed communication or further UST yield extension.
+- **Hong Kong property financing squeeze** — Status: New; Hibor holds above `4%` at near `20-month` high for third consecutive day; next trigger HIBOR movement or mortgage demand data.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- PCE release confirming or challenging dollar strength and Asia FX pressure.
-- Trump signature decision on the AI chip export control bill.
-- China rare earth export curb announcement or formal retaliation.
-- Iranian retaliatory attack or renewed US/Israeli strike reversing oil de-escalation.
-- Taiwan CBC or swap market follow-through on further rate-hike pricing.
+- Iraq resumption or extension of oil export halt.
+- Trump chip bill decision: sign, veto, or ignore.
+- China formal rare earth export control announcement.
+- UST 10-year yield extension from `5.02%`.
+- HIBOR holding above `4%`.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will Middle East de-escalation hold or will IEA physical supply warnings dominate energy risk premium?
-- Will chip-export politics broaden into a China rare earth retaliation that hits Asia semiconductor supply chains?
-- Will a firm PCE print reinforce the 21-month dollar high and deepen Asia FX depreciation?
+- Will Middle East physical supply damage override de-escalation narratives?
+- Will trade truce extension moderate chip bill and rare earth escalation?
+- Will sticky PCE reinforce dollar strength and deepen Asia FX depreciation?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- Dollar just shy of `21-month` high ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE)) — Asia FX pressure threshold.
-- Japan debt-servicing costs record `¥34.7 trillion` ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion)) — JGB fiscal sustainability threshold.
-- Vietnam bank lending beats `15%` annual goal ([BBG](https://www.bloomberg.com/news/articles/2026-12-23/vietnam-bank-lending-beats-15-annual-goal-as-central-bank-vows-stable-dong)) — credit growth and dong stability threshold.
+- UST 10-year yield `5.02%` ([CNBC](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html)) — threshold for Asia FX and equity pressure.
+- Dollar near `21-month` high ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE)) — Asia FX depreciation threshold.
+- HIBOR above `4%` near `20-month` high ([SCMP](https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market)) — Hong Kong property and mortgage pressure threshold.
