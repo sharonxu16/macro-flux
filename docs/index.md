@@ -1,85 +1,74 @@
 ---
 tags:
   - Macro/Tariffs
-  - Macro/Hormuz_Blockade
+  - Macro/China_Fiscal
+  - Macro/Japan_Fiscal
   - Asset/CNH
-  - Asset/JPY
-  - Trade/Long_CNH
+  - Asset/JGB
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 24 5PM to Dec 25 8AM HKT</small>
+<small>Dec 25 8AM to Dec 25 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The dominant macro driver is the last-minute extension of the US-China trade truce for six months, which lifted emerging-market stocks and Asian currencies, even as President Trump said he would sign sweeping China-specific export control bills and Beijing vowed countermeasures. Oil prices remain steady after reports that at least three tankers were struck by naval mines in the Strait of Hormuz, leaving two Indian crew missing, the main tail risk to an otherwise risk-on Christmas Eve session. Tokyo inflation printed above 3 percent, its fastest pace this year, keeping the BOJ on a rate-hike path and supporting the yen against a softer dollar. Wall Street closed higher on trade optimism and megacap gains. The cross-market thread is Asia risk appetite supported by trade clarity but capped by renewed chokepoint energy risk.
+> China markets reversed course intraday as US chip-export risks reasserted themselves, with the yuan weakening on fresh trade-war fears and China stocks erasing a rally sparked by a rare midday policy vow. Beijing paired a pledge for faster 2027 fiscal spending with warnings of resolute countermeasures after President Trump said he would sign sweeping chip-export bills. Japan added a fiscal impulse by approving a record $937 billion FY27 budget, shifting JGB issuance toward retail bonds while long-term fiscal risks linger. Energy importers paid roughly $680 billion extra for fuel this year, and copper faces a large mining investment gap, keeping supply-side inflation pressures in focus. The cross-market thread is China policy support colliding with chip-war risk while Japan’s fiscal expansion and commodity supply gaps keep Asia assets two-way.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 US-China trade truce extension and chip export controls
+### 📌 US chip curbs trigger fresh yuan weakness
 
 **Fact**
-US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News ([SCMP 1](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)). Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls ([SCMP 2](https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled)). The US and China have agreed to extend their trade truce by six months despite chip tensions ([Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw), [BBC](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)). Trump set to impose export controls on AI chips to China ([FT](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2)). Emerging-market stocks and currencies gain as US-China trade truce extended ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended)).
+Chinese yuan weakens as U.S. chip restrictions spur trade war fears ([Investing](https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072)). China accuses US of ‘weaponising’ trade as Trump to sign chip export bill, and Beijing’s embassy warns of ‘resolute countermeasures’ as Trump says he will sign a bill curbing AI chip sales to China ([Al Jazeera](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation. Prior state held US-China chip policy as a Reversal; now Trump's signing intent removes veto speculation while the six-month truce extension confirms de-escalation on tariffs.
-> * **Transmission / Market Read**: Policy and risk-premium channel. Favors **long CNH** and **long Asia EM FX**; tilts risks toward **lower China AI/chip equity premium** on export controls.
-> * **Watchpoint / Confidence**: Formal China countermeasures and chip bill signing details; Confidence: High due to multiple cross-source confirmations.
+> * **Narrative change**: Reversal versus the morning’s trade-truce risk-on tone; chip restrictions are now repricing into CNY and China risk.
+> * **Transmission / Market Read**: Risk-premium and capital-flow channel favors **short CNH** and **long USD/Asia FX** while China equity strength fades.
+> * **Watchpoint / Confidence**: Chip-bill signing details and Beijing’s formal countermeasures within 24-72h; Confidence: Medium.
 
-### 📌 Strait of Hormuz tanker strikes
+### 📌 China fiscal pledge lifts stocks then fades
 
 **Fact**
-Two Indian crew missing after tankers struck off Oman coast Iran's military officials say **at least three tankers struck naval mines in the Strait of Hormuz on Thursday** ([Al Jazeera](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast)). Oil steady as Iran fears ease; crude set for `40%` annual gain ([Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)).
+China pledges faster fiscal spending in 2027 to bolster economy ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy)). 财政部：2027年财政政策更加积极有效 ([CCTV](https://news.google.com/rss/articles/CBMieEFVX3lxTE56bWJleEZsYmRUOHBYTXBxUG1aSzlVV1NzVmppM2c3dXpyX19BcW5fVVRuSlNlSEpsOERHVjJGMmtab0NWVy1uQTZOaExQVXp5Skdua3RVbU9UeWRIVDFvSmE5WU5PNk9JdGl5UklkcE5HaWlHR2tfRw)). 2027年财政政策如何更积极有效？保持适当支出强度、加强财政金融协同 ([Caixin](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BbUFjOFJKVU5pNEpNTW1qT29ESkNfLWwxNG1qbzdrMmdkS0ROaXdQbmN3OWxPYURFQ2tnZi1iN2xaYk1fTjJ2QkliWVYyTWJ4cUNucFhNWGNTWW1SUlZ0TTNB)). China stocks erase rally sparked by authorities’ rare midday vow ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration. Prior state had Middle East energy de-escalation; new naval mine strikes on commercial tankers in Hormuz reverse that trajectory.
-> * **Transmission / Market Read**: Risk-premium and chokepoint channel. Favors **long Brent** and **long USD/Asia FX** on renewed supply tail risk until transit normalizes.
-> * **Watchpoint / Confidence**: Track transit disruption, rerouting, or official response within 24h; Confidence: Medium because one report has not yet fully repriced oil.
+> * **Narrative change**: New fiscal support signal versus prior state, but the midday equity fade marks an intraday reversal of policy enthusiasm.
+> * **Transmission / Market Read**: Fiscal and liquidity channel supports **China domestic demand**, though failed follow-through tilts risks toward **lower China equity indices** near term.
+> * **Watchpoint / Confidence**: Concrete 2027 spending scale and subsequent Finance Ministry or State Council guidance; Confidence: Medium.
 
-### 📌 BOJ rate hike path
+### 📌 Japan approves record FY27 budget
 
 **Fact**
-BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year; Tokyo inflation exceeds `3%`, keeping BOJ on track for more hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes)).
+Japan’s Cabinet approves record `$937 billion` budget for FY27 ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027)). Japan to cut 2-year sales, boost retail bonds for FY 2027 ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027)). Japan's record budget rides tax windfall, but long-term fiscal risks loom ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation. Prior state had BOJ AI-driven rate path as New; Tokyo inflation at fastest pace this year confirms the hiking trajectory.
-> * **Transmission / Market Read**: Policy channel. Favors **long JPY** and **short JGBs** if near-term hike pricing accelerates.
-> * **Watchpoint / Confidence**: BOJ communication or wage data within 48-72h; Confidence: High due to official inflation data.
+> * **Narrative change**: New fiscal expansion adds JGB supply and long-term fiscal risk to the Japan macro picture.
+> * **Transmission / Market Read**: Fiscal and liquidity channel favors **higher JGB yields** and can cap JPY strength even with BOJ hike pricing intact.
+> * **Watchpoint / Confidence**: JGB auction demand and BOJ commentary on fiscal policy within 24-72h; Confidence: High on size, Medium on market impact.
 
 ---
 
 ## 🌍 Global Radar
 
-### 📊 Economic Indicators
-
-- US spending surges `5 percent` this holiday season despite persistent concerns about affordability and inflation ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree)).
-
-### 🏦 Central Banks
-
-- **ECB**: ECB likely to pause rate hikes at next meeting, Stournaras says ([Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE)).
-- **RBI**: RBI sells net `$23.8B` in forex market in October ([Investing](https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862)).
-
 ### 🌐 Geopolitics & Policy
 
-- Trump signs memo seeking ways to prevent offshoring of white-collar jobs ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ)).
-- Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3)).
-- Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran? ([SCMP](https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran)).
-- Ukraine and Russia trade blame over violations as Christmas truce begins ([SCMP](https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins)).
+- Ukraine and Russia trade blame over violations as Christmas truce begins ([Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw)).
+- Cuba is bracing for possible U.S. strike with air-raid sirens and school drills ([WSJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUw3MHlqdV9EUmZUS1VHWk9NX3VnZ2kyeWR1aTJtSTBoZW1aLTJQVWZVdHpWZ1ZBZnY4SUhNak1qRXB6dGpXZWdLRF9jbUgtMXBmYW9HVE90TUx6S3JzZGxQMFcyeTlQS1B4bnMxT0hFZC1ET0tvV0F1Tkc0YXdMWHFwYkJCLXlSRm01NGFpeWNhY1IyQ0FhaDR3OWJtaGxFWEx2TDgtRnowbVFMdHdSdlNSSEhSbXdoQUZqRk5MRQ)).
 
-### 📈 Equities
+### 🛢️ Commodities
 
-- Wall Street ends higher on Christmas Eve on trade optimism, megacap gains ([Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw)).
-- Indian shares post worst week in 2 months on rate, oil woes ([Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ)).
+- Copper faces a `$332 billion` mining investment gap even as prices slide ([CNBC](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)).
+- South Korea battles oil spill in rough seas after tankers collide ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj)).
 
 ---
 
@@ -92,29 +81,27 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year](https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes)
-  - [EM Stocks, Currencies Gain as US-China Trade Truce Extended](https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended)
-  - [LME Makes Fourth Aluminum Market Intervention to Ease Crunch](https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze)
-  - [Japan Stock Foreign Inflows Set for 13-Year High in 2026](https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026)
+  - [China Pledges Faster Fiscal Spending in 2027 to Bolster Economy](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy)
+  - [China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow](https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow)
+  - [Japan’s Cabinet Approves Record $937 Billion Budget for FY27](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027)
+  - [Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027](https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027)
+  - [Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom](https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom)
 - **Reuters**
-  - [US, China agree to extend trade truce for six months despite chip tensions](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw)
-  - [Oil steady as Iran fears ease; crude set for 40% annual gain](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)
-  - [ECB likely to pause rate hikes at next meeting, Stournaras says](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE)
-  - [Trump signs memo seeking ways to prevent offshoring of white-collar jobs](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ)
-  - [Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3)
-  - [Wall Street ends higher on Christmas Eve on trade optimism, megacap gains](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw)
-  - [Indian shares post worst week in 2 months on rate, oil woes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ)
+  - [Japan's record budget rides tax windfall, but long-term fiscal risks loom](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR)
+  - [South Korea battles oil spill in rough seas after tankers collide](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj)
+  - [Ukraine and Russia trade blame over violations as Christmas truce begins](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw)
+- **WSJ**
+  - [Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUw3MHlqdV9EUmZUS1VHWk9NX3VnZ2kyeWR1aTJtSTBoZW1aLTJQVWZVdHpWZ1ZBZnY4SUhNak1qRXB6dGpXZWdLRF9jbUgtMXBmYW9HVE90TUx6S3JzZGxQMFcyeTlQS1B4bnMxT0hFZC1ET0tvV0F1Tkc0YXdMWHFwYkJCLXlSRm01NGFpeWNhY1IyQ0FhaDR3OWJtaGxFWEx2TDgtRnowbVFMdHdSdlNSSEhSbXdoQUZqRk5MRQ)
 - **FT**
-  - [Trump set to impose export controls on AI chips to China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2)
-- **SCMP**
-  - [Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)
-  - [‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled](https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled)
-  - [Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?](https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran)
-  - [Ukraine and Russia trade blame over violations as Christmas truce begins](https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins)
-- **BBC**
-  - [US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)
+  - [Energy-importing countries paid $680bn extra for fuel in 2026](https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723)
+- **CNBC**
+  - [Copper faces a $332 billion mining investment gap even as prices slide](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)
+- **Caixin**
+  - [2027年财政政策如何更积极有效？保持适当支出强度、加强财政金融协同](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BbUFjOFJKVU5pNEpNTW1qT29ESkNfLWwxNG1qbzdrMmdkS0ROaXdQbmN3OWxPYURFQ2tnZi1iN2xaYk1fTjJ2QkliWVYyTWJ4cUNucFhNWGNTWW1SUlZ0TTNB)
+  - [能源内参｜因违法出口稀有金属两家在华日企被罚超5亿元；上海网约车新政施行三日：运力回升、运价微涨](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5laWZsRjNXdjhONFI5NTRYMXZmcmJsM2x5Q0p0SlVkakFnWFpCZ3hFQWJfUkozQUNlWk5iZWxyd0x0X090cmhJSXBVYUM2eHUyd1cwMkR5Y3ZWYTZ5UnJKaGRQMGg)
+- **CCTV**
+  - [财政部：2027年财政政策更加积极有效](https://news.google.com/rss/articles/CBMieEFVX3lxTE56bWJleEZsYmRUOHBYTXBxUG1aSzlVV1NzVmppM2c3dXpyX19BcW5fVVRuSlNlSEpsOERHVjJGMmtab0NWVy1uQTZOaExQVXp5Skdua3RVbU9UeWRIVDFvSmE5WU5PNk9JdGl5UklkcE5HaWlHR2tfRw)
 - **Al Jazeera**
-  - [Two Indian crew missing after tankers struck off Oman coast](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast)
-  - [What’s behind the $1 trillion US holiday shopping spree?](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree)
+  - [China accuses US of ‘weaponising’ trade as Trump to sign chip export bill](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill)
 - **Investing**
-  - [RBI sells net $23.8B in forex market in October](https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862)
+  - [Chinese yuan weakens as U.S. chip restrictions spur trade war fears](https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072)

@@ -1,23 +1,24 @@
 # Macro State — Last updated: 2026-12-25
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **US-China trade and chip policy** — Status: Confirmation; Trump is set to sign chip export controls while the six-month trade truce extension holds; next trigger formal China countermeasures and signing date.
-- **Middle East energy escalation** — Status: Acceleration; tankers struck by naval mines in the Strait of Hormuz after prior de-escalation; next trigger transit disruption or official response.
-- **BOJ rate-hike path** — Status: Confirmation; Tokyo inflation fastest this year and above 3% keeps BOJ on track for more hikes; next trigger BOJ communication or wage data.
-- **Asia FX softer dollar bias** — Status: Reversal; dollar eases as trade truce lifts yuan; next trigger US yield or Fed communication.
+- **US-China trade and chip policy** — Status: Acceleration; yuan weakens and China stocks fade as chip-export controls reassert trade-war risk; next trigger chip-bill signing and formal Chinese countermeasures.
+- **China fiscal support** — Status: New; Beijing pledges faster 2027 fiscal spending but midday equity rally faded; next trigger concrete spending scale and policy details.
+- **Japan fiscal expansion** — Status: New; record $937 billion FY27 budget and JGB issuance shift add fiscal supply risk; next trigger JGB auction demand and BOJ response.
+- **Middle East energy escalation** — Status: Fading; no new Hormuz strike in this window but energy-import cost remains elevated; next trigger any transit disruption or further tanker strike.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- China formal countermeasures and chip bill signing details.
-- Hormuz transit rerouting, escort, or further tanker strikes.
-- BOJ commentary or wage data confirming near-term hike pricing.
-- US yields remaining above 5% and any Fed pushback.
-- ECB pause decision at next meeting.
+- Chip-bill signing date and Beijing’s formal retaliatory statement.
+- China 2027 fiscal spending scale and Finance Ministry guidance.
+- JGB auction demand and BOJ commentary on fiscal policy.
+- Further Hormuz tanker strikes or transit rerouting.
+- South Korea oil spill containment and shipping resumption.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will chip export controls undermine the six-month trade truce extension?
-- Will Hormuz naval mine strikes escalate into sustained chokepoint disruption?
-- Will BOJ accelerate hike pricing and JGB normalization?
+- Will Beijing’s countermeasures after chip-bill signing escalate trade tension and pressure CNY further?
+- Will China’s 2027 fiscal pledge be sufficient to revive equity follow-through?
+- Will Japan’s record fiscal push lift JGB yields and cap JPY despite BOJ hike pricing?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- Tokyo inflation above `3%` ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes)) — fastest pace this year, supports BOJ hike path.
-- Crude set for `40%` annual gain ([Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)) — energy risk premium persists even as Iran fears ease.
+- `$937 billion` Japan FY27 budget ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027)) — benchmark for JGB supply risk.
+- `$680bn` extra fuel cost for energy importers ([FT](https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723)) — inflation and balance-of-payments pressure for Asia energy importers.
+- `$332 billion` copper mining investment gap ([CNBC](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)) — medium-term supply floor for copper.
