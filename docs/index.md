@@ -1,88 +1,85 @@
 ---
 tags:
+  - Macro/Tariffs
   - Macro/Hormuz_Blockade
-  - Macro/Chip_Export_Controls
-  - Asset/Brent
-  - Asset/Asia_FX
-  - Trade/Short_Brent
+  - Asset/CNH
+  - Asset/JPY
+  - Trade/Long_CNH
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 24 8AM to Dec 24 5PM HKT</small>
+<small>Dec 24 5PM to Dec 25 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> Afternoon risk appetite improved as Washington signalled no immediate military action against Iran, pulling crude off overnight supply-shock highs and unwinding some Gulf risk premium. The second support came from renewed hopes that President Trump may veto the US chip-export bill, lifting Asian equities and easing the sharpest edge of semiconductor containment risk. That relief is partial: US inflation data still keeps Fed rate-hike bets alive, and Beijing continues to push back against export controls while running maritime operations east of Taiwan. Policy-sensitive markets are trading de-escalation in energy and chips, but not in US rates. The cross-market thread is a fragile risk-on unwind against a still-hawkish Fed, with Asia FX caught between cheaper energy and a firm dollar.
+> The dominant macro driver is the last-minute extension of the US-China trade truce for six months, which lifted emerging-market stocks and Asian currencies, even as President Trump said he would sign sweeping China-specific export control bills and Beijing vowed countermeasures. Oil prices remain steady after reports that at least three tankers were struck by naval mines in the Strait of Hormuz, leaving two Indian crew missing, the main tail risk to an otherwise risk-on Christmas Eve session. Tokyo inflation printed above 3 percent, its fastest pace this year, keeping the BOJ on a rate-hike path and supporting the yen against a softer dollar. Wall Street closed higher on trade optimism and megacap gains. The cross-market thread is Asia risk appetite supported by trade clarity but capped by renewed chokepoint energy risk.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Middle East de-escalation: oil falls after Trump rules out immediate Iran action
+### 📌 US-China trade truce extension and chip export controls
 
 **Fact**
-Oil falls on Trump comments ruling out immediate Iran action ([Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)). Oil mixed as U.S. signals no immediate action on Iran ([WSJ](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUIzTkQ4a2k2Vk9TN1BlMTFsY0hrd3Y0blBzXzhRS2IzQmdMYW9oaXdmVTlRbHdzOWxBQzBnSGVmVkY0bGowSmZYd2V3WUQ5dFNZREpxVkpkZGxIWXd2dS1sejc0YjNyVzlGLVFBcUpXbl84NVo5Rlg2SjVycnBZMDFFcHJJWWtNSm5QVFpwMzZ1LUZIcTgyVmFfVEFBanQwX0Z5SVpJU25KSjFUeHc)). Saudi forces down missile, drones as Houthis claim hits on energy sites ([Al Jazeera](https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites)).
+US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News ([SCMP 1](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)). Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling just a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls ([SCMP 2](https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled)). The US and China have agreed to extend their trade truce by six months despite chip tensions ([Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw), [BBC](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)). Trump set to impose export controls on AI chips to China ([FT](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2)). Emerging-market stocks and currencies gain as US-China trade truce extended ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal because morning tanker attacks and Iraq export halt had shifted energy risk premium higher, while afternoon signals rule out immediate US military action.
-> * **Transmission / Market Read**: Risk-premium and energy channel; lower crude prices favor **short Brent** and **long Asia FX**, especially energy-importing currencies.
-> * **Watchpoint / Confidence**: Re-escalation if another tanker attack occurs or Iraq export halt extends; Confidence: Medium due to mixed official messaging.
+> * **Narrative change**: Confirmation. Prior state held US-China chip policy as a Reversal; now Trump's signing intent removes veto speculation while the six-month truce extension confirms de-escalation on tariffs.
+> * **Transmission / Market Read**: Policy and risk-premium channel. Favors **long CNH** and **long Asia EM FX**; tilts risks toward **lower China AI/chip equity premium** on export controls.
+> * **Watchpoint / Confidence**: Formal China countermeasures and chip bill signing details; Confidence: High due to multiple cross-source confirmations.
 
-### 📌 Chip bill veto hopes lift Asia equities
+### 📌 Strait of Hormuz tanker strikes
 
 **Fact**
-Asian equities rise on hopes for Trump veto of U.S. chip-export bill ([WSJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGdFTkhjSzM2MXNrWGdDXzlaNl9yY1ZnVkVSMHJwNFd5cnNNcHZiRndHV2tkYTFWNHAwVWFPSDNyZUM3aklBd1prQjlqNEpXX3ljeVVWWkhrVmZyRDBodU16dG1YeVZOSzlNeERoX09FNW4yLVVhSXlfNUNUWTBreWc4ald0SVVJdEtxRS1HbnpVakJjcGI5ZmpISkZyNXl0UWt2WWY0ZEVJVFZ0WUliNQ)). 中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话 ([CCTV](https://news.google.com/rss/articles/CBMieEFVX3lxTE1DcFFhblktRVpaM0V6VW9wMzNKb0hRbUhHa25ENEFtLTBmaVk0SVJhb04zNFlMci15dlBVOXpXT0xRMjdBdmFWbWJYWTJiRHVkQnhFSm5HNEFPWkZfcWtVVFI0WG5tTUx3UVhJRXRrSE5uNVhlam9WUw)). 美国火线收紧AI产业链出口管制的含义 ([Caixin](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45LThDSHNfNU9Tb1pSVWh2bXVWc293VW8yNlQzUDVfd1NvS0RwUXZ2cEpZcnN6Zjd3S09zdlJmMHBCYXdvVjFXZEVidFFmLWNpQ2tUT2EzV3RCVDkydU53c21n)).
+Two Indian crew missing after tankers struck off Oman coast Iran's military officials say **at least three tankers struck naval mines in the Strait of Hormuz on Thursday** ([Al Jazeera](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast)). Oil steady as Iran fears ease; crude set for `40%` annual gain ([Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal because morning chip/rare-earth containment was the dominant risk, and markets now price a possible Trump veto.
-> * **Transmission / Market Read**: Risk-premium channel; lower tech containment risk supports **long Asia semis** and **long TWD** versus USD.
-> * **Watchpoint / Confidence**: Trump veto or signature decision on the 2026 Export Control Modernization Act; Confidence: Medium.
+> * **Narrative change**: Acceleration. Prior state had Middle East energy de-escalation; new naval mine strikes on commercial tankers in Hormuz reverse that trajectory.
+> * **Transmission / Market Read**: Risk-premium and chokepoint channel. Favors **long Brent** and **long USD/Asia FX** on renewed supply tail risk until transit normalizes.
+> * **Watchpoint / Confidence**: Track transit disruption, rerouting, or official response within 24h; Confidence: Medium because one report has not yet fully repriced oil.
 
-### 📌 BOJ adds AI to rate hike reaction function
+### 📌 BOJ rate hike path
 
 **Fact**
-Ueda sees AI as key factor for timing, pace of rate hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes)).
+BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year; Tokyo inflation exceeds `3%`, keeping BOJ on track for more hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New because BOJ explicitly links AI diffusion to rate hike timing and pace, adding a structural variable to policy.
-> * **Transmission / Market Read**: Policy channel; if AI boosts productivity and wages, supports **long JPY** and **long JGB yields** on faster normalization.
-> * **Watchpoint / Confidence**: BOJ communications or wage data in next 24-72h that confirm AI-driven inflation; Confidence: Medium.
-
-### 📌 Beijing runs maritime operation east of Taiwan
-
-**Fact**
-Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks)). China launches maritime enforcement east of Taiwan ([Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw)).
-
-> [!info] [AI Reasoning]
-> * **Narrative change**: New; adds cross-strait and maritime risk premium beyond trade and tech containment.
-> * **Transmission / Market Read**: Risk-premium channel; could pressure **TWD** and support **haven demand** if the operation escalates.
-> * **Watchpoint / Confidence**: Any Taiwan, US, or Japan official response; Confidence: Low due to lack of immediate market reaction.
+> * **Narrative change**: Confirmation. Prior state had BOJ AI-driven rate path as New; Tokyo inflation at fastest pace this year confirms the hiking trajectory.
+> * **Transmission / Market Read**: Policy channel. Favors **long JPY** and **short JGBs** if near-term hike pricing accelerates.
+> * **Watchpoint / Confidence**: BOJ communication or wage data within 48-72h; Confidence: High due to official inflation data.
 
 ---
 
 ## 🌍 Global Radar
 
 ### 📊 Economic Indicators
-- US retail diesel dropped below `$5 a gallon` for the first time since July, offering significant inflation relief after soaring prices pushed up costs across the economy for months ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july)).
+
+- US spending surges `5 percent` this holiday season despite persistent concerns about affordability and inflation ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree)).
+
+### 🏦 Central Banks
+
+- **ECB**: ECB likely to pause rate hikes at next meeting, Stournaras says ([Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE)).
+- **RBI**: RBI sells net `$23.8B` in forex market in October ([Investing](https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862)).
 
 ### 🌐 Geopolitics & Policy
-- India eases foreign investment rules tied to China, neighbors ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors)).
-- Russian missile attacks on Ukraine kill at least `20` people, hours before Christmas ceasefire ([Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6)).
-- Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3)).
 
-### 🛢️ Commodities
-- Gold advances as traders assess Fed rate path after US data ([BBG](https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path)).
+- Trump signs memo seeking ways to prevent offshoring of white-collar jobs ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ)).
+- Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3)).
+- Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran? ([SCMP](https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran)).
+- Ukraine and Russia trade blame over violations as Christmas truce begins ([SCMP](https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins)).
 
 ### 📈 Equities
-- Indian shares subdued as US inflation data reinforces rate hike bets ([Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ)).
+
+- Wall Street ends higher on Christmas Eve on trade optimism, megacap gains ([Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw)).
+- Indian shares post worst week in 2 months on rate, oil woes ([Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ)).
 
 ---
 
@@ -95,26 +92,29 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes)
-  - [US Diesel Falls Below $5 a Gallon for First Time Since July](https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july)
-  - [India Eases Foreign Investment Rules Tied to China, Neighbors](https://www.bloomberg.com/news/articles/2026-12-24/india-eases-foreign-investment-rules-tied-to-china-neighbors)
-  - [Gold Advances as Traders Assess Fed Rate Path After US Data](https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path)
+  - [BOJ Maintains Rate Hike Path as Tokyo Inflation Reaches Fastest Pace This Year](https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes)
+  - [EM Stocks, Currencies Gain as US-China Trade Truce Extended](https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended)
+  - [LME Makes Fourth Aluminum Market Intervention to Ease Crunch](https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze)
+  - [Japan Stock Foreign Inflows Set for 13-Year High in 2026](https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026)
 - **Reuters**
-  - [Oil falls on Trump comments ruling out immediate Iran action](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)
-  - [Gold rises as dollar eases; Fed rate hike concerns linger](https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z)
-  - [China launches maritime enforcement east of Taiwan](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw)
-  - [China says US violated WTO obligations in annual compliance report](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1JCVkQtVkdYSVFXOWRadVdtTWt1b0VDNUI3YUhoeUhEU3hXSFE4NWpBME8wQVdjMmwtaW9GTnFuemdHMlZleDQwQml0R2ZLYW9Xb04taUJpeHFDN1Z3QXNuWnlzRGEycTF6a1E1WUZhUl9TVmhVUFBiNlVPcWlUVXkxem5RUHBXMk14QlJ0RmtGV1g2MDN1MUVjR2FrUTRjM0RVOU0tQW1EMENXQThhQg)
-  - [Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire](https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6)
+  - [US, China agree to extend trade truce for six months despite chip tensions](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw)
+  - [Oil steady as Iran fears ease; crude set for 40% annual gain](https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw)
+  - [ECB likely to pause rate hikes at next meeting, Stournaras says](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE)
+  - [Trump signs memo seeking ways to prevent offshoring of white-collar jobs](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ)
   - [Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3)
-  - [Indian shares subdued as US inflation data reinforces rate hike bets](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ)
-- **WSJ**
-  - [Oil Mixed as U.S. Signals No Immediate Action on Iran](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUIzTkQ4a2k2Vk9TN1BlMTFsY0hrd3Y0blBzXzhRS2IzQmdMYW9oaXdmVTlRbHdzOWxBQzBnSGVmVkY0bGowSmZYd2V3WUQ5dFNZREpxVkpkZGxIWXd2dS1sejc0YjNyVzlGLVFBcUpXbl84NVo5Rlg2SjVycnBZMDFFcHJJWWtNSm5QVFpwMzZ1LUZIcTgyVmFfVEFBanQwX0Z5SVpJU25KSjFUeHc)
-  - [Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGdFTkhjSzM2MXNrWGdDXzlaNl9yY1ZnVkVSMHJwNFd5cnNNcHZiRndHV2tkYTFWNHAwVWFPSDNyZUM3aklBd1prQjlqNEpXX3ljeVVWWkhrVmZyRDBodU16dG1YeVZOSzlNeERoX09FNW4yLVVhSXlfNUNUWTBreWc4ald0SVVJdEtxRS1HbnpVakJjcGI5ZmpISkZyNXl0UWt2WWY0ZEVJVFZ0WUliNQ)
+  - [Wall Street ends higher on Christmas Eve on trade optimism, megacap gains](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw)
+  - [Indian shares post worst week in 2 months on rate, oil woes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ)
+- **FT**
+  - [Trump set to impose export controls on AI chips to China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2)
 - **SCMP**
-  - [Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks](https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks)
+  - [Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’](https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures)
+  - [‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled](https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled)
+  - [Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?](https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran)
+  - [Ukraine and Russia trade blame over violations as Christmas truce begins](https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins)
+- **BBC**
+  - [US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)
 - **Al Jazeera**
-  - [Saudi forces down missile, drones as Houthis claim hits on energy sites](https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites)
-- **CCTV**
-  - [中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话](https://news.google.com/rss/articles/CBMieEFVX3lxTE1DcFFhblktRVpaM0V6VW9wMzNKb0hRbUhHa25ENEFtLTBmaVk0SVJhb04zNFlMci15dlBVOXpXT0xRMjdBdmFWbWJYWTJiRHVkQnhFSm5HNEFPWkZfcWtVVFI0WG5tTUx3UVhJRXRrSE5uNVhlam9WUw)
-- **Caixin**
-  - [美国火线收紧AI产业链出口管制的含义](https://news.google.com/rss/articles/CBMiYkFVX3lxTE45LThDSHNfNU9Tb1pSVWh2bXVWc293VW8yNlQzUDVfd1NvS0RwUXZ2cEpZcnN6Zjd3S09zdlJmMHBCYXdvVjFXZEVidFFmLWNpQ2tUT2EzV3RCVDkydU53c21n)
+  - [Two Indian crew missing after tankers struck off Oman coast](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast)
+  - [What’s behind the $1 trillion US holiday shopping spree?](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree)
+- **Investing**
+  - [RBI sells net $23.8B in forex market in October](https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862)
