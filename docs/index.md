@@ -1,60 +1,60 @@
 ---
 tags:
-  - Macro/Tariffs
-  - Macro/China_Fiscal
-  - Macro/Japan_Fiscal
-  - Asset/CNH
-  - Asset/JGB
+  - Macro/PBOC_Easing
+  - Macro/Chip_Export_Controls
+  - Macro/Middle_East_Escalation
+  - Asset/Brent
+  - Trade/Long_Brent
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 25 8AM to Dec 25 5PM HKT</small>
+<small>Dec 25 5PM to Dec 26 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> China markets reversed course intraday as US chip-export risks reasserted themselves, with the yuan weakening on fresh trade-war fears and China stocks erasing a rally sparked by a rare midday policy vow. Beijing paired a pledge for faster 2027 fiscal spending with warnings of resolute countermeasures after President Trump said he would sign sweeping chip-export bills. Japan added a fiscal impulse by approving a record $937 billion FY27 budget, shifting JGB issuance toward retail bonds while long-term fiscal risks linger. Energy importers paid roughly $680 billion extra for fuel this year, and copper faces a large mining investment gap, keeping supply-side inflation pressures in focus. The cross-market thread is China policy support colliding with chip-war risk while Japan’s fiscal expansion and commodity supply gaps keep Asia assets two-way.
+> China’s central bank is pushing back against the bond rally, flagging bond-market risk after yields slid and vowing to maintain financial stability with ample liquidity, which puts Chinese rates and the CNH in focus. Washington’s chip-export bill drew an explicit Beijing warning that it would cause massive supply-chain shocks, keeping the tech-trade risk premium alive. The Middle East escalated again after a strike on Yemen’s Ras Isa fuel port and a claimed Iran-backed militia attack on a US base in Kuwait, while Finland shot down what it called a likely Russian cruise missile, adding a second geopolitical pressure point. The cross-market thread is dual-front risk management: Beijing is defending domestic financial stability while external chip and energy tensions keep broad risk premia bid.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 US chip curbs trigger fresh yuan weakness
+### 📌 中国人民银行 PBOC flags bond-market risk, vows stability
 
 **Fact**
-Chinese yuan weakens as U.S. chip restrictions spur trade war fears ([Investing](https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072)). China accuses US of ‘weaponising’ trade as Trump to sign chip export bill, and Beijing’s embassy warns of ‘resolute countermeasures’ as Trump says he will sign a bill curbing AI chip sales to China ([Al Jazeera](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill)).
+China’s Central Bank Flags Bond-Market Risks After Yields Slide ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide)). China's central bank vows to maintain financial market stability ([Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA)). 央行：完善资本市场稳市机制 提供充足流动性保障 ([Caixin](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RWXBKMUhtb3RhVEUtRXUweExyTXNxTkJYTXd0eUthRnE1TGV6Zl9XZjZEb0pLNW1sTzd5TUYtYldpc3FXOHJ2elJUN2FQSFNRMHpXbm1zM0o2eFNKVDF6bDdB)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal versus the morning’s trade-truce risk-on tone; chip restrictions are now repricing into CNY and China risk.
-> * **Transmission / Market Read**: Risk-premium and capital-flow channel favors **short CNH** and **long USD/Asia FX** while China equity strength fades.
-> * **Watchpoint / Confidence**: Chip-bill signing details and Beijing’s formal countermeasures within 24-72h; Confidence: Medium.
+> * **Narrative change**: New because prior state lacked a PBOC bond-market risk response; the central bank now pairs stability pledges with a yield-slide warning.
+> * **Transmission / Market Read**: Policy and liquidity channel; tilts risks toward **higher CGB yields** and **long CNH** if PBOC follows with liquidity tools.
+> * **Watchpoint / Confidence**: Watch for OMO, MLF, or bond-market tool announcements within 48 hours. Confidence: Medium due to multiple sources but limited detail.
 
-### 📌 China fiscal pledge lifts stocks then fades
+### 📌 US chip-export bill draws Beijing supply-chain warning
 
 **Fact**
-China pledges faster fiscal spending in 2027 to bolster economy ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy)). 财政部：2027年财政政策更加积极有效 ([CCTV](https://news.google.com/rss/articles/CBMieEFVX3lxTE56bWJleEZsYmRUOHBYTXBxUG1aSzlVV1NzVmppM2c3dXpyX19BcW5fVVRuSlNlSEpsOERHVjJGMmtab0NWVy1uQTZOaExQVXp5Skdua3RVbU9UeWRIVDFvSmE5WU5PNk9JdGl5UklkcE5HaWlHR2tfRw)). 2027年财政政策如何更积极有效？保持适当支出强度、加强财政金融协同 ([Caixin](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BbUFjOFJKVU5pNEpNTW1qT29ESkNfLWwxNG1qbzdrMmdkS0ROaXdQbmN3OWxPYURFQ2tnZi1iN2xaYk1fTjJ2QkliWVYyTWJ4cUNucFhNWGNTWW1SUlZ0TTNB)). China stocks erase rally sparked by authorities’ rare midday vow ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow)).
+US chip controls would cause ‘massive shocks’ to supply chains, warns China ([FT](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2)). China warns of global economic chaos over US chip law ([BBC](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)). Beijing says the US export control bill risks creating chaos in international industrial and supply chains ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New fiscal support signal versus prior state, but the midday equity fade marks an intraday reversal of policy enthusiasm.
-> * **Transmission / Market Read**: Fiscal and liquidity channel supports **China domestic demand**, though failed follow-through tilts risks toward **lower China equity indices** near term.
-> * **Watchpoint / Confidence**: Concrete 2027 spending scale and subsequent Finance Ministry or State Council guidance; Confidence: Medium.
+> * **Narrative change**: Acceleration of the existing US-China chip policy narrative; Beijing escalates its supply-chain warning before a formal signing trigger.
+> * **Transmission / Market Read**: Risk-premium and trade channel; favors **long USD/CNH** and **short Asia semiconductor proxies** while uncertainty persists.
+> * **Watchpoint / Confidence**: Chip-bill signing and formal Chinese countermeasures within 48 hours. Confidence: High on FT, BBC, and Al Jazeera alignment.
 
-### 📌 Japan approves record FY27 budget
+### 📌 Middle East escalation resumes after Yemen port strike
 
 **Fact**
-Japan’s Cabinet approves record `$937 billion` budget for FY27 ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027)). Japan to cut 2-year sales, boost retail bonds for FY 2027 ([BBG](https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027)). Japan's record budget rides tax windfall, but long-term fiscal risks loom ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR)).
+**Air strike hits Yemen fuel port** as Houthis claim gains in Taiz; Houthi media report `two dead` in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen ([Al Jazeera 1](https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port)). Iran-backed Iraq militia says it attacked US base in Kuwait ([Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ)). Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action ([Al Jazeera 2](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake)). US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports ([Al Jazeera 3](https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New fiscal expansion adds JGB supply and long-term fiscal risk to the Japan macro picture.
-> * **Transmission / Market Read**: Fiscal and liquidity channel favors **higher JGB yields** and can cap JPY strength even with BOJ hike pricing intact.
-> * **Watchpoint / Confidence**: JGB auction demand and BOJ commentary on fiscal policy within 24-72h; Confidence: High on size, Medium on market impact.
+> * **Narrative change**: Reversal of the prior fade; Yemen fuel-port strike and claimed US-base attack restore Middle East escalation risk.
+> * **Transmission / Market Read**: Energy supply and risk-premium channel; favors **long Brent** and **short KRW** while energy-attack threats persist.
+> * **Watchpoint / Confidence**: Confirmation if another fuel-port or transit strike occurs within 72 hours; invalidation if de-escalation or ceasefire gains traction. Confidence: Medium.
 
 ---
 
@@ -62,13 +62,13 @@ Japan’s Cabinet approves record `$937 billion` budget for FY27 ([BBG](https://
 
 ### 🌐 Geopolitics & Policy
 
-- Ukraine and Russia trade blame over violations as Christmas truce begins ([Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw)).
-- Cuba is bracing for possible U.S. strike with air-raid sirens and school drills ([WSJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUw3MHlqdV9EUmZUS1VHWk9NX3VnZ2kyeWR1aTJtSTBoZW1aLTJQVWZVdHpWZ1ZBZnY4SUhNak1qRXB6dGpXZWdLRF9jbUgtMXBmYW9HVE90TUx6S3JzZGxQMFcyeTlQS1B4bnMxT0hFZC1ET0tvV0F1Tkc0YXdMWHFwYkJCLXlSRm01NGFpeWNhY1IyQ0FhaDR3OWJtaGxFWEx2TDgtRnowbVFMdHdSdlNSSEhSbXdoQUZqRk5MRQ)).
+- Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation ([Reuters](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ)).
+- US-China AI rivalry spreads to training data as American suppliers exit market ([SCMP](https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market)).
 
 ### 🛢️ Commodities
 
-- Copper faces a `$332 billion` mining investment gap even as prices slide ([CNBC](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)).
-- South Korea battles oil spill in rough seas after tankers collide ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj)).
+- Russian government says new equipment at oil plants will boost fuel supply ([Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E)).
+- Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks ([FT](https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d)).
 
 ---
 
@@ -81,27 +81,28 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [China Pledges Faster Fiscal Spending in 2027 to Bolster Economy](https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy)
-  - [China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow](https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow)
-  - [Japan’s Cabinet Approves Record $937 Billion Budget for FY27](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027)
-  - [Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027](https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027)
-  - [Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom](https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom)
+  - [China’s Central Bank Flags Bond-Market Risks After Yields Slide](https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide)
 - **Reuters**
-  - [Japan's record budget rides tax windfall, but long-term fiscal risks loom](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR)
-  - [South Korea battles oil spill in rough seas after tankers collide](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj)
-  - [Ukraine and Russia trade blame over violations as Christmas truce begins](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw)
-- **WSJ**
-  - [Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUw3MHlqdV9EUmZUS1VHWk9NX3VnZ2kyeWR1aTJtSTBoZW1aLTJQVWZVdHpWZ1ZBZnY4SUhNak1qRXB6dGpXZWdLRF9jbUgtMXBmYW9HVE90TUx6S3JzZGxQMFcyeTlQS1B4bnMxT0hFZC1ET0tvV0F1Tkc0YXdMWHFwYkJCLXlSRm01NGFpeWNhY1IyQ0FhaDR3OWJtaGxFWEx2TDgtRnowbVFMdHdSdlNSSEhSbXdoQUZqRk5MRQ)
+  - [China's central bank vows to maintain financial market stability](https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA)
+  - [Iran-backed Iraq militia says it attacked US base in Kuwait](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ)
+  - [Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ)
+  - [Russian government says new equipment at oil plants will boost fuel supply](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E)
 - **FT**
-  - [Energy-importing countries paid $680bn extra for fuel in 2026](https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723)
-- **CNBC**
-  - [Copper faces a $332 billion mining investment gap even as prices slide](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)
-- **Caixin**
-  - [2027年财政政策如何更积极有效？保持适当支出强度、加强财政金融协同](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BbUFjOFJKVU5pNEpNTW1qT29ESkNfLWwxNG1qbzdrMmdkS0ROaXdQbmN3OWxPYURFQ2tnZi1iN2xaYk1fTjJ2QkliWVYyTWJ4cUNucFhNWGNTWW1SUlZ0TTNB)
-  - [能源内参｜因违法出口稀有金属两家在华日企被罚超5亿元；上海网约车新政施行三日：运力回升、运价微涨](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5laWZsRjNXdjhONFI5NTRYMXZmcmJsM2x5Q0p0SlVkakFnWFpCZ3hFQWJfUkozQUNlWk5iZWxyd0x0X090cmhJSXBVYUM2eHUyd1cwMkR5Y3ZWYTZ5UnJKaGRQMGg)
-- **CCTV**
-  - [财政部：2027年财政政策更加积极有效](https://news.google.com/rss/articles/CBMieEFVX3lxTE56bWJleEZsYmRUOHBYTXBxUG1aSzlVV1NzVmppM2c3dXpyX19BcW5fVVRuSlNlSEpsOERHVjJGMmtab0NWVy1uQTZOaExQVXp5Skdua3RVbU9UeWRIVDFvSmE5WU5PNk9JdGl5UklkcE5HaWlHR2tfRw)
+  - [US chip controls would cause ‘massive shocks’ to supply chains, warns China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2)
+  - [Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks](https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d)
+- **SCMP**
+  - [US-China AI rivalry spreads to training data as American suppliers exit market](https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market)
+- **BBC**
+  - [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)
 - **Al Jazeera**
-  - [China accuses US of ‘weaponising’ trade as Trump to sign chip export bill](https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill)
-- **Investing**
-  - [Chinese yuan weakens as U.S. chip restrictions spur trade war fears](https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072)
+  - [Supply chain 'chaos': China warns US against signing export bill](https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill)
+  - [Air strike hits Yemen fuel port as Houthis claim gains in Taiz](https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port)
+  - [Iran threatens US AI infrastructure if war resumes. What is at stake?](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake)
+  - [How is Iran exporting oil despite the US naval blockade?](https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade)
+- **Caixin**
+  - [央行：完善资本市场稳市机制 提供充足流动性保障](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RWXBKMUhtb3RhVEUtRXUweExyTXNxTkJYTXd0eUthRnE1TGV6Zl9XZjZEb0pLNW1sTzd5TUYtYldpc3FXOHJ2elJUN2FQSFNRMHpXbm1zM0o2eFNKVDF6bDdB)
+  - [下周前瞻：美加关税战再起；美国新一届国会启幕](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IaEV1WXd2YkVhNU05OWlVWHNObGptbk9aOHJYR2pmOUw4c2UweTZPZE9lX3M0eG4yRDdWSExJcFh5Yks4NUY1Z2JkVUlGWkVrRHVBaFBmUncyd1YzMmFv)
+- **CCTV**
+  - [国家推出30项举措促进民营经济高质量发展](https://news.google.com/rss/articles/CBMieEFVX3lxTE52N0VKSldMT0JTVGU1OWwwbTl3TmZjTDZSVS1nNXkteG5oNU52c0dfeldXUkFRRTJ3RlBvbnZ0Vkw5YUdVdXEtc1JVVFVac2t2eDJ0a1E0TEVfc2JSUkdxOFBMajRPU1Bqb0U5b0ZuXzFjUmluNFZQQw)
+
+---
