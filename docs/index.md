@@ -1,60 +1,60 @@
 ---
 tags:
   - Macro/Hormuz_Blockade
-  - Macro/Russia_Ukraine
   - Asset/Brent
-  - Asset/CNH
+  - Asset/KRW
   - Trade/Long_Brent
+  - Trade/Short_KRW
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 26 5PM to Dec 27 8AM HKT</small>
+<small>Dec 27 8AM to Dec 27 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> Oil is the dominant macro driver this morning after Iran’s navy said a tanker caught fire from a naval mine in the Strait of Hormuz, re-pricing physical supply risk at the world’s most important chokepoint. Separately, Houthi strikes killed civilians in Yemen and missile shrapnel killed two in Riyadh, adding a Saudi and regional war-risk premium. European risk also reopens after Ukraine accused Russia of firing North Korean missiles at a Kyiv power plant, while Poland and Finland reported new Russian airspace violations that raise NATO spillover concerns. US-China chip escalation remains live as Trump repeats he will sign export-control tightening. The connecting thread is a broad geopolitical risk premium across energy and defensives, leaving Brent and gold bid and Asian FX vulnerable if the Hormuz incident is confirmed as a disruption.
+> Oil remains the dominant macro driver this afternoon after additional tanker attacks off Saudi Arabia and multiple vessels ablaze in the Strait of Hormuz, while a separate report warns the repeated strikes are causing catastrophic oil spills that threaten the marine food chain. The escalation adds physical supply destruction and environmental damage to an already elevated war-risk premium, keeping energy bid and pressure on oil-importing Asian FX. Korea adds a less hawkish policy impulse after the central bank dropped its reference to possible further hikes in its annual statement, reducing the won’s hike premium. China is signaling both softness and support: industrial profit growth printed `14.8%` for the first eleven months, while the securities industry proposed coordinating state stabilization funds with central bank liquidity facilities for abnormal equity volatility. The cross-market thread is a defensive, energy-led risk tone competing with policy backstops in Asia.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Strait of Hormuz: oil tanker fire after naval mine collision
+### 📌 Strait of Hormuz: tanker attacked off Saudi Arabia, catastrophic oil spills
 
 **Fact**
-An **oil tanker caught fire after hitting a naval mine in the Strait of Hormuz**, Iran’s navy said. ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz))
+**Tanker attacked off Saudi Arabia; ships ablaze in Hormuz** ([Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert)). Strikes on commercial shipping continue as Iran says vessels 'in prohibited zone' hit naval mines in key waterway ([Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert)). Hormuz attacks cause 'catastrophic' oil spills; seabed pollution threatens food chain and commercial fish stocks ([FT](https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New because the prior Middle East energy escalation was fading without a fresh trigger, and this physical tanker incident reopens chokepoint supply risk.
-> * **Transmission / Market Read**: Risk-premium and commodity supply channel favors **long Brent**, **long gold**, and **short risk FX** until the incident and transit status are clarified.
-> * **Watchpoint / Confidence**: Independent confirmation from shipping operators or insurers of transit disruption, closure, or salvage; Confidence: Medium because the source is a single Iran navy statement without independent verification.
+> * **Narrative change**: Acceleration; this afternoon adds a Saudi Arabia attack, multiple burning vessels and an environmental warning beyond the morning single-tanker fire.
+> * **Transmission / Market Read**: Risk-premium and supply channel favors **long Brent** and **short Asia FX** while transit remains contested.
+> * **Watchpoint / Confidence**: Further attack or confirmed insurance/transit disruption over the next 24-48h; Confidence: High.
 
-### 📌 Russia-Ukraine escalation broadens to energy and NATO airspace
+### 📌 BOK removes rate-hike reference for next year
 
 **Fact**
-**Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant** ([Al Jazeera 1](https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant)). Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year ([Al Jazeera 1](https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant)). Poland and Finland report new Russian military airspace violations ([Al Jazeera 2](https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations)). The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries ([Al Jazeera 2](https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations)). A Russian drone breached Polish territory, and Ukrainian jamming probably diverted the drone, the army said, as airspace incursions stoke fears the war could spill over on to Nato soil ([SCMP](https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory)).
+South Korea’s central bank said it will determine the rate path for next year based on inflation, economic growth and financial stability, while dropping a reference to possible further hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because the prior Russia-Ukraine kinetic escalation now adds a North Korean missile claim and simultaneous NATO airspace incursions.
-> * **Transmission / Market Read**: Risk-premium channel favors **long gold**, **long UST**, and **short EUR** on European spillover and end-year strike warnings.
-> * **Watchpoint / Confidence**: Confirmed Russian strike on Ukrainian energy infrastructure or another NATO airspace incursion within 48 hours; Confidence: High due to cross-source confirmation from Al Jazeera and SCMP.
+> * **Narrative change**: New; no BOK narrative in prior state, and today’s annual statement removes an explicit tightening bias.
+> * **Transmission / Market Read**: Policy channel lowers the front-end hike premium; favors **short KRW** and **long Korea duration**.
+> * **Watchpoint / Confidence**: Next BOK communication or inflation print confirming neutral stance; Confidence: Medium.
 
-### 📌 US-China chip export controls
+### 📌 China proposes coordinated equity stabilization as profits slow
 
 **Fact**
-Trump says he will sign a bill tightening export controls. ([Al Jazeera](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips))
+A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday ([BBG](https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report)). 从1至11月规上工业企业利润同比增长`14.8%` ([CCTV](https://news.google.com/rss/articles/CBMieEFVX3lxTFBCdy03Ym9JZ2tZYzJLLTB3WGR4QTIxeXJlUnZhaGVYaTkwYlJRNjFOX19qYkw3ZldOaEZTYTBTTUl5LXBUSGpXdnFnR3k2ZEx2RGFTREp2WnVRbnZQVFpxSnc5RTNMaWZKVlNUVDdQX1dfc3JDbXVKeA)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation of existing chip export-control escalation, but no new scope or timing details.
-> * **Transmission / Market Read**: Policy and capital-flow channel keeps **CNH** vulnerable to retaliation risk and supports **long USD/CNH**.
-> * **Watchpoint / Confidence**: Formal signing details and Chinese countermeasure statement within 24-72 hours; Confidence: Medium due to limited article detail.
+> * **Narrative change**: New; explicit equity backstop proposal emerges alongside softer industrial profit growth.
+> * **Transmission / Market Read**: Liquidity/policy channel supports **Chinese equities** and limits **CNH downside**, though weak profits restrain conviction.
+> * **Watchpoint / Confidence**: Official adoption or denial of the stabilization proposal; Confidence: Medium.
 
 ---
 
@@ -62,17 +62,16 @@ Trump says he will sign a bill tightening export controls. ([Al Jazeera](https:/
 
 ### 🏦 Central Banks
 
-- **Bank of Canada** — "Every Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail": Bank of Canada policymakers must be ready to respond quickly to keep inflation in check in a volatile economic environment, Governor Tiff Macklem was cited as telling the Globe and Mail. ([BBG](https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail)).
-
-### 🌐 Geopolitics & Policy
-
-- Two women killed in Riyadh by shrapnel from intercepted Houthi missile. ([Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA)).
-- The Israeli army said on Saturday it had killed Hezbollah chief of staff Bilal Abu Issa in its first strike near Beirut under PM Gadi Eisenkot. ([SCMP](https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon)).
-- U.S. Navy warship spotted off Cuba as fears of a strike grow. ([CNBC](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html)).
+- **ECB** — New ECB president faces 'baptism of fire' over public debt and inflation; economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February ([FT](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46)).
 
 ### 🛢️ Commodities
 
-- Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms. ([BBG](https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban)).
+- Chilean court orders extension of shutdown at Anglo American's copper mine ([Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA)).
+- New American and Chinese trading blocs reshape global food market, says Olam Agri boss ([FT](https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c)).
+
+### 📈 Equities
+
+- Stocks seen as protection against downturns have soared as AI rally has unwound ([FT](https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc)).
 
 ---
 
@@ -85,23 +84,17 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Every Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail](https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail)
-  - [Petroecuador Halts Output at Key Refinery After El Niño Floods](https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods)
-  - [Russian LNG Rushes to Make It to EU Before Looming Import Ban](https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban)
-
+  - [BOK Drops Reference to Rate Direction in Annual Statement](https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement)
+  - [China’s Stock Market Group Calls for Coordinated Support: Report](https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report)
 - **Reuters**
-  - [Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says](https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3)
-  - [Two women killed in Riyadh by shrapnel from intercepted Houthi missile](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA)
-
-- **CNBC**
-  - [U.S. Navy warship spotted off Cuba as fears of a strike grow](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html)
-
-- **SCMP**
-  - [Poland says Russian drone crashed on its territory](https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory)
-  - [Israel says it killed Hezbollah chief of staff in Lebanon](https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon)
-
+  - [Chilean court orders extension of shutdown at Anglo American's copper mine](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA)
+- **FT**
+  - [Hormuz attacks cause ‘catastrophic’ oil spills](https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f)
+  - [Wall Street’s value stocks beat growth by widest margin in decades](https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc)
+  - [Top trader raises alarm on ‘Balkanisation’ of food supply](https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c)
+  - [New ECB president faces ‘baptism of fire’ over public debt and inflation](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46)
 - **Al Jazeera**
-  - [Iran says oil tanker ablaze after sea mine collision in Hormuz](https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz)
-  - [Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant](https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant)
-  - [Poland and Finland report new Russian military airspace violations](https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations)
-  - [Can the US block China’s access to AI chips?](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips)
+  - [Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz](https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert)
+- **CCTV**
+  - [商务部：对美两起贸易壁垒调查结论将适时公布](https://news.google.com/rss/articles/CBMieEFVX3lxTE92cEwtYVBaS1BYOHpDN0JlYUN6czYwSVdSWF9Ic1N4TkdsUTFteVQxa09mekhsa2tvUmZEQnEzTEpKaFNjRl83Zkl2Ylk1enVhNTRZZlJlSnl3TW0zZW1WX1dBeTdadUVuamVkRzgyRDFQZG1UU2dEOQ)
+  - [从1至11月规上工业企业利润同比增长14.8%透视中国经济的“稳”与“进”](https://news.google.com/rss/articles/CBMieEFVX3lxTFBCdy03Ym9JZ2tZYzJLLTB3WGR4QTIxeXJlUnZhaGVYaTkwYlJRNjFOX19qYkw3ZldOaEZTYTBTTUl5LXBUSGpXdnFnR3k2ZEx2RGFTREp2WnVRbnZQVFpxSnc5RTNMaWZKVlNUVDdQX1dfc3JDbXVKeA)
