@@ -1,22 +1,22 @@
-# Macro State — Last updated: 2026-12-26
+# Macro State — Last updated: 2026-12-27
 
-## Active Narratives (max 4)
-- **US-China chip export controls** — Status: Acceleration; Trump says he will sign the export control bill, activating Beijing’s supply-chain warning and retaliation risk; next trigger signing details and Chinese countermeasures.
-- **Russia-Ukraine kinetic escalation** — Status: New; Kyiv ballistic missile attack injured `11` after `48-hour` ceasefire ended, re-opening European risk premium; next trigger further strikes or ceasefire proposal.
-- **China state-directed clean-energy supply controls** — Status: New; China plans controls for solar and battery output capacity in `2027`; next trigger draft quotas or capacity targets.
-- **Middle East energy escalation** — Status: Fading; prior Yemen fuel-port strike and Kuwait attack remain unresolved but no new intraday trigger; next trigger further energy infrastructure or transit strikes.
+## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
+- **Strait of Hormuz chokepoint disruption** — Status: New; physical oil supply risk reopens after tanker mine fire; next trigger independent confirmation of transit disruption or salvage.
+- **Russia-Ukraine/NATO escalation** — Status: Acceleration; North Korean missile claim and NATO airspace incursions widen European risk premium; next trigger further strikes or NATO response.
+- **US-China chip export controls** — Status: Confirmation; Trump restates export-control bill signing but scope and timing remain unclear; next trigger signing details and Chinese countermeasures.
+- **Middle East proxy escalation** — Status: Acceleration; Houthi strikes kill in Yemen and Riyadh and Israel kills Hezbollah chief of staff; next trigger retaliation or additional missile/drone attacks.
 
-## Watchpoints (max 5)
-- Chip bill signing details and formal Chinese retaliation statement.
-- Further Kyiv strikes or renewed ceasefire proposal.
-- Draft China solar/battery capacity quotas or targets.
-- PBOC OMO/MLF or bond-market tool announcement.
-- Any Middle East energy infrastructure or transit strike.
+## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
+- Independent confirmation of Hormuz tanker incident and any transit disruption or insurance response.
+- Formal US chip export-control bill signing details and Chinese countermeasure statement.
+- Further Russian strikes on Kyiv energy infrastructure or new NATO airspace incursion.
+- Hezbollah or Iran retaliation after Israel killed Hezbollah chief of staff.
+- Further Houthi missile or drone attacks on Saudi Arabia or Yemen.
 
-## Open Questions (max 3)
-- Will China retaliate after chip bill signing and pressure CNH?
-- Will Russia-Ukraine strikes extend beyond Kyiv to energy or export infrastructure?
-- Will state capacity controls shift solar/battery input prices?
+## Open Questions (max 3 — only unresolved questions that affect positioning)
+- Will the Hormuz tanker mine incident disrupt oil or LNG transit?
+- Will Beijing announce chip export retaliation and pressure CNH?
+- Will Russia target additional Ukrainian power or export infrastructure before year-end?
 
-## Key Levels (max 5)
+## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
 - None; no new market levels carried in today’s cited excerpts.
