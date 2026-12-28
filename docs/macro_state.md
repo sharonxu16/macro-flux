@@ -1,22 +1,22 @@
 # Macro State — Last updated: 2026-12-28
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Middle East/Hormuz war risk** — Status: Acceleration; tanker attacks, oil spills, Houthi strike on Riyadh and Israel-Hezbollah threats broaden the physical and geopolitical supply shock; next trigger Bekaa strike or shipping insurance response.
-- **US-China technology/trade escalation** — Status: New; chip export controls become law without Trump signature while China withholds US trade-barrier findings; next trigger MOFCOM findings release or China retaliation.
-- **BOK neutral policy tilt** — Status: Confirmation; annual policy statement drops rate-hike reference, cementing lower-for-longer risk; next trigger BOK communication or Korean inflation.
-- **China equity stabilization/liquidity support** — Status: Confirmation; securities group pushes coordinated support and PBOC signals ample liquidity; next trigger official adoption and CSI 300 activity.
+- **US-Cuba military strike** — Status: New; first direct US strike on Cuba this cycle, triggering haven demand and risk-off across equities/gold; next trigger Cuba retaliation or US market open reaction.
+- **Fed independence pressure** — Status: Acceleration; Trump calls Fed largest enemy and pushes for cuts, raising policy-risk premium into Fed minutes; next trigger Fed minutes or Fed clarification.
+- **US-China tech/Taiwan escalation** — Status: Acceleration; chip bill warning, Taiwan rhetoric, and Singapore Nvidia enforcement intensify supply-chain risk; next trigger China/Taiwan response or further Singapore prosecution.
+- **BOJ yen weakness** — Status: New; BOJ disclosed concern over yen as JPY slid toward `163`; next trigger BOJ/MOF verbal intervention or follow-up communication.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- China MOFCOM publication of US trade-barrier investigation findings and any export-control retaliation.
+- Further US-Cuba military action or diplomatic climbdown and US equity open reaction.
+- Fed minutes and any Fed response to Trump pressure.
+- China/Taiwan official response to Trump Taiwan remarks and chip bill implementation.
+- BOJ or MOF intervention signal if JPY extends beyond `163`.
 - Further Hormuz attacks, oil spills, or shipping insurance response.
-- Israel-Hezbollah Bekaa strike and Saudi-Houthi escalation.
-- BOK follow-up communication or Korean inflation.
-- US-Cuba military posture or new Russia/NATO airspace escalation.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will the chip law trigger Chinese supply-chain retaliation or broaden US-China trade action?
-- Will Hormuz physical supply disruption persist and lift energy risk premium despite spot oil slipping?
-- Will China formalize state fund-PBOC equity stabilization or leave it as proposal?
+- Will the Cuba strike broaden beyond a one-off military action or escalate into sustained regional risk-off?
+- Will Trump’s Fed attacks translate into actual policy pressure or remain political rhetoric?
+- Will China or Taiwan respond to the chip/Taiwan escalation in ways that hit cross-strait and Asia FX markets?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- None; no market levels cited in today’s excerpts.
+- **JPY/USD `163`** — cited by BBG and Investing as yen slides toward `163` per dollar and approaches a five-month low; matters for potential BOJ/MOF intervention threshold and Asia FX sentiment.
