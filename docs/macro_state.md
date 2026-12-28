@@ -1,22 +1,22 @@
-# Macro State — Last updated: 2026-12-27
+# Macro State — Last updated: 2026-12-28
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Strait of Hormuz/oil spill escalation** — Status: Acceleration; repeated attacks and oil spills widen physical supply shock; next trigger transit/insurance disruption.
-- **China equity stabilization/profit slowdown** — Status: New; securities group proposes state fund-PBOC liquidity coordination; next trigger official adoption.
-- **BOK neutral policy tilt** — Status: New; annual statement drops rate-hike reference; next trigger BOK communication/inflation.
-- **Russia-Ukraine/NATO escalation** — Status: Confirmation; no material new update from today’s feed; next trigger new strikes or NATO response.
+- **Middle East/Hormuz war risk** — Status: Acceleration; tanker attacks, oil spills, Houthi strike on Riyadh and Israel-Hezbollah threats broaden the physical and geopolitical supply shock; next trigger Bekaa strike or shipping insurance response.
+- **US-China technology/trade escalation** — Status: New; chip export controls become law without Trump signature while China withholds US trade-barrier findings; next trigger MOFCOM findings release or China retaliation.
+- **BOK neutral policy tilt** — Status: Confirmation; annual policy statement drops rate-hike reference, cementing lower-for-longer risk; next trigger BOK communication or Korean inflation.
+- **China equity stabilization/liquidity support** — Status: Confirmation; securities group pushes coordinated support and PBOC signals ample liquidity; next trigger official adoption and CSI 300 activity.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Confirmation of further Hormuz attacks, oil spills, or shipping insurance response.
-- Official China securities stabilization adoption/denial and CSI 300 activity.
+- China MOFCOM publication of US trade-barrier investigation findings and any export-control retaliation.
+- Further Hormuz attacks, oil spills, or shipping insurance response.
+- Israel-Hezbollah Bekaa strike and Saudi-Houthi escalation.
 - BOK follow-up communication or Korean inflation.
-- MOFCOM publication of US trade barrier investigation findings.
-- New Russia-Ukraine/NATO airspace escalation.
+- US-Cuba military posture or new Russia/NATO airspace escalation.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will the current Hormuz attacks force sustained oil/LNG transit disruption?
-- How quickly will China deploy coordinated equity stabilization if volatility rises?
-- Will BOK’s neutral bias hold or revert toward hikes on inflation?
+- Will the chip law trigger Chinese supply-chain retaliation or broaden US-China trade action?
+- Will Hormuz physical supply disruption persist and lift energy risk premium despite spot oil slipping?
+- Will China formalize state fund-PBOC equity stabilization or leave it as proposal?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- None; no market levels carried in today’s cited excerpts.
+- None; no market levels cited in today’s excerpts.
