@@ -1,64 +1,60 @@
 ---
 tags:
+  - Macro/Geopolitical_Risk
+  - Macro/Fed_Hawkish
   - Macro/Hormuz_Blockade
-  - Macro/US_Cuba_Strike
-  - Asset/Brent
-  - Asset/JPY
-  - Trade/Long_Brent
+  - Asset/USD
+  - Asset/UST
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 29 8AM to Dec 29 5PM HKT</small>
+<small>Dec 29 5PM to Dec 30 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> Intraday Asia traded risk-on despite the Cuba headlines, with equities across Japan, South Korea, Taiwan and Hong Kong climbing even as the dollar held firm and the yen stayed near a five-month low. The more important new impulse came from the Strait of Hormuz, where tanker and gas carrier strikes revived physical supply concern and lifted oil and freight. Treasuries sold off, pushing yields higher on fiscal and inflation worries while gold recovered from its morning drop as traders looked past the Cuba strikes. Washington’s trade posture remained mixed: Beijing kept buying U.S. soybeans toward its purchase target just as chip restrictions and Taiwan commentary kept tech tension alive. The cross-market thread is a shift away from a broad geopolitical shock into a more targeted energy and shipping risk premium, with dollar strength concentrated against the yen and Asian equities still supported.
+> The dominant overnight driver is a renewed geopolitical risk-off: Washington's Cuba strike has pulled China and Russia into a UN Security Council confrontation, while Treasury yields and the dollar extend higher into Wednesday's Fed minutes. The 10-year Treasury yield tops `5.06%`, the dollar reaches a 22-month high, gold falls, and US stocks end lower with the S&P 500 forming a death cross. Hormuz shipping stress remains live as Iran warns South Korea over expanded naval operations, though oil prices still dip on ample flows. The crossing risk is a hawkish global rates repricing layered on US-Cuba and Taiwan contingency risk, which keeps Asia FX and emerging equities defensive.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Hormuz chokepoint stress returns as tankers are hit
+### 📌 US-Cuba strike escalation spills into UN, China-Taiwan risk
 
 **Fact**
-**Qatari gas carrier struck by unidentified objects in Strait of Hormuz** ([Al Jazeera](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz)). Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz ([Al Jazeera](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz)). Iran war live: Araghchi calls US a threat to global peace; **Hormuz ships hit** ([Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz)). Oil prices rise as Hormuz tanker attacks revive supply concerns ([Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE)). Iran says no talks with US unless sanctions lifted, naval blockade ended ([Reuters](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ)). Oil gains after Iran rejects U.S. offer for direct negotiations ([WSJ](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWhjRTF5YmZkc0hUWC1SUWNEU3hqb0NsVzIzT1RGZzhYcFlrcmJYZHVrOEI1Z3JsSjU0alRhS29pYkVZVmNIVlpOMWhueEEyRDBRVkc3cDY5QWJFdUxSTEdfMFhQckN4dWdjUUZia1l4aXhWV3JBUjFOOGlYQU1wVG12UkpiVVlxUWhqbkQtRWY1Sy15RDg4TV9VaGZDbVFKU3Z6UnZhYTFCWE5aRXl0cTE2Q2ppNXV5TWVKeGFxY3pMbmli)). Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks ([CNBC](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)). Tanker profits soar as freight rates hit records amid conflicts and droughts ([FT](https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b)). Iraq tests Hormuz workaround with second oil cargo through Syria ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria)).
+The US and China clashed at the UN Security Council over US strikes on Cuba, with Beijing rejecting claims of Chinese military and intelligence sites on the island while US allies questioned the justification for the attack ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session)). China condemns US strike on Cuba but hails steady ties with Washington ([Reuters](https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ)). Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that an export controls bill has passed ([CNBC](https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html)). Air China on Tuesday cancelled its next flight to Havana because of airspace risks, a day after the United States carried out strikes on the Cuban capital ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana)). US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; Hormuz shifts from diplomatic standoff to physical shipping strikes and rising freight.
-> * **Transmission / Market Read**: Risk-premium and supply chain; favors **long Brent** and **long energy/shipping**, with **short Asia FX** if disruption widens.
-> * **Watchpoint / Confidence**: Further tanker or gas carrier attacks, rerouting, or war-risk insurance hikes; Confidence: High due to multi-source physical and market confirmation.
+> * **Narrative change**: Acceleration because the Cuba strike broadened from bilateral action to UN Security Council conflict and Taiwan contingency language.
+> * **Transmission / Market Read**: Risk-premium channel favors **long USD** and **defensive Asia equity exposure** while China-Taiwan headlines persist.
+> * **Watchpoint / Confidence**: Fresh Taiwan policy talk or Chinese chip retaliation within 48 hours reinforces; invalidation if UN diplomacy de-escalates without follow-through; Confidence: Medium.
 
----
-
-### 📌 Asia looks past Cuba; dollar firm, yen weak, gold rebounds
+### 📌 Treasury yields top 5.06%, dollar hits 22-month high before Fed minutes
 
 **Fact**
-Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba)). Asian stocks rise amid hopes the U.S. attack on Cuba won’t escalate ([WSJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1p2ZDlSM3dIUGljWTNob3FFNFlhcC12STRhWVFOUW84LTNSTWk0SmtQTkhiODQ4bHhoSllmMEx2ZEdBdDNSVUoxVVhaVjJuRUdHRERnWlpoM1hJV19UaUZmeUtNOXVuRndyeXEwZVJKWDk1YUZETndGTVhMaTFtaVItblBXNmE1alc4UDY0akNGaWZQemZzZ3dsd1ZRSElMejBMQlZ6WEZVNjRLUkNlbQ)). Dollar holds firm after US strikes on Cuba, yen near `5-month` low ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy)). Strategists downplay yen intervention risk despite weakness ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness)). Gold rises on weaker dollar as traders look past Cuba strikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba)). Treasuries fall as attack on Cuba fuels fiscal, inflation fears ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears)). Treasury yields rise as investors await Fed Minutes ([CNBC](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)).
+The dollar reached a 22-month high as traders positioned ahead of the Federal Reserve's December meeting minutes due Wednesday ([Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy)). Treasury yields rose Tuesday and the 10-year Treasury yield topped `5.06%` as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday ([CNBC](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)). Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed's 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs, and argues even two additional rate hikes could merely bring policy to neutral, not restrictive ([BBG](https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video)). The U.S. 7-year Treasury auction drew weaker-than-expected demand ([WSJ](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3lBUktsMGc2aG9STkp0TVNZRFdNTDN4TlZUeUdhMGRGQ2E5c09mQU5BdTF5THR2bzdwQnJlRDRDY054cWRoUjNmWFJBRXBRc01YZkdfV05tSEtXMGNiS1lnZjQ5bkUySUFweGl4VVRvbzRIXzdXeHo2a1ViTGZ3ZVhkaw)). Gold held a decline after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal in risk pricing versus morning; equities and gold recover even as dollar and Treasury yields rise.
-> * **Transmission / Market Read**: Policy and fiscal channel lifts Treasury yields, supporting **stronger USD** and **weaker JPY** while Asia equities stay resilient.
-> * **Watchpoint / Confidence**: Fed minutes tone on inflation and fiscal risk; yen extension beyond five-month low would test intervention. Confidence: Medium due to thin holiday trade.
+> * **Narrative change**: Acceleration because hawkish US rate pricing is building into Fed minutes after a weak 7-year auction and `5.06%` 10-year yield.
+> * **Transmission / Market Read**: Policy and inflation channel supports **long US rates**, **long USD**, and **short gold** against Asia duration risk.
+> * **Watchpoint / Confidence**: Fed minutes Wednesday; hawkish inflation language extends the move, dovish pushback reverses it; Confidence: Medium.
 
----
-
-### 📌 US-China trade remains a split-screen: soybean buying, chip friction, Taiwan concerns
+### 📌 Hormuz shipping stress persists as Iran warns South Korea
 
 **Fact**
-EXCLUSIVE: China scoops up US soybeans, nears `25-million-ton` purchase target ([Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw)). Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test ([CNBC](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html)). Trump's remarks raise concerns in Taiwan over US policy shift ([Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8)). UK parliament to snub Chinese premier during visit ([FT](https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac)).
+Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands ([CNBC](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)). Iran warned South Korea after its parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits ([Al Jazeera](https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz)). Oil prices dip despite Gulf tanker attacks ([Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE)). Oil settled lower as oil flows continue to offset Middle East tensions ([WSJ](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTdhTnRGSzhYLU5OMmtFMHVRWUl4cVhmMUpMbWtDRVh2WC1YbngycXZYUGpOMnpuVkZRZGdvYVVjYW5BTGZUVlpUUmdCUlJBck05ZFc5bXFta2lHWU84MU5maTZ5OS00UEpna25zVlFURGh1RmFtU0xrcGtLb1A0dGNKOWpjbWQ1ZU02NlNTYkg3XzNKNkd6NGdLRnJ2WXd6MTlvQ1VIMDg1ekE)). Seafarers suffer deadliest month since March as Iran steps up strikes ([WSJ](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTdOQk1QQkV0YUZQbFRBYVVwcHhJNDVMNlFackNmR3hPbGhJc25DdTNSVlByZHJUalVMdGgzMElaVmJKd2NVaElRckp3WGhZV0NESWxhUmkyMTRXSURUTzZ6MVY2QTZlMzJmTEdGSndyQi00ZnItTUVmYUk2bUlaSVYyMFBOcmQtekMtNFNoNXZjR1pNVHlYcExkR3JxY2R4VlZad2ZwdGwzSzRiYTZ6cUhfQ0lJcTQ)). Iran boosts arms and cash to Iraqi militia ally facing government pressure ([Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation; agricultural purchases continue even as chip and Taiwan frictions deepen.
-> * **Transmission / Market Read**: Trade-policy risk premium supports **long agricultural commodities** and keeps **Asia tech/semiconductor FX** sensitive to chip headlines.
-> * **Watchpoint / Confidence**: China formal chip retaliation or Taiwan response; soybean pace toward `25-million-ton` target. Confidence: Medium due to conflicting signals.
+> * **Narrative change**: Confirmation because Hormuz attacks and Iran-Korea naval friction persist while oil remains capped by flows and US stock builds.
+> * **Transmission / Market Read**: Risk-premium channel keeps upside skew in **oil** and **freight/war-risk insurance**; **KRW** vulnerable to escalation.
+> * **Watchpoint / Confidence**: Confirmed vessel loss or official routing advisory within 48 hours extends risk premium; invalidation if transits normalize; Confidence: Medium.
 
 ---
 
@@ -66,26 +62,30 @@ EXCLUSIVE: China scoops up US soybeans, nears `25-million-ton` purchase target (
 
 ### 📊 Economic Indicators
 
-- South Korea plans income tax relief to address cost-of-living pressure ([Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDV3X1I1ejZLWm43dVI4RWl3NWxsR012cl9EdjlpbkJDeVdIX2d1dDZaODVtak0zd2RlSEpLS0M2d1cwT1Zpb1dCOE1HaDBrWThZVm9lZ1dfZXBPNDQ4VU85U0lkTWdMeUt5ODZIelpBZzF4dWNJRy10c0FadDcwMGM5LURxaWlOOWdBTHZwYWdLc1A4MWx0dmpsYjg4SE00MGxXLUdjbDJUT3NEYjF6dUc1MGNMTzJ1ckc2cjBOcw)).
-- China’s pension-themed FOFs face a wave of liquidations amid record fund closures ([SCMP](https://www.scmp.com/business/banking-finance/article/3379559/chinas-pension-themed-fofs-face-wave-liquidations-amid-record-fund-closures)).
-- Hong Kong’s MTR seeks `$2.2 billion` in debut panda bond offering ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering)).
+- Chinese shipyards capture `94%` of global car carrier orders as EV exports fuel dominance ([SCMP](https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance)).
+- North Korea stole virtual assets worth `$6.9 billion` in 2026, Seoul says ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE)).
+- British jobs are being “devoured” by the rise in artificial intelligence as the emerging technology continues to have a huge impact on the labor market, one of the UK’s top recruiters said ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns)).
+
+### 🏦 Central Banks
+
+- **Banxico** — Mexico’s central bank is losing its most outspoken hawk at a time when investors are questioning policymakers’ commitment to bringing inflation back to target ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount)).
 
 ### 🌐 Geopolitics & Policy
 
-- South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push ([SCMP](https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push)).
-- North Korea stole virtual assets worth `$6.9 billion` in 2026, Seoul says ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE)).
-- Houthi-run Saba says at least `15 killed` in Saudi strike on Yemen's Mocha ([Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg)).
-- China says it supports Cuba in ‘defending its national sovereignty and dignity’ ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity)).
+- Li Qiang will not be invited to address MPs and peers during next month’s trip in response to Beijing’s sanctions against several British legislators ([FT](https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac)).
+- Singapore has extensive legal powers to tackle fraud in the trade of advanced artificial intelligence chips despite not enforcing US export restrictions on the technology, legal experts have said ([SCMP](https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade)).
 
 ### 🛢️ Commodities
 
-- Semiconductor boom fuels smuggling as silver seizures jump sevenfold in Hong Kong ([SCMP](https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling)).
+- Soybeans edged higher with top importer China reportedly snatching up US cargoes in the wake of an easing in prices Monday, bringing the Asia nation closer to meeting a commitment to buy `25 million tons` of American supplies this year ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge)).
+- U.S. natural gas pipeline exports to Mexico averaged a record `7.6 billion cubic feet per day` in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record ([EIA](https://www.eia.gov/todayinenergy/detail.php)).
+- Russia is weighing plans to curb payments to oil producers for keeping motor fuel at home as the Finance Ministry seeks to save more of the nation’s oil revenue for its depleted rainy-day reserves ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts)).
 
 ### 📈 Equities
 
-- Chip designer Alkaidsemi jumps `94%` on Hong Kong debut as Kunlun New Energy falters ([SCMP](https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains)).
-- Ant Group’s embodied AI spin-off Robbyant raises `US$896.2 million` in maiden funding round ([SCMP](https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round)).
-- Saudi Prince Alwaleed’s firm sells `$2 billion` of global stocks ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks)).
+- Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes ([CNBC](https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html)).
+- Chinese GPU maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive `10-trillion-parameter` models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia hardware ([SCMP](https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system)).
+- Options traders are loading up on call options on technology stocks, expecting a rally in early 2027 following a bleak end to the year ([BBG](https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027)).
 
 ---
 
@@ -98,46 +98,55 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes](https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba)
-  - [Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears](https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears)
-  - [Strategists Downplay Yen Intervention Risk Despite Weakness](https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness)
-  - [Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria](https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria)
-  - [European Stocks Close In on Record High as AI Sentiment Improves](https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves)
-  - [Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering](https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering)
-  - [Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks](https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks)
+  - [Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross](https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba)
+  - [Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says](https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video)
+  - [Gold Holds Decline as Treasury Yields Climb on Inflation Risk](https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk)
+  - [UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns](https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns)
+  - [Banxico Loses Its Biggest Hawk as Credibility Concerns Mount](https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount)
+  - [Soybeans Climb After China Scoops Up Cargoes to Near US Pledge](https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge)
+  - [Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts](https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts)
+  - [Options Traders Position for Rally in Tech Stocks in Early 2027](https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027)
 
 - **Reuters**
-  - [Oil prices rise as Hormuz tanker attacks revive supply concerns](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE)
-  - [Iran says no talks with US unless sanctions lifted, naval blockade ended](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ)
-  - [Dollar holds firm after US strikes on Cuba, yen near 5-month low](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy)
-  - [EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw)
+  - [China condemns US strike on Cuba but hails steady ties with Washington](https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ)
+  - [Dollar reaches 22-month high as Fed minutes loom](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy)
+  - [Gold falls as dollar firms, traders eye Fed minutes](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU)
+  - [Oil prices dip despite Gulf tanker attacks](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE)
+  - [EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR)
   - [North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE)
-  - [South Korea plans income tax relief to address cost-of-living pressure](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDV3X1I1ejZLWm43dVI4RWl3NWxsR012cl9EdjlpbkJDeVdIX2d1dDZaODVtak0zd2RlSEpLS0M2d1cwT1Zpb1dCOE1HaDBrWThZVm9lZ1dfZXBPNDQ4VU85U0lkTWdMeUt5ODZIelpBZzF4dWNJRy10c0FadDcwMGM5LURxaWlOOWdBTHZwYWdLc1A4MWx0dmpsYjg4SE00MGxXLUdjbDJUT3NEYjF6dUc1MGNMTzJ1ckc2cjBOcw)
-  - [Trump's remarks raise concerns in Taiwan over US policy shift](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8)
-  - [Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg)
+  - [Nvidia's grip on AI market loosens as Huang's troubles persist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM)
 
 - **WSJ**
-  - [Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate](https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1p2ZDlSM3dIUGljWTNob3FFNFlhcC12STRhWVFOUW84LTNSTWk0SmtQTkhiODQ4bHhoSllmMEx2ZEdBdDNSVUoxVVhaVjJuRUdHRERnWlpoM1hJV19UaUZmeUtNOXVuRndyeXEwZVJKWDk1YUZETndGTVhMaTFtaVItblBXNmE1alc4UDY0akNGaWZQemZzZ3dsd1ZRSElMejBMQlZ6WEZVNjRLUkNlbQ)
-  - [Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWhjRTF5YmZkc0hUWC1SUWNEU3hqb0NsVzIzT1RGZzhYcFlrcmJYZHVrOEI1Z3JsSjU0alRhS29pYkVZVmNIVlpOMWhueEEyRDBRVkc3cDY5QWJFdUxSTEdfMFhQckN4dWdjUUZia1l4aXhWV3JBUjFOOGlYQU1wVG12UkpiVVlxUWhqbkQtRWY1Sy15RDg4TV9VaGZDbVFKU3Z6UnZhYTFCWE5aRXl0cTE2Q2ppNXV5TWVKeGFxY3pMbmli)
+  - [U.S. 7-Year Treasury Auction Draws Weaker-Than-Expected Demand](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3lBUktsMGc2aG9STkp0TVNZRFdNTDN4TlZUeUdhMGRGQ2E5c09mQU5BdTF5THR2bzdwQnJlRDRDY054cWRoUjNmWFJBRXBRc01YZkdfV05tSEtXMGNiS1lnZjQ5bkUySUFweGl4VVRvbzRIXzdXeHo2a1ViTGZ3ZVhkaw)
+  - [Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTdhTnRGSzhYLU5OMmtFMHVRWUl4cVhmMUpMbWtDRVh2WC1YbngycXZYUGpOMnpuVkZRZGdvYVVjYW5BTGZUVlpUUmdCUlJBck05ZFc5bXFta2lHWU84MU5maTZ5OS00UEpna25zVlFURGh1RmFtU0xrcGtLb1A0dGNKOWpjbWQ1ZU02NlNTYkg3XzNKNkd6NGdLRnJ2WXd6MTlvQ1VIMDg1ekE)
+  - [Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTdOQk1QQkV0YUZQbFRBYVVwcHhJNDVMNlFackNmR3hPbGhJc25DdTNSVlByZHJUalVMdGgzMElaVmJKd2NVaElRckp3WGhZV0NESWxhUmkyMTRXSURUTzZ6MVY2QTZlMzJmTEdGSndyQi00ZnItTUVmYUk2bUlaSVYyMFBOcmQtekMtNFNoNXZjR1pNVHlYcExkR3JxY2R4VlZad2ZwdGwzSzRiYTZ6cUhfQ0lJcTQ)
 
 - **FT**
-  - [Tanker profits soar as freight rates hit records amid conflicts and droughts](https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b)
   - [UK parliament to snub Chinese premier during visit](https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac)
 
 - **CNBC**
+  - [What Trump’s Cuba strike could mean for China’s Taiwan plans](https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html)
+  - [10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)
+  - [China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027](https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html)
   - [Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)
-  - [Treasury yields rise as investors await Fed Minutes](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)
-  - [Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test](https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html)
 
 - **SCMP**
-  - [South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push](https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push)
-  - [Chip designer Alkaidsemi jumps 94% on Hong Kong debut as Kunlun New Energy falters](https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains)
-  - [Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round](https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round)
-  - [China says it supports Cuba in ‘defending its national sovereignty and dignity’](https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity)
-  - [China’s pension-themed FOFs face a wave of liquidations amid record fund closures](https://www.scmp.com/business/banking-finance/article/3379559/chinas-pension-themed-fofs-face-wave-liquidations-amid-record-fund-closures)
-  - [Semiconductor boom fuels smuggling as silver seizures jump sevenfold in Hong Kong](https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling)
+  - [US and China clash at UN Security Council over strikes on Cuba](https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session)
+  - [Air China’s Cuba flight will not take off after all following US strikes on Havana](https://www.scmp.com/news/china/diplomacy/article/3379728/air-chinas-cuba-flight-will-not-take-after-all-following-us-strikes-havana)
+  - [Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance](https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance)
+  - [Moore Threads targets US-China computing gap with new 256-chip AI system](https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system)
+  - [Megaspeed charges spotlight Singapore’s powers to police AI chip trade](https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade)
 
 - **Al Jazeera**
-  - [Asia’s stock markets climb, shrugging off US strikes on Cuba](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba)
-  - [Qatari gas carrier struck by unidentified objects in Strait of Hormuz](https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz)
-  - [Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit](https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz)
+  - [Iran warns Seoul over expanding naval operations near Strait of Hormuz](https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz)
+
+- **CCTV**
+  - [我国将延续并优化实施财政金融协同促内需政策“组合拳”](https://news.google.com/rss/articles/CBMieEFVX3lxTE1YWWJWZDZmTXY4SjdhX0xFZzVNOWZuVnZrS0VacFRoMkJCbVlzQlNGdGZoRGE5bFAwbEZyZ25CTXRDNzJ5b1N1NXBtLXZubXliYlRCeEdWaTFkeHVxZVVIVlh6QUlCUENpOEVsT255dlg1d3NxYUdkUw)
+
+- **Xinhua Fortune**
+  - [2027年1月1日起我国调整部分商品关税税率税目——关税调整从哪些方面惠及产业和居民](https://www.news.cn/fortune/20261230/739e590ab4fc4a42b0db521391dbdd39/c.html)
+
+- **EIA Press**
+  - [U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026](https://www.eia.gov/todayinenergy/detail.php)
+
+---
