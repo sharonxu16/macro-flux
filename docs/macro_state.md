@@ -1,26 +1,26 @@
-# Macro State — Last updated: 2026-12-30
+# Macro State — Last updated: 2026-12-31
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Hawkish dollar/rates repricing** — Status: Acceleration; dollar near 22-month high and yields edge higher, with yen spike adding intervention risk; next trigger Fed minutes and MOF confirmation.
-- **Hormuz/geopolitical risk premium** — Status: Fading; oil and gold price action shrugs strike headlines and Iraq pact signals ease; next trigger confirmed vessel loss or routing advisory.
-- **US-Cuba/Taiwan risk pricing** — Status: Confirmation; Taiwan chip bill blame and Scarborough patrols keep China risk live; next trigger China chip retaliation or diplomatic off-ramp.
-- **China targeted stimulus recalibration** — Status: New; EV purchase support expands while trade-in program narrows; next trigger implementation details and sales data.
+- **Hawkish dollar/rates repricing** — Status: Acceleration; FOMC minutes show all officials supported December hike and most expect more; next trigger US yields/dollar follow-through after year-end.
+- **Hormuz/geopolitical risk premium** — Status: Fading; oil drops 3% on large US inventory build and 2027 surplus narrative despite Middle East headlines; next trigger confirmed chokepoint closure or surprise draw.
+- **US-Cuba/Taiwan risk pricing** — Status: Confirmation; Pentagon report says China advanced Taiwan assault options and China condemns US attack; next trigger China retaliation or US next steps.
+- **Korea BOK inflation pressure** — Status: New; inflation accelerates after three BOK hikes, testing terminal rate; next trigger Korean inflation print or BOK commentary.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Fed minutes tone on rate path and any hawkish shift.
-- MOF/BOJ confirmation or denial of yen intervention.
-- China EV subsidy implementation and trade-in program detail.
-- Taiwan chip bill response or Chinese chip retaliation.
-- Hormuz vessel loss or formal routing advisory.
+- US dollar near 22-month high holds after Fed minutes.
+- US crude inventory trend and any OPEC/2027 surplus commentary.
+- China/US response to Pentagon Taiwan assault-option report.
+- Trump aides next steps on Iran/Cuba.
+- BOK or Korean official commentary after inflation acceleration.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will Fed minutes extend the hawkish repricing or mark a year-end top in yields and the dollar?
-- Is the yen spike a one-off or the start of coordinated Asia FX pushback against dollar strength?
-- Does China's targeted stimulus signal policy limits rather than broad demand support?
+- Will hawkish Fed minutes extend repricing or fade in year-end liquidity?
+- Does the US crude build finally extinguish the Hormuz geopolitical premium?
+- Will the Pentagon Taiwan report shift Asia FX risk pricing into the new year?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- **Yen spike `0.4%` vs dollar** — cited by BBG; suspected intervention trigger.
-- **Dollar 22-month high** — cited by Reuters; USD strength benchmark.
-- **EV subsidy cap `20,000 yuan`** — cited by SCMP; China consumption policy benchmark.
-- **Central finance increase `100亿元`** — cited by Caixin; fiscal support benchmark.
-- **Hong Kong yuan facility lent under one-fifth of offer** — cited by BBG; CNH liquidity demand signal.
+- **US dollar near 22-month high** — WSJ; benchmark for hawkish Fed repricing.
+- **Oil down 3%** — Reuters; signal that physical supply outweighs Middle East risk.
+- **Gold at five-week low** — Reuters; dollar/Fed hawkish pressure on precious metals.
+- **US crude stockpiles large weekly increase** — WSJ; supply-side drag on oil.
+- **South Korea inflation accelerating after three BOK hikes** — BBG; tests BOK terminal rate.

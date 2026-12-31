@@ -1,90 +1,87 @@
 ---
 tags:
   - Macro/Fed_Hawkish
-  - Macro/China_Stimulus
   - Asset/USD
-  - Asset/JPY
+  - Asset/Oil
   - Trade/Long_USD
+  - Trade/Short_Oil
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 30 8AM to Dec 30 5PM HKT</small>
+<small>Dec 30 5PM to Dec 31 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The afternoon session is dominated by late-year dollar strength colliding with fresh yen intervention risk, as Treasury yields edge higher into Wednesday's Fed minutes and Asian equities hold modest gains. The dollar's 22-month high is now drawing apparent policy pushback, with a sudden yen spike in thin trade fueling speculation of official support. China delivered a targeted consumption stimulus shift, expanding EV purchase subsidies while scaling back its flagship trade-in program, and Hong Kong's new offshore yuan facility drew muted demand. Oil slid further and gold steadied as markets continued to shrug off Cuba and Middle East strike headlines, leaving geopolitical risk premiums compressed. The cross-market thread remains a hawkish dollar and rates regime that tightens conditions for Asia FX and keeps commodity upside capped until the Fed minutes either validate or dent the repricing.
+> The dominant macro driver is the December FOMC minutes, which showed all officials supported the rate hike and almost all saw additional increases as necessary, lifting the dollar near a 22-month high and pushing equities lower. Oil fell despite simmering Middle East headlines as a large weekly US crude inventory build reinforced the 2027 surplus narrative, while Korean inflation accelerated after three BOK hikes and kept Asia policy pressure pointed tighter. The Taiwan risk premium also resurfaced via a Pentagon report on advanced Chinese military options. The cross-market thread is a hawkish dollar plus supply-driven oil weakness pressuring risk assets and keeping Asia FX on the defensive.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 China expands EV subsidies while curbing trade-in program as stimulus shifts
+### 📌 Fed Minutes Cement Hawkish Repricing
 
 **Fact**
-
-China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to `20,000 yuan` (`US$2,980`) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that all buyers of pure electric and plug-in hybrid cars would receive a subsidy equivalent to `12%` of the vehicle's price, capped at `20,000 yuan`. The move marks an extension of the country's existing car purchase subsidy policy, which currently grants subsidies of up to `20,000 yuan` only to consumers trading in their old car for a new EV ([SCMP](https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market)). China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits)). 四项贷款贴息延续一年 中央财政增加100亿元促内需 ([Caixin](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzUDlvQ21mbWs4a0VfTURqRlB4MksweXY0LVh0MWxzeXpZRi15b2JqTXB1d3NQakFCckxmSFNyTnE5bGQxMkFpZ0kxNy0wdVhfcHcxRHR3VXNsMUZlam1NRndR))。
+All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike)). The Federal Reserve’s December policy meeting minutes show a strong lean toward more rate hikes and heightened inflation concern ([Reuters 1](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk)). Fed officials worried this month that inflation progress has stalled ([WSJ 1](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn)). Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show ([CNBC](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html)). Fed hike expectations hold U.S. dollar near a 22-month high ([WSJ 2](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFFYVVVQOThEelVFSjIzUXJyczk0N2ZxdlJzblRtMHFTR2pwV1FHUjhjQXgzY1JQbi1WS25GTEZiMDYzMFhfSGx4UUtqaFg4cm10NkJtR1hxZ1drNkxSbUVFaFU4RTAyYU1mYy1FTFFORFc0b3BWak54SXRJdzZKSFZ1Nk9RYnlNOVpWMg)); the dollar holds gains after Fed meeting minutes ([Reuters 2](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE)). US stocks slip after Fed minutes hint at further interest rate rises ([FT](https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf)); Asian stocks set to drop after hawkish Fed minutes ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New because it adds a policy rotation from broad trade-in support to targeted EV purchase subsidies and loan interest support.
-> * **Transmission / Market Read**: Consumption and fiscal channel; supports **long China EV/consumer equities** while narrower trade-in coverage pressures **legacy auto suppliers**.
-> * **Watchpoint / Confidence**: Implementation details and first sales data by late January; Confidence: Medium due official policy and cross-source confirmation.
+> * **Narrative change**: Acceleration; prior hawkish dollar/rates repricing now has explicit FOMC minutes and broad official support.
+> * **Transmission / Market Read**: Policy/liquidity channel tightens front-end yields; favors **long USD**, **short US rates**, and **risk-off equities**.
+> * **Watchpoint / Confidence**: Confirmation if dollar remains near 22-month high and US yields resume climbing; invalidation if minutes fade. Confidence: High.
 
-### 📌 Dollar stays near 22-month high as yen spikes on suspected intervention before Fed minutes
+---
+
+### 📌 Oil Slides as US Inventory Build Outweighs Middle East Risk
 
 **Fact**
-
-Dollar near 22-month high before Fed minutes; yen firms in thin trade ([Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE)). The yen spiked, strengthening briefly as much as `0.4%` against the dollar in thin year-end trading on Wednesday, fueling speculation that Japanese authorities had intervened to support the currency ([BBG](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko)). Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting ([CNBC](https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html)). Asian shares rise, dollar steady ahead of Fed minutes ([Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA))。
+Oil down 3% as US inventories rise, prices still up sharply for year ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN)). U.S. crude oil stockpiles post large weekly increase ([WSJ 1](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWdQdjUtdmpzMlpIZGlPbTlDNzlKN0h0aUlEYVJGRU1uYW8tZVVOTzh1RUxuYXBsSEpBXzZONDZZLVFTem1jTGpfQVpodXlvblNzX19PZ2lSSW9UWHFKOTdvZk9sdG5Gc3paWlM4N01BWW5JcXBTSF85dkFaQ09tcjZpWG5KUGRFU3Jqb2F1ZUk4VWNodW51SjJ5bXJEaExEd1h0RHl5SW94VU5XNVQ1V1h3)). Oil prices fall as U.S. inventory build outweighs risks in the Middle East ([WSJ 2](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ)). Oil market braces for 2027 surplus after a year beset by crises ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises)). Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026 ([EIA](https://www.eia.gov/todayinenergy/detail.php)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because earlier dollar and yields repricing now adds suspected official FX intervention and pre-minutes yield extension.
-> * **Transmission / Market Read**: Policy and liquidity channel; favors **long USD/Asia FX**, but intervention risk makes **short JPY** vulnerable.
-> * **Watchpoint / Confidence**: Fed minutes tone and any MOF intervention confirmation; Confidence: High due multiple sources, Medium on intervention confirmation.
+> * **Narrative change**: Confirmation; physical supply data dominates, extending prior fading Hormuz geopolitical premium.
+> * **Transmission / Market Read**: Supply/inventory channel tilts **short oil**; supports **long USD** and dampens energy-driven inflation pressure.
+> * **Watchpoint / Confidence**: Near-term invalidation only on confirmed Hormuz closure or surprise draw. Confidence: Medium.
 
-### 📌 Oil falls and gold stays muted as investors shrug off strike headlines
+---
+
+### 📌 South Korea Inflation Reaccelerates, Testing BOK
 
 **Fact**
-
-Oil falls more than `1%` as investors shrug off recent attacks ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN)). Gold muted; market appears unmoved by U.S. strike on Cuba ([WSJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWQ3T2hYZ2pCUmxOeWdJYkdSUVl1OWtGLW5jcTFrYmg3MHNidjg3aXNnR3l1UzEtUVMza0QwcHBHMFY0TklqUXFDeVhXS0U4VjBCWno1eDNiWGlvWHhGVTcwOTYzTFlJb0Ixb2tUWU03bi1pV1ZCY3lveXZUbUc3UVJBRjQ1MjR6M09zbmpZNC1kMlQ0ZTN1Z3JFd1pISHZGeVFsd1EyRnNXVlc3dWpVNEx3)). Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions ([Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA))。
+South Korea inflation accelerates, testing BOK after three hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Deceleration because geopolitical headlines persist but oil and gold price action show fading risk premium.
-> * **Transmission / Market Read**: Commodity and inflation channel; supports **short Brent** near term and **long Asia ex-Japan equities** if de-escalation holds.
-> * **Watchpoint / Confidence**: Reversal trigger is a confirmed Hormuz vessel loss or formal routing advisory; Confidence: Medium due thin liquidity.
+> * **Narrative change**: New/Acceleration; inflation reaccelerates after three BOK hikes, testing terminal rate assumptions.
+> * **Transmission / Market Read**: Inflation/policy channel supports **higher KRW front-end yields** and **KRW volatility**; BOK easing unlikely.
+> * **Watchpoint / Confidence**: Next Korean inflation print or BOK commentary confirms persistence. Confidence: Medium.
 
 ---
 
 ## 🌍 Global Radar
 
 ### 📊 Economic Indicators
-
-- Spanish inflation slowed more than anticipated to a nine-month low as falling energy costs helped alleviate price pressures ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026)).
+- Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out? The duty follows a sharp rise in China’s share of the phone cover market and could disrupt supply chains through third countries, analysts say ([SCMP](https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out)).
 
 ### 🏦 Central Banks
-
-- **Hong Kong Monetary Authority** — The Hong Kong Monetary Authority lent out less than a fifth of the funds on offer in the second tender under its new offshore yuan liquidity program on Wednesday, a sign of muted demand for short-term cash ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-s-new-yuan-facility-sees-muted-demand-in-second-tender)).
+- **ECB** — ECB’s Kocher says cutting deficits is key answer to bond jitters ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/ecb-s-kocher-says-cutting-deficits-is-key-answer-to-bond-jitters)).
+- **State Bank of Pakistan** — Pakistan central bank says financial firms may suspend online services due to cyber risks ([Reuters](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz)).
 
 ### 🌐 Geopolitics & Policy
-
-- China blames Taiwan for betraying its own interests over US chip bill ([Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ)).
-- China holds naval, air patrols around disputed Scarborough Shoal ([Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg)).
-- North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump ([Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA)).
+- China joins global condemnation of US attack as Trump vows a 'free Cuba' ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc)).
+- Trump aides meet on Iran next steps, possibly Cuba, sources say ([Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3)).
+- Israeli strike in Tripoli marks first attack in northern Lebanon since June ([Al Jazeera](https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june)).
 
 ### 🛢️ Commodities
-
-- Crop prices are set to end `2026` with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year ([BBG](https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021)).
-- Wild swings in metals markets leave traders bracing for turbulence ahead, with trading described as "insanely volatile" and triggered by geopolitics, speculators and global race for resources ([FT](https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee)).
+- Gold wallows at five-week low on Fed's hawkish tilt, dollar strength ([Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg)).
 
 ### 📈 Equities
-
-- Chinese stocks are headed for their worst year since `2022` despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes ([CNBC](https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html)).
+- Chinese stocks cap bruising year as AI boom fades, spending lags ([BBG](https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags)).
+- World shares stay down after hawkish Fed minutes, oil drops ([Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA)).
 
 ---
 
@@ -97,39 +94,43 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits](https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits)
-  - [Yen’s Sudden Spike Puts Traders on Alert for Intervention](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko)
-  - [Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender](https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-s-new-yuan-facility-sees-muted-demand-in-second-tender)
-  - [Spanish Inflation Slows to Nine-Month Low in Final 2026 Take](https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026)
-  - [War, Extreme Weather Put Crops on Track for Best Year Since 2021](https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021)
+  - [Fed Minutes Show All Officials Supported December Rate Hike](https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike)
+  - [Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates)
+  - [Oil Market Braces for 2027 Surplus After a Year Beset by Crises](https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises)
+  - [South Korea Inflation Accelerates, Testing BOK After Three Hikes](https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes)
+  - [ECB’s Kocher Says Cutting Deficits Is Key Answer to Bond Jitters](https://www.bloomberg.com/news/articles/2026-12-30/ecb-s-kocher-says-cutting-deficits-is-key-answer-to-bond-jitters)
+  - [Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags](https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags)
+  - [US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry](https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video)
 
 - **Reuters**
-  - [Dollar near 22-month high before Fed minutes; yen firms in thin trade](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE)
-  - [Asian shares rise, dollar steady ahead of Fed minutes](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA)
-  - [Oil falls more than 1% as investors shrug off recent attacks](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN)
-  - [Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA)
-  - [China blames Taiwan for betraying its own interests over US chip bill](https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ)
-  - [China holds naval, air patrols around disputed Scarborough Shoal](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg)
-  - [North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump](https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA)
+  - [Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk)
+  - [Dollar holds gains after Fed meeting minutes](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE)
+  - [Oil down 3% as US inventories rise, prices still up sharply for year](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN)
+  - [Gold wallows at five-week low on Fed's hawkish tilt, dollar strength](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg)
+  - [China joins global condemnation of US attack as Trump vows a 'free Cuba'](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc)
+  - [Trump aides meet on Iran next steps, possibly Cuba, sources say](https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3)
+  - [World shares stay down after hawkish Fed minutes, oil drops](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA)
+  - [Pakistan central bank says financial firms may suspend online services due to cyber risks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz)
 
 - **WSJ**
-  - [Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba](https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWQ3T2hYZ2pCUmxOeWdJYkdSUVl1OWtGLW5jcTFrYmg3MHNidjg3aXNnR3l1UzEtUVMza0QwcHBHMFY0TklqUXFDeVhXS0U4VjBCWno1eDNiWGlvWHhGVTcwOTYzTFlJb0Ixb2tUWU03bi1pV1ZCY3lveXZUbUc3UVJBRjQ1MjR6M09zbmpZNC1kMlQ0ZTN1Z3JFd1pISHZGeVFsd1EyRnNXVlc3dWpVNEx3)
+  - [Fed Hike Expectations Hold U.S. Dollar Near 22-Month High](https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFFYVVVQOThEelVFSjIzUXJyczk0N2ZxdlJzblRtMHFTR2pwV1FHUjhjQXgzY1JQbi1WS25GTEZiMDYzMFhfSGx4UUtqaFg4cm10NkJtR1hxZ1drNkxSbUVFaFU4RTAyYU1mYy1FTFFORFc0b3BWak54SXRJdzZKSFZ1Nk9RYnlNOVpWMg)
+  - [Fed Officials Worried This Month That Inflation Progress Has Stalled](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn)
+  - [Oil Futures Fall on Reported Build in U.S. Inventories](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWdQdjUtdmpzMlpIZGlPbTlDNzlKN0h0aUlEYVJGRU1uYW8tZVVOTzh1RUxuYXBsSEpBXzZONDZZLVFTem1jTGpfQVpodXlvblNzX19PZ2lSSW9UWHFKOTdvZk9sdG5Gc3paWlM4N01BWW5JcXBTSF85dkFaQ09tcjZpWG5KUGRFU3Jqb2F1ZUk4VWNodW51SjJ5bXJEaExEd1h0RHl5SW94VU5XNVQ1V1h3)
+  - [Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ)
+  - [Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk5XRUlzYmZhSWwtNGlCOGY3NGNaaldiNXFxOEhLR0VFb0EydHdiRGxyWGVlSXJYNW11aXVUNzdycjlsNEtVLUE0LXpiMmV2RWFnUXNOdElmaUdyVW8wUVZWb2J1Q0RkbGx6XzVtbjVFUGhhS2tSbjI4S3V0bkFuOFZkSENnR2dENnJ0VDFNdFFkQ1dJVmNWd1ZiOGprRHk2MmFFaWlsamVvdw)
 
 - **FT**
-  - [Wild swings in metals markets leave traders bracing for turbulence ahead](https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee)
+  - [China advanced options to assault Taiwan, says Pentagon](https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d)
+  - [US stocks slip after Fed minutes hint at further interest rate rises](https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf)
 
 - **CNBC**
-  - [Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike](https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html)
-  - [China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027](https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html)
+  - [Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html)
 
 - **SCMP**
-  - [China offers first-time EV buyers 12% subsidy to revive slowing car market](https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market)
+  - [Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?](https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out)
 
-- **CNN**
-  - [‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSRlRlVYphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ)
+- **Al Jazeera**
+  - [Israeli strike in Tripoli marks first attack in northern Lebanon since June](https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june)
 
-- **Caixin**
-  - [四项贷款贴息延续一年 中央财政增加100亿元促内需](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzUDlvQ21mbWs4a0VfTURqRlB4MksweXY0LVh0MWxzeXpZRi15b2JqTXB1d3NQakFCckxmSFNyTnE5bGQxMkFpZ0kxNy0wdVhfcHcxRHR3VXNsMUZlam1NRndR)
-
-- **CCTV**
-  - [11月我国国际收支货物和服务贸易进出口规模56741亿元](https://news.google.com/rss/articles/CBMieEFVX3lxTE5TRjNPQ01LdDZaczF1OF9lVFd4bDRGVFpKeGRxQW5vMzkzYm9RSDVsMDItVjhncGM5QU54eVBkTWlMTDczdUcwcG9HRXFOS1c1QnVKN0dNdk9pTVpYQ1VuUnlxTVFSdk9BcFkxd3pyUmVweWpORm04Tg)
+- **EIA**
+  - [Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil](https://www.eia.gov/todayinenergy/detail.php)
