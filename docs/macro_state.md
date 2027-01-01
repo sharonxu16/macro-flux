@@ -1,26 +1,26 @@
-# Macro State — Last updated: 2026-12-31
+# Macro State — Last updated: 2027-01-01
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Hormuz/geopolitical risk premium** — Status: Reversal; oil up more than `4%` on fresh Iran strike reports and tanker fires; next trigger US strike decision and verification of Iranian claims.
-- **US tariff escalation** — Status: New; `15%` refined copper duty and Chinese car ban widen protectionism; next trigger supplier exemptions and trading-partner retaliation.
-- **China growth slowdown and policy offset** — Status: Confirmation; official manufacturing PMI at `49.5`, non-manufacturing PMI at `50`; state funds pledge stock support; next trigger January policy response and data.
-- **Hawkish dollar/rates repricing** — Status: Acceleration; 10-year Treasury yield above `5.1%` on oil-driven inflation fears; next trigger US yield follow-through and dollar close.
+- **Iran/Hormuz geopolitical risk premium and oil inflation** — Status: Acceleration; fresh strike risk is lifting oil, Treasury yields, and the dollar while pressuring equities; next trigger White House strike decision.
+- **US tariff escalation** — Status: Acceleration; copper `15%` duty doubling to `30%`, Canada autos to `35%`, and China car ban widen protectionism; next trigger trading-partner retaliation and exemption announcements.
+- **Hawkish dollar/rates repricing** — Status: Acceleration; traders price three Fed hikes by June and the dollar is at its strongest since March 2025; next trigger US jobs data in first week 2027.
+- **China growth slowdown and policy offset** — Status: Confirmation; Xi projects about `4.6%` growth and prior PMI data remain soft; next trigger January policy response and data.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- White House final decision on new Iran strikes.
-- Iranian claim of seven tankers hitting naval mines in Hormuz.
-- Copper tariff implementation and physical premium sustainability.
-- China state fund deployment details.
-- Korean won reaction to record Q3 dollar purchases.
+- White House final decision on additional Iran strikes.
+- Canada, China, or EU retaliation to auto, copper, and car-ban tariffs.
+- First US jobs report of 2027 for wage and payroll direction.
+- BOJ intervention risk as yen weakness persists.
+- China January policy announcements following Xi's `4.6%` growth projection.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Does the Iran escalation force a supply risk premium into 2027?
-- Will the copper tariff broaden US protectionism and pressure EM FX?
-- Can China policy offset stabilize sentiment despite sub-50 factory PMI?
+- Does Iran supply risk force an inflation premium high enough to keep the 10-year yield above `5%` and extend Fed hike pricing?
+- Will tariff escalation globalize into broader Asia FX and EM currency weakness, or stay targeted?
+- Can China policy offset stabilize sentiment despite sub-50 factory PMI and below-target growth?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- **Brent/WTI up more than `4%`** — Reuters; intraday reversal signal on Iran escalation.
-- **10-year Treasury yield above `5.1%`** — CNBC; inflation and rate-hike repricing.
-- **Refined copper tariff at `15%`** — BBG; metals supply-policy shock.
-- **China official manufacturing PMI at `49.5`** — Caixin/BBG; contraction signal.
-- **Hong Kong stocks down `11%` in 2026** — WSJ; equity sentiment damage.
+- **10-year Treasury yield `5.2%` / year-end above `5%`** — CNBC, WSJ; hawkish inflation repricing benchmark.
+- **Bloomberg Dollar Spot Index highest since March 2025** — BBG; broad USD strength signal.
+- **Refined copper tariff `15%`, doubling to `30%` in January 2028** — SCMP; supply-chain cost shock for metals.
+- **Canada auto tariff `35%` from `25%`** — FT, Reuters; escalation in North American trade war.
+- **China 2026 growth expected at about `4.6%`** — Reuters; baseline for China policy offset assessment.
