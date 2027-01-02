@@ -1,71 +1,75 @@
 ---
 tags:
   - Macro/Hormuz_Blockade
-  - Macro/Tariffs
   - Asset/Brent
   - Asset/USD
   - Trade/Long_Brent
+  - Trade/Short_AsiaFX
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Jan 1 5PM to Jan 2 8AM HKT</small>
+<small>Jan 2 8AM to Jan 2 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The dominant macro driver is the resumption of US-Israeli military strikes on Iran after a months-long lull, with Tehran renewing threats to hit the global economy and the UK withdrawing embassy staff. This reverses the prior fading risk premium and reopens the oil-supply and Strait of Hormuz disruption channel. Separately, Washington escalated trade conflict on a second front by raising tariffs on Canadian autos and auto parts, while US chip curbs on China moved closer to becoming law. The combined geopolitical and trade shock tilts markets toward energy upside and risk-off across Asia FX and equities. The single cross-market thread is a return of geopolitical escalation that re-prices oil, trade policy, and safe-haven demand simultaneously.
+> The renewed US-Israel strikes on Iran escalated materially intraday after Iran attacked US bases and a radar site across four Gulf states, Saudi Arabia intercepted seven inbound missiles, and Tehran threatened to target Gulf oil terminals if ships dock after 5pm. QatarEnergy suspended port operations and the US suspended Hormuz transit support, converting geopolitical risk into an active energy chokepoint shock. Nuclear and unconventional risks compounded after the IAEA confirmed strikes on the Fordow facility, Israel reportedly tried to assassinate Iran's supreme leader, and US intelligence warned Iran is accelerating chemical weapons development. The market response is unambiguously risk-off: oil is bid, Asian equities face pressure, the dollar is expected to gain, and Middle East air travel is being disrupted. The single cross-market thread is the Strait of Hormuz and Gulf energy infrastructure re-pricing oil, shipping, safety demand, and Asia's risk-sensitive assets simultaneously.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 US-Israel strikes resume on Iran; Tehran threatens global economy
+### 📌 Iran attacks Gulf states and threatens oil ports; Hormuz transit halts
 
 **Fact**
-**The United States and Israel launched a new round of strikes on Iran** on Friday, amid reports of explosions across the Middle Eastern nation, including its capital, Tehran. The attack, which comes 10 months after the US and Israel launched the war, broke several months of quiet that saw Washington focused on economic pressure ([SCMP](https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike)). US, Israel launch new airstrikes against Iran after months-long lull in fighting ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE)). UK withdraws embassy staff from Iran as Trump weighs major military strikes ([CNBC](https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html)). **Iran renews threats to hit global economy if US strikes again** ([CNA](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVhPd3VWSFhlR05OZWpiTXlqVG9iVVRfaEpEZTF1REZjUzJiS0NUZnFKcHdpWU5qdlJCTkExZ0NhRXljWVVQRW12YngxVmxyTldDUS1vMXdPN01icEVqMmM4aThSTVVvQ3hPdWxpb3Zpd0V4dzhUMFVGRkVrTkFYdV9XZlkxNThoc0d0ZXg1T3kxOG9tMmNDcjVPSDZGT0ZsMnhqZTNYQQ)).
+**Iran’s IRGC says it has targeted US bases and a radar site in four Gulf countries** ([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes)). **Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond** ([Reuters 1](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv)). "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack" ([BBG 1](https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm)). **QatarEnergy Suspends Port Operations After Iranian Threat** ([BBG 2](https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat)). **US Suspends Hormuz Transit Support as Iran Strikes Resume** ([BBG 3](https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites)). Air travel disrupted across Middle East after renewed US-Iran hostilities ([Reuters 2](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal from fading to Acceleration; the prior de-escalation assumption is broken by new strikes and official UK withdrawal.
-> * **Transmission / Market Read**: Risk-premium and energy-supply channel; favors **long Brent** and **long USD/Asia FX** while pressuring Asia equities and EM credit.
-> * **Watchpoint / Confidence**: Iranian retaliation against energy infrastructure or shipping within 24-72h confirms escalation; absence of follow-through supports fading. Confidence: High given cross-source confirmation and UK official action.
+> * **Narrative change**: Acceleration because direct Iranian hits on Gulf states, missile interceptions, and port/Hormuz suspensions go beyond yesterday's punitive strikes.
+> * **Transmission / Market Read**: Risk-premium and energy-supply channel favors **long Brent** and **long USD** against **Asia FX**, with shipping and aviation disruption reinforcing risk-off.
+> * **Watchpoint / Confidence**: Confirmation on any tanker or terminal strike; invalidation if Gulf transit resumes and Iran stands down within 24-48h. Confidence: High.
 
-### 📌 US raises tariffs on Canadian autos; North America trade front escalates
+### 📌 Nuclear and decapitation risks widen escalation tail
 
 **Fact**
-US raises tariff on Canadian autos, intensifying trade war ([Reuters](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4)). Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney ([BBG](https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney)). Trump Auto-Tariff Increase Tees Up More Talks With Canada ([WSJ](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y)). US auto suppliers seek a future beyond the car industry as Trump tariffs bite ([FT](https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea)).
+"UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility" ([Reuters 1](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u)). **Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports** ([Reuters 2](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ)). **US intelligence chiefs say Iran accelerating chemical weapons development** ([Reuters 3](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc)). **The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz** ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran)). Israel says Iran assault will take time ([Reuters 4](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; trade escalation broadens from China to a new Canada autos and auto-parts front.
-> * **Transmission / Market Read**: Trade-cost and inflation channel; supports **long USD**, **short CAD**, and risk to North American auto supply chains.
-> * **Watchpoint / Confidence**: Canadian retaliation details or US-Canada negotiation progress within 48h; Confidence: Medium due multiple sources but limited price-action data.
+> * **Narrative change**: Acceleration because nuclear facility strikes, decapitation attempt, and chemical weapons warnings move escalation into WMD and regime-decapitation territory.
+> * **Transmission / Market Read**: Risk-premium channel favors **long Brent** and **long gold** as geopolitical hedges; **Asia FX** remains vulnerable to risk-off.
+> * **Watchpoint / Confidence**: IAEA or UN response and any radiological evidence are key triggers; invalidation if Tehran signals no nuclear/chemical retaliation. Confidence: Medium.
 
-### 📌 US chip curbs on China move toward law; Taiwan arms channel formalized
+### 📌 Risk-off repricing broadens across Asia
 
 **Fact**
-US chip curbs on China set to become law, risking renewed trade tensions ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE)). How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers; plans to equip the island with small and mid-sized weapons packages, making it more costly to attack, are likely to anger Beijing ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers)). EU opposes any unilateral change across Taiwan Strait, spokesperson says ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4)).
+"Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts" ([BBG 1](https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts)). "Renewed attacks on Iran put fresh upward pressure on oil prices" ([Reuters 1](https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE)). "Indian Airlines Face Disruptions as Iran Conflict Flares Up" ([BBG 2](https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up)). India's Modi urges restraint in the Middle East, warns of risks to energy security, trade ([Reuters 2](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; US-China tech and Taiwan security pressure increases with legislative movement on chips and arms transfers.
-> * **Transmission / Market Read**: Supply-chain and capital-flow channel; favors **short CNH/TWD** and **short Asia semiconductor complex** on renewed decoupling risk.
-> * **Watchpoint / Confidence**: China official retaliation or export controls within 24-72h; Confidence: Medium because Beijing response is not yet confirmed.
+> * **Narrative change**: Confirmation because the risk-off and oil repricing expected from the morning strikes is now visible in Asia-facing assets and transport disruption.
+> * **Transmission / Market Read**: Terms-of-trade and risk-premium channels favor **long USD/Asia FX**, **short Asian equities**, and sustained **long Brent**.
+> * **Watchpoint / Confidence**: Watch Asian open and oil futures; invalidation if crude reverses and risk assets recover after any Gulf transit normalization. Confidence: High.
 
 ---
 
 ## 🌍 Global Radar
 
-### 🌐 Geopolitics & Policy
-- Cuba and Nicaragua depending on China for drone systems, US intelligence says ([SCMP](https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says)).
-- China will continue to help Cuba in the aftermath of US air strikes and questions US justification for the attacks ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes)).
+### 📊 Economic Indicators
+- South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the `US$1 trillion` export club, even as analysts warn of slow growth in other sectors and US tech curbs. Last year, the country’s exports surged by `68.2 per cent` ([SCMP](https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears)).
 
-### 📈 Equities
-- Indian shares end the week little changed; oil, Fed dent risk appetite ([Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ)).
+### 🌐 Geopolitics & Policy
+- Taiwan vice president visited Austria in rare 'cultural diplomacy' trip ([Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc)).
+- North Korean economy supported by Russia and China ties, but gains are uneven ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ)).
+- Trump’s `$12bn` critical minerals scheme struggles to land import deals ([FT](https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5)).
+
+### 🛢️ Commodities
+- When Shanghai outlined its newest five-year plan, commodity pricing power, particularly that of strategically important gold, was placed on the centre stage alongside ambitions to create a global yuan asset hub. The mission statement reads clearly: develop the international board of the Shanghai Gold Exchange (SGE) and make the yuan-denominated benchmark price more accepted in overseas markets ([SCMP](https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem)).
 
 ---
 
@@ -78,26 +82,29 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney](https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney)
+  - [Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack](https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm)
+  - [QatarEnergy Suspends Port Operations After Iranian Threat](https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat)
+  - [US Suspends Hormuz Transit Support as Iran Strikes Resume](https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites)
+  - [Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts](https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts)
+  - [Indian Airlines Face Disruptions as Iran Conflict Flares Up](https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up)
 - **Reuters**
-  - [US raises tariff on Canadian autos, intensifying trade war](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4)
-  - [US chip curbs on China set to become law, risking renewed trade tensions](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE)
-  - [US, Israel launch new airstrikes against Iran after months-long lull in fighting](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE)
+  - [Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv)
+  - [Air travel disrupted across Middle East after renewed US-Iran hostilities](https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0)
+  - [UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility](https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u)
   - [Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ)
-  - [EU opposes any unilateral change across Taiwan Strait, spokesperson says](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4)
-  - [Indian shares end the week little changed; oil, Fed dent risk appetite](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ)
-- **WSJ**
-  - [Trump Auto-Tariff Increase Tees Up More Talks With Canada](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y)
+  - [US intelligence chiefs say Iran accelerating chemical weapons development](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc)
+  - [Israel says Iran assault will take time](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ)
+  - [Renewed attacks on Iran put fresh upward pressure on oil prices](https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE)
+  - [India's Modi urges restraint in the Middle East, warns of risks to energy security, trade](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B)
+  - [Taiwan vice president visited Austria in rare 'cultural diplomacy' trip](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc)
+  - [North Korean economy supported by Russia and China ties, but gains are uneven](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ)
 - **FT**
-  - [US auto suppliers seek a future beyond the car industry as Trump tariffs bite](https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea)
-- **CNBC**
-  - [UK withdraws embassy staff from Iran as Trump weighs major military strikes](https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html)
+  - [Trump’s $12bn critical minerals scheme struggles to land import deals](https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5)
 - **SCMP**
-  - [US and Israel launch heavy strikes on Iran, Trump says](https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike)
-  - [How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers](https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers)
-  - [Cuba and Nicaragua depending on China for drone systems, US intelligence says](https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says)
-  - [China to keep up energy aid to Cuba in aftermath of US air strikes](https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes)
-- **CNA**
-  - [Iran renews threats to hit global economy if US strikes again](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVhPd3VWSFhlR05OZWpiTXlqVG9iVVRfaEpEZTF1REZjUzJiS0NUZnFKcHdpWU5qdlJCTkExZ0NhRXljWVVQRW12YngxVmxyTldDUS1vMXdPN01icEVqMmM4aThSTVVvQ3hPdWxpb3Zpd0V4dzhUMFVGRkVrTkFYdV9XZlkxNThoc0d0ZXg1T3kxOG9tMmNDcjVPSDZGT0ZsMnhqZTNYQQ)
-
----
+  - [South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears](https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears)
+  - [Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem](https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem)
+- **Caixin**
+  - [2026年12月财新中国新经济指数回落至35.4 - Caixin Global](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfVkx1R2lVSi1Ed0FfeW5femg0NEExX0VIc3Y0RzYyM3BKUUVCNWgtRzBzTi00RHlSeFlkX0hjQkp5T1dTNkJWd2tDUVc4UHhIQTdHYlhSZVpxeXJNOU1nNlFR)
+- **Al Jazeera**
+  - [Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes](https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes)
+  - [Three reasons the US used the ‘Mother of All Bombs’ on Iran](https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran)

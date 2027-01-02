@@ -1,22 +1,22 @@
 # Macro State — Last updated: 2027-01-02
 
-## Active Narratives
-- **Iran/Hormuz geopolitical escalation and oil risk premium** — Status: Reversal/Acceleration; new US-Israel strikes, Tehran threats to hit global economy, and UK withdrawal reopen the oil-supply and Strait of Hormuz risk channel; next trigger Iranian retaliation against shipping or energy infrastructure.
-- **US tariff escalation broadens to Canada autos** — Status: Acceleration; auto and auto-parts tariffs open a new North America front beyond China; next trigger Canadian countermeasures or US-Canada negotiations.
-- **US-China tech and Taiwan security friction** — Status: Acceleration; chip curbs moving toward law and Porcupine Act fast-tracking Taiwan arms sales raise Beijing reprisal risk; next trigger China official retaliation or export controls.
-- **Global risk-off repricing** — Status: Confirmation; oil and Fed concerns already dented India equities, consistent with rising geopolitical and trade risk across Asia; next trigger Asia FX and semiconductor equity reaction.
+## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
+- **Iran-Gulf chokepoint escalation and oil risk premium** — Status: Acceleration; direct Iranian attacks on Gulf states, oil port threats, port suspensions, and US Hormuz transit halt reopen the full Strait of Hormuz supply channel; next trigger any tanker or terminal strike.
+- **Iran nuclear and unconventional escalation** — Status: Acceleration; Fordow nuclear facility attacks, supreme leader decapitation attempt, and chemical weapons warning widen the tail risk; next trigger IAEA or UN response and radiological evidence.
+- **Asia risk-off repricing** — Status: Confirmation; oil bid, Asian equities under pressure, and dollar strength expected; next trigger Asia FX and equity opening levels.
+- **South Korea export strength under US tech curb risk** — Status: New; record annual export growth on AI semiconductors contrasts with uneven sectoral demand; next trigger KRW reaction and any US chip restrictions.
 
-## Watchpoints
-- Iran retaliation against energy infrastructure or shipping within 24-72 hours.
-- White House decision on further Iran strikes or diplomatic offramp.
-- Canada tariff retaliation or US-Canada negotiation headlines within 48 hours.
-- Beijing response to US chip curbs becoming law and Taiwan arms acceleration.
-- Asia FX and semiconductor equity price action confirming regional risk transmission.
+## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
+- Any Iranian strike on a tanker, oil terminal, or Gulf energy infrastructure.
+- Resumption or extension of Hormuz and Gulf port transit suspensions.
+- IAEA/UN response to Fordow nuclear facility strikes and any radiological release.
+- Asia FX and equity opening price action confirming risk transmission.
+- Saudi retaliatory military response to intercepted Iranian missiles.
 
-## Open Questions
-- Does the renewed Iran escalation extend to Strait of Hormuz or Gulf energy infrastructure?
-- Will US-Canada auto tariffs trigger immediate North American supply-chain disruption and inflation pressure?
-- Will China link chip-curb and Taiwan legislation into a single retaliatory response?
+## Open Questions (max 3 — only unresolved questions that affect positioning)
+- Does Iran close or materially disrupt the Strait of Hormuz or Gulf oil ports?
+- Will the nuclear/chemical escalation trigger external intervention or new red lines?
+- Can South Korea’s export strength offset risk-off pressure on KRW?
 
-## Key Levels
-No new source-cited key levels in this window.
+## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
+No source-cited key levels in this window.

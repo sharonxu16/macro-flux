@@ -1,5 +1,6 @@
 # Past Macro Flux
 
+- [2027-01-02-afternoon](past/2027-01-02-afternoon.md)
 - [2027-01-02-morning](past/2027-01-02-morning.md)
 - [2027-01-01-afternoon](past/2027-01-01-afternoon.md)
 - [2027-01-01-morning](past/2027-01-01-morning.md)
