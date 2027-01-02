@@ -1,76 +1,71 @@
 ---
 tags:
-  - Macro/Iran_DeEscalation
-  - Macro/China_Property_Risk
+  - Macro/Hormuz_Blockade
   - Macro/Tariffs
   - Asset/Brent
-  - Asset/CNH
+  - Asset/USD
+  - Trade/Long_Brent
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Jan 1 8AM to Jan 1 5PM HKT</small>
+<small>Jan 1 5PM to Jan 2 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The dominant intraday shift was an easing of the Iran risk premium after President Trump said strikes were not imminent and Tehran prepared to host regional security talks, even as crude remained above `$90`. That offset was met by fresh China stress: a court declared Evergrande's main onshore unit bankrupt, while Beijing vowed countermeasures over the US car ban and Washington added new tariffs on kitchen cabinets and vanities. South Korea's exports extended their run, reinforcing an AI-driven trade impulse into 2027. The session is rotating from pure geopolitics into China credit and tariff retaliation risk. The cross-market thread is fading war premium being replaced by property solvency and protectionism risks.
+> The dominant macro driver is the resumption of US-Israeli military strikes on Iran after a months-long lull, with Tehran renewing threats to hit the global economy and the UK withdrawing embassy staff. This reverses the prior fading risk premium and reopens the oil-supply and Strait of Hormuz disruption channel. Separately, Washington escalated trade conflict on a second front by raising tariffs on Canadian autos and auto parts, while US chip curbs on China moved closer to becoming law. The combined geopolitical and trade shock tilts markets toward energy upside and risk-off across Asia FX and equities. The single cross-market thread is a return of geopolitical escalation that re-prices oil, trade policy, and safe-haven demand simultaneously.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Iran strike risk fades as Trump says nothing imminent, Tehran seeks talks
+### 📌 US-Israel strikes resume on Iran; Tehran threatens global economy
 
 **Fact**
-Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks ([Reuters 1](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4)). Trump says ‘nothing imminent’ on Iran ([FT](https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800)). Iran to host foreign ministers of five nations for regional security talks ([Al Jazeera](https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks)). Indian shares slip as Middle East worries push oil above `$90` ([Reuters 2](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ)).
+**The United States and Israel launched a new round of strikes on Iran** on Friday, amid reports of explosions across the Middle Eastern nation, including its capital, Tehran. The attack, which comes 10 months after the US and Israel launched the war, broke several months of quiet that saw Washington focused on economic pressure ([SCMP](https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike)). US, Israel launch new airstrikes against Iran after months-long lull in fighting ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE)). UK withdraws embassy staff from Iran as Trump weighs major military strikes ([CNBC](https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html)). **Iran renews threats to hit global economy if US strikes again** ([CNA](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVhPd3VWSFhlR05OZWpiTXlqVG9iVVRfaEpEZTF1REZjUzJiS0NUZnFKcHdpWU5qdlJCTkExZ0NhRXljWVVQRW12YngxVmxyTldDUS1vMXdPN01icEVqMmM4aThSTVVvQ3hPdWxpb3Zpd0V4dzhUMFVGRkVrTkFYdV9XZlkxNThoc0d0ZXg1T3kxOG9tMmNDcjVPSDZGT0ZsMnhqZTNYQQ)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal from morning's fresh Iran strike risk. Trump says nothing imminent and Tehran plans regional talks.
-> * **Transmission / Market Read**: Risk-premium channel fades, but **Brent** above `$90` supports **risk-on Asia FX and equities**.
-> * **Watchpoint / Confidence**: Failed talks or renewed strike reports would invert the trade; Confidence: Medium due volatile official messaging.
+> * **Narrative change**: Reversal from fading to Acceleration; the prior de-escalation assumption is broken by new strikes and official UK withdrawal.
+> * **Transmission / Market Read**: Risk-premium and energy-supply channel; favors **long Brent** and **long USD/Asia FX** while pressuring Asia equities and EM credit.
+> * **Watchpoint / Confidence**: Iranian retaliation against energy infrastructure or shipping within 24-72h confirms escalation; absence of follow-through supports fading. Confidence: High given cross-source confirmation and UK official action.
 
-### 📌 Evergrande onshore unit bankruptcy revives China property credit risk
+### 📌 US raises tariffs on Canadian autos; North America trade front escalates
 
 **Fact**
-Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt ([BBG](http://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt)). China court declares Evergrande's main property unit bankrupt ([Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lYVjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA)).
+US raises tariff on Canadian autos, intensifying trade war ([Reuters](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4)). Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney ([BBG](https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney)). Trump Auto-Tariff Increase Tees Up More Talks With Canada ([WSJ](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y)). US auto suppliers seek a future beyond the car industry as Trump tariffs bite ([FT](https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New. China property credit shock after court declares Evergrande's main onshore unit bankrupt.
-> * **Transmission / Market Read**: Credit and liquidity channel. Risks **CNH/CNY** weakness and **HK financials** underperformance; supports **long USD/Asia** on risk aversion.
-> * **Watchpoint / Confidence**: Contagion to other developers' onshore or offshore bonds within 48h; Confidence: High due official court ruling.
+> * **Narrative change**: Acceleration; trade escalation broadens from China to a new Canada autos and auto-parts front.
+> * **Transmission / Market Read**: Trade-cost and inflation channel; supports **long USD**, **short CAD**, and risk to North American auto supply chains.
+> * **Watchpoint / Confidence**: Canadian retaliation details or US-Canada negotiation progress within 48h; Confidence: Medium due multiple sources but limited price-action data.
 
-### 📌 China vows countermeasures as US tariff escalation broadens
+### 📌 US chip curbs on China move toward law; Taiwan arms channel formalized
 
 **Fact**
-China vows countermeasures over US law banning Chinese cars ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk)). Trump raises US auto tariffs on Canada in trade war escalation ([BBC](https://www.bbc.co.uk/news/articles/cxr556j571y1o)). Canadian Prime Minister Mark Carney called the tariffs approved by President Trump "entirely unjustified" ([BBC](https://www.bbc.co.uk/news/articles/cxr556j571y1o)). Trump Set to Double Kitchen Cabinet and Vanity Tariffs to `50%` ([BBG](http://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs)).
+US chip curbs on China set to become law, risking renewed trade tensions ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE)). How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers; plans to equip the island with small and mid-sized weapons packages, making it more costly to attack, are likely to anger Beijing ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers)). EU opposes any unilateral change across Taiwan Strait, spokesperson says ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration. Tariff escalation widens and China countermeasures create fresh retaliation risk.
-> * **Transmission / Market Read**: Inflation and trade channel supports **long USD** against **CNH and CAD**, adds **copper and auto supply-chain risk premium**.
-> * **Watchpoint / Confidence**: China retaliation details or Canada response within 72h; Confidence: Medium.
+> * **Narrative change**: Acceleration; US-China tech and Taiwan security pressure increases with legislative movement on chips and arms transfers.
+> * **Transmission / Market Read**: Supply-chain and capital-flow channel; favors **short CNH/TWD** and **short Asia semiconductor complex** on renewed decoupling risk.
+> * **Watchpoint / Confidence**: China official retaliation or export controls within 24-72h; Confidence: Medium because Beijing response is not yet confirmed.
 
 ---
 
 ## 🌍 Global Radar
 
-### 📊 Economic Indicators
-- South Korea exports post best year in more than half a century on AI boom ([Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA)).
-
 ### 🌐 Geopolitics & Policy
-- China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern ([Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw)).
-- Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark ([Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ)).
-- North Korea’s Kim vows ‘all possible support’ for Putin – at what price? ([SCMP](https://www.scmp.com/week-asia/politics/article/3380018/north-koreas-kim-vows-all-possible-support-putin-what-price)).
-- Trump triggers Cold War-era anti-communist law to target ties to Cuba ([Al Jazeera](https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba)).
+- Cuba and Nicaragua depending on China for drone systems, US intelligence says ([SCMP](https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says)).
+- China will continue to help Cuba in the aftermath of US air strikes and questions US justification for the attacks ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes)).
 
-### 🛢️ Commodities
-- The strongest El Niño in decades is set to push up shipping and food prices in 2027 ([CNBC](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html)).
+### 📈 Equities
+- Indian shares end the week little changed; oil, Fed dent risk appetite ([Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ)).
 
 ---
 
@@ -83,27 +78,26 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt](http://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt)
-  - [Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%](http://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs)
-  - [South Korea Exports Rise for 19th Month as Chip Boom Endures](http://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom)
-  - [Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal](http://www.bloomberg.com/news/articles/2027-01-01/lagarde-2027-inflation-european-central-bank-ecb-goal)
-  - [RBI Chief Sees Limited Hit to India’s Growth From Rate Hike](http://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike)
+  - [Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney](https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney)
 - **Reuters**
-  - [Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4)
-  - [Indian shares slip as Middle East worries push oil above $90](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ)
-  - [China court declares Evergrande's main property unit bankrupt](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lYVjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA)
-  - [China vows countermeasures over US law banning Chinese cars](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk)
-  - [South Korea exports post best year in more than half a century on AI boom](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA)
-  - [China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern](https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw)
-  - [Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ)
+  - [US raises tariff on Canadian autos, intensifying trade war](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4)
+  - [US chip curbs on China set to become law, risking renewed trade tensions](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE)
+  - [US, Israel launch new airstrikes against Iran after months-long lull in fighting](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE)
+  - [Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ)
+  - [EU opposes any unilateral change across Taiwan Strait, spokesperson says](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4)
+  - [Indian shares end the week little changed; oil, Fed dent risk appetite](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ)
+- **WSJ**
+  - [Trump Auto-Tariff Increase Tees Up More Talks With Canada](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y)
 - **FT**
-  - [Trump says ‘nothing imminent’ on Iran](https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800)
+  - [US auto suppliers seek a future beyond the car industry as Trump tariffs bite](https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea)
 - **CNBC**
-  - [The strongest El Niño in decades is set to push up shipping and food prices in 2027](https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html)
+  - [UK withdraws embassy staff from Iran as Trump weighs major military strikes](https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html)
 - **SCMP**
-  - [North Korea’s Kim vows ‘all possible support’ for Putin – at what price?](https://www.scmp.com/week-asia/politics/article/3380018/north-koreas-kim-vows-all-possible-support-putin-what-price)
-- **BBC**
-  - [Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o)
-- **Al Jazeera**
-  - [Iran to host foreign ministers of five nations for regional security talks](https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks)
-  - [Trump triggers Cold War-era anti-communist law to target ties to Cuba](https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba)
+  - [US and Israel launch heavy strikes on Iran, Trump says](https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike)
+  - [How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers](https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers)
+  - [Cuba and Nicaragua depending on China for drone systems, US intelligence says](https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says)
+  - [China to keep up energy aid to Cuba in aftermath of US air strikes](https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes)
+- **CNA**
+  - [Iran renews threats to hit global economy if US strikes again](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVhPd3VWSFhlR05OZWpiTXlqVG9iVVRfaEpEZTF1REZjUzJiS0NUZnFKcHdpWU5qdlJCTkExZ0NhRXljWVVQRW12YngxVmxyTldDUS1vMXdPN01icEVqMmM4aThSTVVvQ3hPdWxpb3Zpd0V4dzhUMFVGRkVrTkFYdV9XZlkxNThoc0d0ZXg1T3kxOG9tMmNDcjVPSDZGT0ZsMnhqZTNYQQ)
+
+---
